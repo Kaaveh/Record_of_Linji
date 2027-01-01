@@ -4,6 +4,7 @@ book-date: "۱۱ دی ۱۴۰۵"
 project:
   type: book
   output-dir: _book
+  post-render: python3 tools/epub_backlinks.py
 
 book:
   title: "سخنان لین‌جی"
