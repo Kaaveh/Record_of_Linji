@@ -29,3 +29,9 @@
 % Line spacing for Persian typography
 \usepackage{setspace}
 \setstretch{1.25}
+
+% Unnumbered chapters (\chapter*) do not reset footnotes in LaTeX, so notes kept counting across chapters.
+\usepackage{etoolbox}
+\makeatletter
+\pretocmd{\@schapter}{\setcounter{footnote}{0}}{}{}
+\makeatother
