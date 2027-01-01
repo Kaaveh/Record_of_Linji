@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import re
 import sys
 from pathlib import Path
 
@@ -10,6 +11,7 @@ REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO))
 
 from bargardan_tools import _md, check_linebreaks, check_parity, normalize
+from bargardan_tools._md import to_persian_digits
 from tools.translate_slice import translate_slice
 
 SLICES = [
@@ -23,6 +25,24 @@ SLICES = [
     ("hist_s7", 107, 126), # Notes Part 2 (Notes 31..60)
     ("hist_s8", 126, 145), # Notes Part 3 (Notes 61..92)
 ]
+
+def define_notes(text: str) -> str:
+    """Turn the closing "۱." "۲." paragraphs into footnote definitions (issue #10)."""
+    lines, n = text.split("\n"), 1
+    for i, line in enumerate(lines):
+        label = to_persian_digits(n)
+        m = re.match(rf"(?:{label}|{n})\.[ \t]*", line)
+        if m:
+            lines[i] = f"[^{label}]: {line[m.end():]}".rstrip()
+            n += 1
+        elif n > 1 and line:
+            lines[i] = f"    {line}"
+    text = "\n".join(lines)
+    refs = len(re.findall(r"\[\^[^\]]+\](?!:)", text))
+    if refs != n - 1:
+        raise ValueError(f"{refs} note markers but {n - 1} notes")
+    return text
+
 
 def main():
     src_file = REPO / "source" / "04-historical-introduction" / "historical-introduction.md"
@@ -60,6 +80,7 @@ def main():
     norm_config = normalize.load_config()
     normalize.process([dst_file], norm_config, fix=True)
     check_linebreaks.process([dst_file], fix=True)
+    dst_file.write_text(define_notes(dst_file.read_text("utf-8")), encoding="utf-8")
 
     print("Verifying parity with source...")
     findings = check_parity.compare_files(src_file, dst_file)

@@ -1,2254 +1,2777 @@
 # نمایه
 
-الف
-
-bhidharma, 241, 395-394, 411 Abhidharmakōśa, 225, 395 اصل مبهم، 184, 220 فعالیت، شگفت انگیز، 187, 228, 292 فعالیت-آگاهی، 263 عمل گفتار، 26, 260 احساسات آزار دهنده.
-به kleśa افغانستان، 380 آگاما سوترا مراجعه کنید.
-Ahan Jing Ahan Jing را ببینید 阿含經, 365, 369, 379, 407,
-
-427–428 آلن واتس، xvii، xx alaya-vijñāna، 395، 410، 426 صدقه، 174، 211، 269، 270 آمیتابها بودا (آمیتایو بودا)،
-
-161، 244، 271، 307، 386-387، 415، 418; A. B.'s Pure Land of Bliss, 244, 386, 415; تجسم., 415; عهد، 415 آمیتائور-دیانا سوترا، 386 آمیتو جینگ 阿彌陀經، 386، 418 آن لوشان 安祿山، 61، 63، 108; شورش
-
-از، 108 An Shigao 安世高, 130, 287, 373, 392 Anagāmin, 168 Ananda, 47, 244, 328, 383, 392 anāsrava (بی‌شوری) 212-211, 213-18, 213-213 anāsrava 340 آگولیمالا، 31، 279، 384، 424 آگولیمالا سوترا.
-Foshuo Yangueji را ببینید
-
-جینگ، فوشوو یانگجومو جینگ، یانگیومولو جینگ آگوتارا نیکایا.
-نگاه کنید به Zengyi ahan jing anitya (ناپایداری)، 159 anuttarā samyak saṃbodhi (برترین
-
-روشنگری)، 213، 244 انوان 安晩، لایمان، 419 انکسین فامن 安心法門، 199، 272، 365، 420 اپیدامو جوشه لون 阿毘達磨俱舍論.
-ببینید
-
-Jushe lun App، Urs، xiv، xxx arhat، 10، 13، 22، 31، 123، 130، 166، 168، 170،
-
-177، 187، 192، 228، 236، 274، 279، 392 تکیه گاه بازو، 47، 54، 167، 327 arūpadhātu (قلمرو بی‌شکل)، 158 asaṃkhyeya kalpas، 10، 10، 19،27، 10
-
-231, 328 asaṃskṛta, 212-213 Asaṅga (Wuzhuo 無著), 408, 426 Ashikaga Yoshimitsu 足利義滿, 112 آسراوا، 212-219, 212-213, 4,6,4,4,6,4,6 282 Aśvaghoṣa (Maming Pusa 馬鳴菩薩), 377,
-
-385 Avalokiteśvara (Guanyin 觀音), 15, 128,
-
-170، 203-204، 247، 381، 388; و کوه پوتو، 185، 203; دروازه جهانی، 170, 247, 381, 387 Avataṃsaka dharma-world, 390 Avataṃsaka Sutra, 105, 107, 130, 161, 164,
-
-184, 196, 203–205, 209, 230–231, 236, 243, 254, 283, 286–287, 297, 302, 366, 374, 390–391, 420-420 نیز ببینید.
-187، 262، 282 آویدیه (جهل)، 175، 187، 240، 241، 242،
-
-248، 249، 275، 276 بیداری، شگفت انگیز، 166، 238 بیداری ایمان.
-دشنگ qixin lun B را ببینید
-
-ackrest, 40, 47, 309, 327 Bai Juyi 白居易, 119, 283, 293, 297, 366 Bai lun 百論, 378 Baifa lun 百法論 29,37,36 بایما 白馬، 75–76 بایشی ونجی 白氏文集، 119، 366 بایژانگ گوانگلو 百丈廣錄، xxxi، 81، 366،
-
-378; مورد استناد، ۱۷۲، ۲۲۸، ۲۳۱، ۲۴۹، ۲۹۶ بای‌ژانگ هوآی‌های 百丈懐海، vii، ix، xxxi،
-
-۴۷، ۶۲، ۶۹، ۸۳، ۹۰، ۹۳، ۹۵، ۱۰۹–۱۱۰، ۱۲۰، ۱۳۱، ۱۵۴، ۱۵۷، ۱۵۹، ۱۶۷، ۱۹۴، ۱۹۷، ۲۰۷، ۲۲۸، ۲۶۷، ۲۷۱–۲۷۲، ۲۷۴، ۲۷۶–۲۷۷، ۲۹۰، ۲۹۶، ۳۲۰–۳۲۱، ۳۲۳، ۳۲۶–۳۲۷، ۳۲۹، ۳۳۲، ۳۶۶–۳۶۷، ۳۷۰، ۳۷۸، ۴۰۰، ۴۱۲؛
-کتیبه یادبود از، 109, 321, 366 Baizhang Huaihai Chanshi yulu 百丈懐海
-
-禪師語録, 366 Baizhang Huaihai Chanshi yuyao 百丈懐
-
-海禪師語要, 366 Baizhang qinggui 百丈清規, 299, 366–367,
-
-370 Baizhangshan heshang yaojue 百丈山和尙
-
-要訣، 109، 367 بان بیائو 班彪، 389، 408 بان گو 班固، 389، 408 بان ژائو 班昭، 389، 408 باندوپابها (بانهوپراها)親光 380 萬安英種, 137, 169, 367 Bannan shō 萬安鈔, 137, 167, 367, 406 Baoche 寶徹, 99.
-همچنین Mayu Baoche Baofu Congzhan 保福從展 را ببینید.
-394 بائوجی 寶貴جینگ 寶積經.
-دا بائوجی جینگ بائولین ژوان 寶林傳، xxxi، 367، 378، 399 را ببینید،
-
-423, 432; نقل‌شده، 119، 165-166، 182، 202، 205، 244، 263، 269، 329، 340 Baoshou Yanzhao 保壽延沼، 53، 73-74، 84،
-
-101, 313, 341, 344 Baotan 寶曇, 139, 373 Baoying chanyuan 寶應禪院, 104, 411 Baoying si 寶應寺, 108 寶應院Baoying yuan 寶雲 418 Baozang lun 寶藏論, 178, 227, 367 Baozhi 寶(保)志(誌), 168, 172, 214, 367, 378
-
-آهنگ 409 بائوژی heshng shisike 寶誌和尚十四
-
-科頌.
-<!-- normalize: off -->
-<!-- "بی شی" is 北史 (Bei Shi), a transliterated title, not the bi- prefix. -->
-ببینید صندلی بربر آهنگ شیسیکه، 306 باسوی توکوشو 拔隊得勝، 113 بی شی 北史، 402 مدرسه بیزونگ 北宗 از چان، 246، 377،
-<!-- normalize: on -->
-
-429. همچنین بنز مدرسه شمالی 本則, 368 Bernard, Pierre A., xvi bhikku of right demeanor, 268 bhūmi, 168, 426 را نیز ببینید.
-162-164, 186, 249, 285.
-رجوع کنید به
-
-佛陀多羅همچنین suchness bianwen 變文 ادبیات، 191, 283, 293, 379 Bieweng Zhen 別翁甄, 267 Biexing Yishu 別行義疏.
-رجوع به گوانین شود
-
-yishu Bimbisara, King, 386 Bing 幷, 8, 151–152 Bingzhou 幷州, 98, 332 داستان تولد.
-رجوع کنید به تولد و مرگ جاتاکا، 8، 10، 14، 17، 27، 153، 171،
-
-173, 189, 197, 199-200, 210-211, 260, 263, 285; اوراق قرضه، 170; شیطان، 16، 208; sea ​​of, 12, 20, 188, 231.
-همچنین نگاه کنید به samsaralessness, 26, 259 birth-nature, 221 Biyan lu 碧巖錄, xxxi, 89, 110, 367–368,
-
-383-384, 395, 401, 419, 422-423; مورد استناد، ۹۴، ۱۰۰–۱۰۲، ۱۰۴، ۱۱۵، ۱۲۷، ۱۳۸، ۱۴۰–۱۴۲، ۱۴۶، ۱۶۶، ۱۷۲، ۲۴۶، ۲۵۲، ۲۵۷، ۳۰۸، ۳۱۳، ۳۱۷، ۳۲۷، ۳۳۵؛
-راهب پیرِ خورنده‌ی لوبیای سیاه، ۴۶، ۳۲۶؛
-بلوفلد، جان، ۹۳، ۹۹، ۲۰۳؛
-«سجل صخره‌ی آبی» (Blue Cliff Record).
-Biyan lu blue lapis lazuli، 331 چشم نیلوفر آبی از The World-honored را ببینید.
-
-یک، 319 درخت بودی، 23، 107، 240-242 بودی، 10، 16، 19، 21، 26، 107، 154، 162، 166،
-
-169–171, 174, 179, 206, 212–213, 215, 222, 234, 244, 259, 285, 406 bodhicitta, 93, 169, 376, 378, 📞 ⧦ بودیدا (4069)
-
-ix، 28، 47، 79، 90، 105-106، 118، 153،菩提達磨 156، 165-166، 168، 175، 180-182، 189، 199-200، 202، 226،225، 226،26 ۲۷۲، ۳۲۹، ۳۳۳، ۳۴۱، ۳۶۵، ۳۷۲، ۳۸۰، ۳۸۷، ۳۹۸–۳۹۹، ۴۰۵، ۴۱۷، ۴۱۹، ۴۲۳ برج یادبود بوددارما، ۴۷، ۶۹،
-
-329 Bodhiruci (Putiliuzhi 菩提流支), 167, 207,
-
-273-274، 279، 329، 373، 376، 393، ۳۹۸، ۴۰۶، ۴۱۸ بودی‌ساتوای آرونا (Aruṇa)، ۲۳۶؛
-آرمان بودی‌ساتوا، عهدهای بودی‌ساتوا، ۱۶۰، ۳۶۸، ۴۱۵،
-
-۴۱۸؛
-ماهیت بودی‌ساتوا، ۲۸۰؛
-بودی‌ساتوای: [دارای] روشنگری کامل و آنی
-
-[یا فوری]، ۱۳، ۱۹۳؛
-[دارای] روشنگری هم‌سنگ (معادل)، ۱۰، ۱۶۶، ۱۶۸–۱۶۹؛
-[دارای] خرد ذاتی، ۲۴۶؛
-[دارای] روشنگری شگرف، ۱۰، ۱۶۶، ۱۶۹؛
-[دارای] خرد شگرف، ۱۴۵؛
-[دارای] خرد ناب (پاک)، ۲۱۴؛
-
-[دارای] قانون جهان‌شمول، ۲۴۶؛
-بودی‌ساتواهای مراحل ده‌گانه، ۱۶۸–۱۶۹،
-
-۳۹۴ (نیز نک: مراحل ده‌گانه)؛
-احکام بودی‌ساتوا، ۹۱، ۱۱۳، ۱۸۱، ۳۸۲؛
-بودی‌ساتواهایی که در رهاییِ وصف‌ناپذیر (غیرقابل‌تصور) ساکن‌اند، ۲۸۵؛
-پیکر بودا، ۱۵۴، ۱۶۰–۱۶۱، ۱۹۶؛
-قلمروِ پیکر، ساحتِ پیکر، ۱۳۰، ۲۴۲ (نیز نک:
-
-kāyadhatū)؛
-بولوئوتی (Boluoti) 波羅提، ۱۶۵؛
-سوترای بورِه (Bore jing) 說般若經، ۳۶۸، ۳۷۶، ۳۸۲، ۴۱۹؛
-کیسه-کاسه (کیسه حمل کاسه گدایی)، ۲۵، ۲۵۲–۲۵۳؛
-بهشت ​​برهما، ۲۳۳، ۲۷۱؛
-سوترای شبکه برهما (Brahma-net sutra)؛
-نک: Fanwang jing؛
-باک، پرل (Buck, Pearl)، ۴۱۱؛
-سرزمین‌های بودا، ۹، ۱۷، ۱۳۰، ۱۶۲–۱۶۳، ۱۹۵، ۲۱۰،
-
-۲۴۳، ۲۴۴، ۴۱۵، ۴۱۸؛
-بودا، xxv، ۴، ۱۰، و موارد متعدد دیگر؛
-[دارای] روشنگری
-
-هم‌سنگ، ۱۶۹؛
-به مثابه پیکر خیالی (توهمی)، ۱۹، ۲۲۲؛
-به‌عنوان خلوص ذهن، ۲۹، ۲۷۲؛
-
-بودای «نفوذ و خردِ برتر» (Mahābhijñā-jñānābhibhū)، ۲۹، ۲۷۱؛
-همچنین نگاه کنید به تاتاگاتا؛
-زندگی‌های پیشین بودا، ۴۲۹؛
-
-بودابادرا (فوتوئو 羅佛陀跋陀باتوئو لوئو)، ۳۸۷، ۳۹۱، ۴۰۴، ۴۱۸؛
-بوداچاریتا، ۳۸۵؛
-بودادارما، ۳، ۵، ۶، ۸، ۱۱، ۲۴، ۲۶، ۲۹، ۳۵،
-
-۳۹، ۴۲، ۴۳، ۶۲، ۶۷، ۶۸، ۱۱۹، ۱۲۰، ۱۳۲، ۱۳۵، ۱۳۶، ۱۴۶، ۱۵۳، ۱۷۳، ۱۷۹، ۱۸۰، ۱۸۵، ۲۱۳–۲۱۴، ۲۴۷، ۲۴۸، ۲۵۰، ۲۵۳، ۲۵۴، ۲۵۸، ۲۶۱، ۲۶۷، ۲۷۱–۲۷۲، ۲۷۵، ۲۹۳، ۳۰۰، ۳۰۲، ۳۰۶، ۳۱۲، ۳۱۴، ۳۱۶، ۳۲۹، ۳۴۲، ۳۷۴؛
-ساحت بودا (buddha-ground)، ۳۰۳؛
-مقام بودایی (بودا-بودن)، ۱۰، ۱۵–۱۶، ۱۸–۱۹، ۹۲، ۱۲۳–۱۲۴،
-
-۱۶۸، ۱۷۰–۱۷۱، ۱۷۴، ۱۷۹، ۱۸۷، ۱۹۱–۱۹۲، ۲۰۶، ۲۱۸، ۲۲۲–۲۲۳، ۲۴۴، ۲۸۰، ۲۸۲، ۳۸۰–۳۸۱، ۳۸۷، 400, 407, 409, 411, 415, 418 بوداجیوا (فوتوئوشی 佛陀什)، 417 بودا-مارا، 12، 19، 188، 190، 223 ذهنِ بودایی، 118، 202، 229، 253 بودامیتره (فوتوئومیتوئو 伏駄密陀)، 340 بوداناندی (فوتوئونانتی 佛陀難提)، 263 سرشت بودایی، 4، 107، 122، 124، 126، 162،
-
-164، 175، 200، 208، 229–230، 241–242، 245–246، 250، 329، 378، 385، 404، 408؛
-کارکردِ پیکرِ کاملِ سرشت بودایی، 245–246 بوداپالی (فوتوئوبولی 佛陀波利)، 203،
-
-۳۸۳–۳۸۴ قلمرو بودا، ۱۹۱، ۳۷۴، ۴۰۶ بوداتا (Buddhatā).
-ببینید: سرشت بودایی (buddha-nature)، راه بودا (buddha-way)، ۲۹، ۱۸۷، ۱۹۰، ۲۰۹، ۲۷۱–۲۷۲؛
-خرد بودایی (buddha-wisdom)، ۳۰۳؛
-بودایانه (budhayāna)، ۳۸۰.
-همچنین ببینید: اکایانه (ekayāna)؛
-سوترا بوداد‌یانا-سامادی-ساگارا (Buddhadhyāna-samādhisāgara Sutra)، ۳۸۷؛
-بودایاشاس (Fotuoyeshe 佛陀耶舍)، ۲۵۶،
-
-۳۶۹؛
-بودیسم، vii، ix، xvii، ۱۱۸.
-همچنین ببینید: بودیسم چینی؛
-متون مقدس بودایی (Buddhist canon)، ۵۹، ۶۲، ۱۶۲، ۳۷۵، ۴۱۳؛
-تمثیل خانه در آتش، ۸، ۱۵۸–۱۵۹، ۳۰۲؛
-بوجن‌کونگ لون (Buzhenkong lun 不眞空論)، ۱۸۶، ۳۶۸، ۴۲۷
-
-C
-
-آی‌لیانگ (ailiang 才良)، ۳۸۲؛
-کای‌ژو (Caizhou 蔡州)، ۱۵۲؛
-چاکراوارتین (cakravartin - پادشاه چرخ، فرمانروای جهانی)، ۱۹، ۲۲۴؛
-کانگ (cangue - ابزار تنبیه چوبی گردن‌گیر)، ۲۴، ۳۱، ۱۷۰، ۱۷۹، ۲۴۵، ۲۴۷، ۲۷۹؛
-تسانتونگ‌چی (Cantong qi 參同契)، ۲۱۹، ۳۶۹، ۴۰۳؛
-کائو (Cao 曹)، ۵۱، ۶۵، ۱۳۳، ۳۰۳، ۳۴۱؛
-کائوآن‌گه (Caoan ge 草庵歌)، ۳۶۹، ۴۰۹؛
-مکتب کائودونگ (Caodong 曹洞) از چان (Chan)، vii، ۷۸–۷۹،
-
-۹۹، ۱۰۴، ۱۱۱–۱۱۳، ۱۲۵، ۳۹۴، ۴۰۶، ۴۱۷، ۴۲۳، ۴۳۲؛
-کائوسی (Caoxi 曹溪)، ۱۰۷–۱۰۸، ۱۳۶، ۲۰۰، ۲۲۳، ۳۶۷؛
-کائوجو (Caozhou 曹州)، ۹۹، ۳۴۱؛
-اصل بنیادین بودادارم (buddhadharma)،
-
-۳، ۵، ۳۹، 42، 119–120، 132، 135–136، 223، 306، 312، 315؛
-«خمیازه گربه» (Cat’s Yawn)، xix؛
-قانون علت و معلول، 32، 123، 124، 282،
-
-285، 290، 407؛
-سِن (Cen)، استاد محترم 岑和尙، 101؛
-تبار چان و ذن، xxiv، 65، 77–78،
-
-83، 89، 96، 104–105، 107، 113، 118–121، 165، 243، 294، 297، 319، 367، 372، 373، 398–400، 409، 412، 414، 429، 431–432؛
-ادبیات چان، 72، 119، 140، 143، 167، 170،
-
-238، 257، 266، 303، 330، 389، 421، 428؛
-مکتب چان، 62–64، 78–83، 94، 157، 165،
-
-193–194، 196، 245–246، 367، 369–371، 399، 406، 410، 417، 429، 431–432؛
-چانگ آهان جینگ (Chang ahan jing) 長阿含經، 225، 277، 306،
-
-365، 369، 379؛
-چانگ‌آن، 61، 91، 93، 107، 181، 禪林僧寶傳255، 309، 376،
-
-404, 409, 427 Changqing Huiling 長慶慧稜, 105 Changsha Jingcen 長沙景岑, 297–298 Changsha Zhenlang 長沙振朗, 298 Changshan zhenshi zhi, 常山貞石志
-
-339، 369 چانگشی 常侍، 禪門諸祖師偈96–97 چانگ ونگ روجینگ 長翁如淨، 113 چانگزی کوانگ 長髭曠، 138 چانلین لیجو 禪林類聚، 120، 369 ⦁ چانگ‌ونگ 1، 369
-
-340، 369-370، 407; نقل شده، 94، 144، 145، 147، 148، 150 Chanmen guishi 禪門規式, 131, 289, 370 Chanmen zhang 禪門章, 250, 370 Chanmen 陳壽🦟zhuzushi jies
-
-頌, 100, 陳詡370, 399, 413 Chanyuan 陳尊宿zhuquanji duxu 禪源諸詮集都
-
-澄觀序, 86, 89, 129, 程顥192, 252, 370 Chanzong wumen guan 禪宗無門關.
-ببینید
-
-Wumen guan Chanzong Yongjia ji 禪宗永嘉集, 222, 371 Chen Changqi 陳昌齊, 386 Chen Puxie 陳蒲鞋.
-ببینید چن زونسو چن شو 成唯識論, 229, 371, 416 Cheng Yi 程頤, 109, 407, 424 Chengdefu 成德府 (Chengde Military
-
-استان)، 54، 70، 75، 85، 96-97، 128 چنگزونگ 成宗، امپراتور، 114 چیجوئه دائوچونگ 痴絶道冲، 114 چهار کوه بزرگ بودایی چین،
-
-203 بودیسم چینی، vii، xxiv، 60-64، 79،
-
-148، 194، 378، 382; سرکوب، 63–64، 68، 91، 94، 203، 332 چینی Tripiṭaka، 61، 89 چینی Vinaya، 417 زودیاک 赤眼歸宗چینی، 217 Chinggis Khan، 112، 424 Chiyan Guizong ⟧Redey-42
-
-Guizong)، 256 Chizhou 池州, 93, 99, 297 Chizhou Nanquan Puyuan Chanshi yuyao
-
-池州南泉普願禪師語要, 260, 371 Chongke guzunsu yulu 重刻古尊宿語錄.
-
-به Guzunsu yulu Chongshun 重順، 102 Chongyuan 崇遠، 108–109، 405 Chōō Nyojō 長翁如淨 مراجعه کنید.
-چانگ ونگ را ببینید
-
-Rujing Chuandeng da Guangming Zang 傳燈大光
-
-明藏.
-Da guangming zang Chuandeng lu 傳燈錄، 64، 66، 69، 74، 77 را ببینید،
-
-82-84.
-Jingde chuandeng lu 景德傳燈錄 Chuandeng yuying ji 傳燈玉英集, 102, 371 Chuanfa baoji 傳法寶紀, 372 Chuanfa zhenzong ji 傳法正宗記, xxxi, 64,
-
-74, 372 Chuanxin fayao 師傳心法要, xxxi, 81,
-
-83، 89، 93-94، 372، 390; نقل شده، 164-165، 167-168، 171-173، 180، 182، 190، 203، 210-211، 229، 垂示272، 342 چوانزی دچنگ 船子德誠، 101-88 Chuji 處寂, 95, 399 Chuogeng lu 輟耕錄, 169, 372, 402 Chusanzang jiji 出三藏記集, 89, 373 Chuzhen 次第禪門處眞, 333 ⧦ Cidi’463 Kuiji 慈恩大師窺基, 162, 168,
-
-210، 377، 381، 426 سیمینگ (Ciming) 慈明.
-نک: شی‌شوانگ چو-یوان (Shishuang Chuyuan)؛
-اشکال دایره‌ای 圓相، 96–97؛
-چیتا (citta/ذهن)، 213، 242، 268؛
-گاوهای گلی، 331؛
-زبان محاوره‌ای چینی، x، 62، 89، 118–119، 120،
-
-121، 125، 126–127، 131–132، 135، 137–139، 143، 145، 157، 169، 171، 174، 176، 178، 199–200، 205، 219، 223–224، 232–233، 248، 258، 261، 263، 265، 283، 293، 309، 314، 316–318، 335، 427؛
-«یک‌مرکبِ» (One Vehicle) کامل و آنی،
-
-193؛
-احکام (Precepts) کامل و آنی، 193؛
-خشنودی کامل 知足 (saṃtuṣṭi)، 270؛
-ذهنِ به کمال رسیده، 168–169؛
-ذهنِ به کمال رسیده در مرحله دهم، 10، 29، 166، 168، 198، 251، 270؛
-سوابق جامعِ «ای‌هی» (Eihei).
-نک: ای‌هی
-
-کوروکو (Eihei kōroku).
-کنفوسیوس‌گرایی، ۸۸، ۱۰۶، ۱۰۸؛
-
-کنفوسیوس، ۱۰۱، ۲۳۳؛
-کونگ‌رونگ‌لو 從容錄، ۳۹۵، ۴۲۳؛
-مکتب «صرفاً-آگاهی» (ویجنیاناماترا)، ۲۰، ۶۶، ۲۲۱، ۲۲۸–۲۳۰، ۳۷۱، ۴۰۸ (نیز نک: یوگاچارا)؛
-نشستنِ مداوم، ۳۸۷؛
-راه رفتنِ مداوم، ۳۸۷؛
-آشپز ارشد، ۳۷، ۹۵، ۲۹۹، ۴۱۴؛
-مسئول ارشد پخت برنج، ۳۴، ۲۸۹؛
-سر آشپز سبزیجات، 295 شورای لهاسا، 285 شورا وانگ 王常侍، 3–4، 38، 52،
-
-70–71، 74، 97، 117، 128، 301، 343 کوزه ترک خورده، 16، 208 معاینات انتقادی، 86، 289 Cui 崔، 110 Cuifeng 翠峯، 49، W 翠微無學Cuii- 100، 305 کتیبه استیل کونجیانگ، 74–78،
-
-101-102 هدیه مرسوم، 36، 43، 296، 316
-
-دی
-
-a anban shouyi jing 大安般守意經, 287, 373 Da banniepan jing shu 大般涅槃經疏, 250,
-
-373 دا بائوجی جینگ 大寶積經، 207، 211، 279–280،
-
-373, 418 Da bore boluomiduo Jing 大般若波羅蜜多
-
-經, 201, 206, 213, 368, 393 Da foding rulai miyin xiuzheng liaoyi
-
-ژوپوسا واکسینگ شولنگیان جینگ 大佛頂如來密因修證了義諸菩薩萬行首楞嚴經.
-Shouleng’yan Jing Da Foding Shouleng’yan Jing 大佛頂首楞嚴 را ببینید
-
-經. رجوع کنید به Shouleng’yan jing Da guangming zang 大光明藏, 102, 139,
-
-150, 371, 373 Da Huayan Jing Shu 大華嚴經疏, 107, 374 Da piluzhe’na chengfo jing shu 大毘盧遮那
-
-成佛經疏, 207, 260, 374 Dachuan Puji 大川普濟, 416 Daci Huanzhong 大慈寰中, 48–49,
-
-332–333 Dada Wuye 大逹無業, 237 Dafan si 大梵寺, 80, 107–109, 399 Dafangdeng daji Jing 大方等大集經, 236,
-
-250, 374, 375 Dafangguang fo huayan jing 大方廣佛華嚴
-
-經، 130، 262، 374، 390، 391، 424.
-همچنین به Avataṃsaka Sutra، Huayan jing Dafangguang fo huayan jing suishu yanyi مراجعه کنید.
-
-chao 大方廣佛華嚴經隨疏演義鈔, 374, 390 Dafangguang yuanjue xiuduoluo liaoyi
-
-جینگ 大方廣圓覺修多羅了義經.
-به Yuanjue Jing Dagui 大潙، 303 Dahui 大慧 (Dawei 大隗)، 297 Dahui nianpu 大慧年譜 مراجعه کنید.
-داهوی پوجوئه را ببینید
-
-چانشی نیانپو داهوی پوجوئه 大慧普覺.
-Dahui Zonggao Dahui Pujue Chanshi nianpu 大慧普覺禪 را ببینید
-
-師年譜, 152, 374–375 Dahui Pujue Chanshi Puhuo 大慧普覺禪
-
-師普說.
-Dahui pushuo Dahui Pujue Chanshi yulu را ببینید 大慧普覺禪師
-
-語錄, 131, 261, 267, 375 Dahui pushuo 大慧普說, 324, 375 Dahui wuku 大慧武庫, 127, 375 داهویی یولو 大慧語錄.
-Dahui Pujue را ببینید
-
-Chanshi yulu Dahui Zonggao 大慧宗杲، 85، 96، 100، 111،
-
-127, 131, 152, 261, 267, 320, 324, 368, 370, 374–375, 395, 406, 428, 431 Dainichi Nōnin 大日能忍, 388 Dainiky 大日本校
-
-訂卍版藏經.
-Dai-Nippon kōtei zōkyō Dai-Nippon kōtei zōkyō 大日本校訂藏經 را ببینید،
-
-152, 375 Daitoku-ji 大徳寺, x, xiv, xviii, xx–xxii Daizong 代宗, Emperor, 106, 108, 137, 329 Daji 大寂.
-Mazu Daoyi Daji Jing 大集經، 375 را ببینید.
-همچنین به Dafangdeng مراجعه کنید
-
-داجی جینگ داجوئه 大覺، 39، 73–74، 100، 102، 304–305 Damamūka-nidāna Sutra.
-Xianyu را ببینید
-
-جینگ دامئی فاچانگ 大梅法常، 95 دامینگ 大名 استان، 52–54، 74، 76، 77،
-
-87، 343–344 دامینگ sanzang fashu 大明三藏法數.
-ببینید
-
-Sanzang fashu Damo lun 達磨論، 105 dāna (دادن)، 211 Danxia Chun 丹霞子淳، 423 Danxia heshang wanzhuyin 丹霞和尚翫珠
-
-吟. Wanzhuyin Danxia Tianran را ببینید 丹霞天然, 26, 235,
-
-254–258, 309, 331, 375, 388, 416 Danyuan Yingzhen 耽源應眞, 97, 307 Daoan 道安, 373 Daocan 道璨, 109 Daode 1 ⟧, 109 道德經Daode 1 ⟧, 109, 109 Daode 1, ⟧ 376, 430 دائوکین 道欽, 96, 310 دائوشنگ 道生, 124, 417, 429 دائوشی 道世, 172, 道吾圓智382 دائوو یوانژی  زووو 道吾宗智313 داوکسین 道信، 79–80، 106، 181، 372،
-
-398–399 Daoxing 道興, 338 Daoxuan 道宣, 422 Dapin bore boluomi Jing 大品般若波羅.
-
-See Mohe bore boluomi jing Dapin jing 大品經.
-See Mohe bore boluomi
-
-jing Dari jing shu 大日經疏, 376 Daśabhūmika Sutra, 391 Dasazhe Niqianzi suoshuo jing 大薩遮尼乾
-
-子所說經, 274, 376 Dasheng baifa mingmen lun 大乘百法明門
-
-論. See Baifa lun Dasheng bensheng xindi guan jing 大乘本
-
-生心地觀經, 181–182, 376 Dasheng chengye lun 大乘成業論, 250,
-
-260, 371, 376–377 Dasheng dunjiao song 大乘頓教頌, 249,
-
-377 Dasheng fayuan yilin zhang 大乘法苑義林
-
-章, 162, 377, 382, 424 Dasheng qixin lun 大乘起信論, xxxi, 377,
-
-406; cited, 174, 249, 263, 273 Dasheng wu fangbian beizong 大乘五方便
-
-北宗, 377 Dasheng wusheng fangbian men 大乘無生
-
-方便門, 80, 107, 241, 377 Dasheng yizhang 大乘義章, 250, 377 Dasheng zan 大乘讚, 172, 189, 231, 261,
-
-378, 398 Dasong sengshi lue 大宋僧史略, 128–129,
-
-378, 407 Dasui Fazhen 大隨法眞, 321 Datang shaozhou shuangfengshan caohouxi baolin zhuan 大唐韶州雙峯山曹候溪寶林傳.
-See Baolin zhuan Datong 大通, Chan master, 107 Datong Zhisheng Fo 大通智勝佛.
-See
-
-Tathāgata Mahābhijñājñānabhibhū Dayu 大愚, 42–43, 52, 54, 66–69, 91–93,
-
-256, 314–317, 342 Dayuan 大原, 214 Dayun si 大雲寺, 108–109, 405 Dazhi Chanshi yuyao 大智禪師語要.
-See
-
-Baizhang guanglu Dazhidu lun 大智度論, xxxi, 225, 378,
-
-400–401, 428; cited, 177, 190, 225, 243, 259, 268, 270.
-See also Zhidu lun Dazhu Huihai 大珠慧海, 179, 273, 379, 430 dead bodies, 24, 33, 245, 248, 286 death-dealing demon of impermanence,
-
-9, 158–160 demon: of birth-and-death, 16, 208; of
-
-lust, 176 dependent powers, 20, 227 dependent transformations, 16, 19, 209, 222 Deshan Xuanjian 德山宣鑑 (Deshan of
-
-the second generation), 37, 38, 44, 66, 68, 73, 92, 101, 105, 136, 141, 168, 175–177, 198, 202, 223, 237–238, 245, 251, 270, 285, 296, 300, 301, 303, 318 Deshan Yuanming 德山圓明, 148 Deshan Zongyin 德山總印, 301 Deva Māra, 238 Dezong 德宗, Emperor, 102, 108, 172 dharma: of the Hidden and the Revealed,
-
-205; of mind, 11, 180; of mind-ground, 11, 181; of no-activity, 199; of the sense-fields, 31, 277; of the six pāramitās, 210; ultimate d., 292; unconditioned d., 189; of the universal purity of things, 210; of the universal voidness of self-nature, 210; of the Way, 189 dharmas, pure and impure, 221 dharma assembly, 4, 125 dharma body, 164, 242, 328, 337 dharma gate, 333; of the mind-ground,
-
-182; subtle, 118 Dharma Master Yinzong 印宗法師, 107 dharma realm, 13, 14, 25, 29, 30, 33, 151,
-
-192, 193, 195, 196, 205, 212, 214, 220, 229, 254, 272, 276, 286, 287, 369, 391; of nobirth, 14, 196; of Vairocana, 13, 195 dharma-base, 123 dharma-eye, 21, 28, 68, 235, 256, 268; pure
-
-Dharma Eye, 340 Dharmagupta (Damojiduo 達磨笈多 or
-
-Jiduo 笈多), 279, 381, 393, 408 Dharmagupta-vinaya, 417 Dharmākara, King, 418 dharmakāya, 9, 16, 101, 137, 149, 160–162,
-
-168, 170, 179, 196, 204, 207, 209–210, 222, 247, 303, 394, 404, 406.
-See also body of buddha Dharmakāya Bodhisattva, 192 Dharma-King, 298 Dharmakṣema (Tanwuchen 曇無讖), 130,
-
-374, 394, 404, 426 Dharmamati (Fayi 法意), 381 dharma-nature, 163, 210, 258 dharma-natured bodies, dharma-natured
-
-lands, 9, 17, 162–163, 210 Dharmapāla (Hufa 護法), 366, 371 Dharmarakṣa (Zhu Fahu 竺法護), 381,
-
-384, 398, 401, 406, 421 dharma-realm meditation, Huayan, 390,
-
-429 Dharmaruci (Tanmoliuzhi 曇摩流支),
-
-272, 406 dharma-substance, 253 Dharmavikurvaṇa (bodhisattva), 272 dhyāna (meditation), 62, 79, 212 Di Hao 翟灝, 415 diamond jar, 208 Diamond Sutra, 66, 92, 107, 142, 197,
-
-224–225, 368, 378, 393, 398.
-See also Jingang jing Diamond Sutra Zhou, 92 Diamond Sword of the Vajra King, 40,
-
-308 Diamond-Storehouse Bodhisattva, 230 Dīgha Nikāya, 369 Ding, Elder 定上座, 39, 74, 102, 306 Dīrgha Āgama, 225, 365, 369, 379 Divākara (Dipoheluo 地婆訶羅), 384 Dōgen Kigen 道元希玄, 88, 113, 140,
-
-379–380, 403, 410, 414 Dong Gao 董誥, 406 Dongshan Liangjie 洞山良价, 99–100, 125,
-
-143, 156, 239, 325, 370, 383 Dongshan Shouchu 洞山守初, 303 Dongshan si 東山寺, 106 Dongshan Xuefeng Kong heshang yulu 東
-
-山雪峰空和尚語録.
-See Xuefeng Huikong Chanshi yulu Dongyang Dehui 東陽徳輝, 366 dragon-elephant, 32, 284–285 dragon’s given birth to a golden phoenix,
-
-48, 331 Du Fei 杜朏, Layman, 372 Du Fu 杜甫, 283 Du Mu 杜牧, 297 Du Shun 杜順, 253, 390, 429 Du Xingyi 杜行顗, 384 Dugu Pei 獨孤沛, 109, 405 Dunhuang, manuscripts, 80, 92, 100, 105,
-
-108–109, 137, 142, 181, 191, 195, 206, 215, 222, 224, 233, 240–241, 245, 253, 261, 265, 275, 283, 285, 293, 333, 335, 338, 372, 377, 379–380, 389, 395, 398–399, 403, 405, 413, 415, 419–420, 428 Dunhuang bianwen ji 敦煌變文集, xxxi,
-
-379; cited, 137, 139, 143, 199, 211, 233, 302, 318, 339 Dunhuang duosuo 敦煌掇瑣, 143, 379 Dunwu rudao yaomen lun 頓悟入道要門
-
-論, 273, 379, 430 Dunwu wusheng bore song 頓悟無生般若
-
-頌, 108, 379, 419 Dunwu yaomen 頓悟要門.
-See Dunwu
-
-rudao yaomen lun Dushi fangyu jiyao 讀史方輿紀要, 341, 379 duty-monk, 44, 49, 257, 320–321, 333 Dvādaśanikāya śāstra, 378 E
-
-astern Hall, 52, 54, 74, 77, 343 eight directions, 36, 271, 295 eighteen sense-realms (dhātu), 165 eighth stage of bodhisattvahood, 242 eighty secondary marks of a buddha, 19,
-
-224, 387 Eihei kōroku 永平廣錄, 113, 379 Eihei shingi 永平淸規, 113, 380, 403, 414 Eihei-ji 永平寺, 113, 380 ekayāna, 380–381 Ekottara Āgama, 365, 427 Elder Ding 定上座.
-See Ding, Elder Elder Huo 奯上座.
-See Huo, Elder Elder Taiyuan Fu 太原孚上座.
-See Taiyuan
-
-Fu, Elder Eleven-faced Guanyin, 307, 409–410;
-
-dhāraṇī, 409–410 emptiness, 10, 14, 141, 166, 170, 179, 186,
-
-189, 196, 198, 213, 219, 222, 236, 251, 254, 368–369, 376, 409, 411, 419, 421 empty appearances, 23, 240 empty forms, 20, 30, 227–228, 275 empty names, 16, 19, 25, 28, 174, 208, 221,
-
-254, 264 Enchin 圓珍, 109, 367, 403 Engaku-ji 圓覺寺, xix, 114 enlightenment, 124, 141, 153, 187, 192, 241,
-
-267, 391, 395–398; complete and immediate e., 13, 31, 32, 193, 280, 281, 285; equivalent e., 10, 166, 168–170; gradual e., 107, 194, 215, 425; in Hinayana, 168, 170; initial e., 175; karmic causes of, 313; of Linji, 42–43, 67–69, 91, 315–316; marvelous e., 10, 166, 168–170; of Mazu, 95; original e., 174–175; perfect, supreme e., 171, 190, 213, 214, 244, 270–271, 425; seal of, 195; sudden e., 80, 107, 194, 215, 377, 400, 419, 425, 431; terrace of, 271; in Tiantai, 168; tree of, 107, 241; true e., 213; during work, 324; in Yogācāra, 426 Enmyō kokushi gyōjitsu nenpu 圓明國師行
-
-實年譜, 88, 380, 395 Ennin 圓仁, 64, 90–91, 99, 109, 203, 367,
-
-392, 403–405, 435 Enpuku-ji 圓福寺, xviii, 112 Er zhong ru 二種入, 420 Erru sixing lun 二入四行論, 105–106, 275,
-
-380 esoteric Buddhism, 90, 91, 112, 129, 135,
-
-176, 184, 307, 374, 387 Everett, Edward Warren, xvi, xviii Everett, Eleanor, xvi, xvii evil paths (gati), 212, 231, 243, 280 expedient means (skillful means), 7,
-
-48, 80, 127, 145, 147, 148, 149, 154, 171, 198–199, 212, 231, 267, 273, 280, 325, 330, 368, 376, 377, 381, 414, 430 eye: of the dharma, 209; of knowledge, 209; of prajñā, 209; of the True Dharma, 340.
-See also three eyes eyebrows, loss of, 21, 235 Ezhou Zhuyushan 鄂州茱萸山, 121 F
-
-ahai 法海, 80, 81, 109, 399 Fahua jing 法華經, 380–381, 400.
-See also
-
-Lotus Sutra Fahua xuanzan 法華玄贊, 282, 381, 400 Fahua yishu 法華義疏, 327, 381 faith, 127, 155–156, 168, 172, 174–175 Faju 法炬, 384 Fan Ye 范曄, 390, 408 Fang La 方腊, 411 Fang Xuanling 房玄齡, 393 Fangguang bore jing 放光般若經, 186, 382,
-
-401 Fangzhang 方丈, mythical mountain, 332 Fanwang jing 梵網經, 181, 382 Farkas, Mary, xvi–xvii Faru 法如, 372 Faxian 法顯, 381, 404, 417–418 Faxiang 法相 school of Buddhism, ix, 61,
-
-162, 280, 371, 377, 381; and the doctrine of the five natures (wuxing 五性), 280–281; and Linji, 280 Fayan Chanshi yulu 法演禪師語錄, 257,
-
-382, 419 Fayan 法眼 school of Chan, vii, 78–79,
-
-105, 406, 431 Fayan Wenyi 法眼文益, 78–79, 105, 427,
-
-431 Fayuan yilin 法苑義林.
-See Dasheng
-
-fayuan yilin zhang Fayuan zhulin 法苑珠林, 172, 382 Fazang 法藏, 161, 205, 391 Fazhu jing 法住經.
-See Fo lin niepan ji
-
-fazhu jing Feiyin Tongrong 費隱通容, 114 Fen 汾, 8, 151–152 Fenggan 豊干, 389.
-See also Hanshan, Shide Fenglin 鳳林, 50, 336–338 Fengxue Yanzhao 風穴延沼, 44, 78, 85,
-
-103, 134, 144, 146, 150–151, 318–319, 340–341 Fenyang Shanzhao 汾陽善昭, 78, 85, 104,
-
-112, 149, 232, 383, 421 Fenyang Wude Chanshi yulu 汾陽無徳禪
-
-師語録, 383 Fenyang’s Eighteen Questions, 232 Fifth Patriarch, 95, 121, 138, 240, 261 fifty-two stages of enlightenment, Tiantai,
-
-168 Final Age of the Law, 146 First Buddhist Council, 392 First Patriarch, ix, 118, 342.
-See also Bodhidharma First Statement, 7, 28, 144–145, 149, 151,
-
-264–265 First Zen Institute of America, x, xvi,
-
-xx–xxi, 433 First Zen Institute of America in Japan,
-
-xi, xiv, xxi, xxix, 434 five deadly sins, 177, 187 five grave sins, 274 five heinous crimes (pañcānantarya-
-
-karmāni), 12, 30, 186–187, 273–275, 280 Five Houses of Chinese Chan, vii, 78–79,
-
-108, 406, 417 Five Houses and Seven Schools, ix, 121 five hundred bodhisattvas, 279–280 five kinds of food for renunciants, 243.
-
-See also food Five Mountains, Chinese, 85 Five Mountain literary movement, Japanese, 112 five natures, 31–32, 280–281, 285–286 Five Periods and Eight Teachings of
-
-Tiantai, 414 five powers, 225, 227 Five Ranks, 104, 143, 151, 369, 383 five sense organs, 127–130, 373, 394 five skandhas, 20, 130, 228–229, 258, 280;
-
-seepage of, 20, 228 five spiritual roots (pañcendriyāni), 127 five vital organs, 129, 177, 267 five-colored radiance of the Tathāgata, 130 Fo lin niepan ji fazhu jing 佛臨涅槃記法住
-
-經, 207, 383 Fochui banniepan lueshuo jiaojie jing 佛垂
-
-般涅槃略説教誡經.
-See Foyijiao jing Fodi jing lun 佛地經論, 383 Foding zuisheng tuoluoni jing 佛頂最勝陀
-
-羅尼經.
-See Foding zunsheng tuoluoni jing Foding zunsheng tuoluoni jing 佛頂尊勝陀
-
-羅尼經, 203, 384, 432 Foguo Keqin Chanshi xinyao 佛果克勤禪
-
-師心要, 136, 384 Foguo Yuanwu Chanshi yulu 佛果圜悟禪師
-
-語録.
-See Yuanwu Foguo Chanshi yulu Foguo Yuanwu Keqin Chanshi biyan lu 佛
-
-果圜悟克勤禪師碧巖錄.
-See Biyan lu Foguo Yuanwu Zhenjue Chanshi xinyao
-
-佛果圜悟眞覺禪師心要.
-See Foguo Keqin Chanshi xinyao food: of delighting-in-samādhi, 243; of
-
-eight ways of emancipation, 243; of joy, 243; of meditation, 243; of recollection, 243; of reflection, 243; of rejoicing, 243; of rejoicing-in-the-dharma, 243; of resolve, 243; of thought, 243 forbearance (kṣānti), 212 Fori Qisong 佛日契崇, 372 formlessness, 23, 29, 80, 213, 239, 271;
-
-samādhi of, 182 forty-eight vows of Dharmākara, 418 Foshuo da anban shouyi jing 佛説大安般守
-
-意經.
-See Da anban shouyi jing Foshuo daban niyuan jing 佛説大般泥洹
-
-經. See Niepan jing Foshuo guan wuliangshou fo jing 佛説觀無
-
-量壽佛經.
-See Guan wuliang shou jing Foshuo guanfo sanmeihai jing 佛説觀佛三
-
-昧海經.
-See Guanfo sanmeihai jing Foshuo Mile dachengfo jing 佛説彌勒大成
-
-佛經.
-See Mile dachengfo jing Foshuo Mile xiasheng jing 佛説彌勒下生經.
-
-See Mile dachengfo jing Foshuo Shiyimian Guanyin shenzhou jing
-
-佛説十一面觀世音神呪經.
-See Shiyimian Guanyin shenzhou jing Foshuo wuliangshou jing 佛説無量壽經.
-
-See Wuliangshou jing Foshuo Yangjueji jing 佛說鴦崛髻經, 279,
-
-384, 424 Foshuo Yangjuemo jing 佛說鴦崛摩經, 279,
-
-384 Foshuo zhufa benwu jing 佛説諸法本無經.
-
-رجوع کنید به *ژوفا ووژینگ جینگ* (Zhufa wuxing jing)؛
-چهار دسته (طبقه‌بندی)، ۱۵۰–۱۵۱؛
-چهار قلمرو دارما، ۱۵۱، ۳۶۹؛
-چهار وظیفه یا سپاسگزاری، ۳۷۶؛
-چهار عنصر (اصلی)، ۹، ۱۴–۱۵، ۲۳،
-
-۱۶۳–۱۶۴، ۱۹۷، ۲۰۰–۲۰۲، ۲۲۹، ۲۴۰؛
-چهار شیوه رفتار (هیئت)، ۲۲۲؛
-چهار بنیادِ حضور ذهن، ۴۱۲؛
-چهار ثمره مقام قدیسی، ۱۶۸–۱۶۹.
-همچنین ببینید
-
-چهار مرتبه دستیابی (چهار کارکرد)، ۱۶۴؛
-چهار مرتبه دستیابی، ۱۶۸–۱۶۹؛
-چهار نوع خوراک برای ساکنان
-
- جهان، ۲۴۳ (همچنین ببینید: خوراک)؛
-چهار روش آموزش (تیان‌تای)،
-
- ۳۸۷؛
-چهار شیوه زایش، ۲۳، ۲۴۱؛
-چهار نیاز اساسی، ۱۹۴–۱۹۵؛
-چهار موضوع مراقبه، ۲۲۲، ۲۶۸،
-
- ۴۱۱–۴۱۲؛
-چهار گروه مؤمنان، ۸۱؛
-چهار مرحله، ۱۴، ۲۰۰–۲۰۱؛
-چهار تمرین بودی‌دارما، ۳۸۰؛
-چهار فریاد، ۱۳۴، ۳۰۸؛
-چهار مرحله آگاهی (هشیاری)، ۲۶۸–۲۶۹؛
-چهار گزاره، ۱۵۰–۱۵۱؛
-چهار آموزه، ۳۸۷، ۴۱۱، ۴۱۴؛
-مکتب چهار رساله، ۳۷۸؛
-چهار نوع سامادهی (تیان‌تای)، ۳۸۷؛
-چهار حکمت، ۲۲۹، ۳۸۳؛
-رابطه چهارگانه مهمان و میزبان، ۱۳۴ (همچنین ببینید: مهمان و میزبان)؛
-
-چهارمین پاتریارک (پیشوای معنوی)، ۱۰۶؛
-روباه‌ها، ارواح روباه‌مانند، ۱۰، ۱۸، ۲۰، ۲۱، ۲۲، ۱۷۶،
-
-۱۷۸، ۲۱۷–۲۱۸، ۲۲۷، ۲۲۸، ۲۳۵، ۲۳۷، ۲۳۸، ۲۷۸، ۲۹۰، ۳۲۳؛
-فوکسینگ لون (Foxing lun) 佛性論، ۲۴۹، ۳۸۴–۳۸۵؛
-فویی‌جیائو جینگ (Foyijiao jing) 佛遺教經، ۳۸۳، ۳۸۵، ۳۸۸؛
-فوزو لیدای تونگ‌زای (Fozu lidai tongzai) 佛祖歴代通載، ۴۰۹؛
-فریزر، دانا آر.، xi، xxiv، xxix، ۴۳۵؛
-فو داشی (Fu Dashi) 傅大士، ۶، ۱۳۰، ۱۴۱–۱۴۲، ۲۲۴–۲۲۵،
-
-۳۹۸، ۴۰۷، ۴۲۰؛
-فو داشی لو (Fu Dashi lu) 傅大士錄، 142 فو داشی شین وانگ مینگ 傅大士心王銘.
-ببینید
-
-Xinwang ming Fu Xi 傅翕, 142, 407 Fuke 普化 مدرسه، 97, 113 Fuli 復禮, 161, 409 عملکرد کل بدن
-
-بودا-طبیعت، 245-246 تاریکی بنیادی (avidyā)، 249 Fuzhou Xuansha Zongyi Dashi guanglu
-
-福州玄沙宗一大師廣録.
-Xuansha Zongyi Dashi guanglu Fuzhu Wang Changshi 府主王常侍 را ببینید.
-ببینید
-
-وانگ چانگشی جی
-
-an Bao 干寶, 205, 413 Gaṇḍa-vyūha Sutra.
-Huayan Jing Ganquan Zhixian را ببینید 甘泉志賢, 266 Gao’an Tantou Dayu 高安灘頭大愚
-
-(Gao’an Dayu 高安大愚).
-به دایو گائوسنگ ژوان 高僧傳، xxxi، 385 مراجعه کنید.
-ذکر شده،
-
-118، 172 گائوزونگ 高宗، امپراتور (سلسله تانگ)،
-
-409; (سلسله آهنگ)، 110 دروازه سه راز، 7، 148–150 گاتی، 143، 158، 180، 211، 243، 267، 280، 428.
-
-همچنین به مسیرهای هستی Gautama Prajñāruci (Qutan Boreliuzhi 瞿 مراجعه کنید
-
-曇般若流支)، 428 گوتاما ساغادوا (Qutan Sengqie)
-
-Tipo 瞿曇僧伽提婆)، 427–428 Genben shuo yiqie you bu nituona 根本說
-
-一切有部尼陀那، 194، 385 گیا (آیه)، 123 گی (کره روشن)، 16، 208 ارواح، 22، 169، 227، 237–238 Gidō Shūshin 義堂周信، 88-88، 88، 391 後醍醐، امپراطور، 113 گودایزان ننبوتسو، 91 خدا، 6، 19، 28، 29، 32، 89، 127، 142، 143، 158،
-
-192, 198, 225, 227, 241, 243, 251, 264, 270, 285, 292; از بهشت ​​برهما، 271; از [قلمرو] ترایاستریمشا (Trayastrimśās)، ۲۹۱؛
-گوجو (Gojō) 五條، امپراتریس، ۹۱؛
-جوجه طلایی که
-
-پوسته لاجوردی را می‌شکند، ۳۳۲؛
-تاتاگاتای «دانه طلایی» (Golden Grain Tathāgata) 金粟如來 (ویمالاکی‌رتی)، ۱۴۱؛
-گاو نر طلایی، ۴۸، ۳۳۰–۳۳۱؛
-شیرِ یال‌طلایی که بر زمین
-
-چمباتمه زده است، ۴۰، ۳۰۸؛
-گونگ‌چنگ یی (Gongcheng Yi) 公乘億، ۷۴، ۱۰۱–۱۰۲؛
-گوتاما بودا، xvii؛
-گوتو زویگان (Gotō Zuigan) 後藤瑞巖، x، xx، xxii؛
-گو-اودا (Go-Uda) 後宇多، امپراتور، ۱۱۳–۱۱۴؛
-درخت بزرگ بودی، ۲۴۱؛
-آن وجودِ سرشار از شفقتِ عظیم (Great Compassionate One)، ۴، ۱۲۸؛
-همچنین نگاه کنید به: آوالوکیتشوارا (Avalokiteśvara)؛
-
-فجایع عظیم ادواری، ۲۲۶؛
-مرگ بزرگ، ۲۴۵؛
-خرد ذاتیِ عظیم، ۲۵۴؛
-امرِ عظیم (Great Matter)، ۳–۴، ۱۱۷–۱۱۸، ۱۲۵؛
-سوترا (رساله)ی کمالِ عظیمِ خرد؛
-نگاه کنید به: «بوره جینگ» (Bore jing)؛
-
-استاد بزرگ «که» (Ke) 可大師، ۱۵۶؛
-راه بزرگ، ۵۰، ۱۵۶، ۱۷۸، ۲۰۲، ۲۲۲، ۲۶۰، ۳۳۸؛
-باد عظیم، ۴۴، ۳۱۸–۳۲۰؛
-«گو چینگ‌لیانگ جوآن» (Gu qingliang zhuan) 古清凉傳، ۲۰۳، ۳۸۶،
-
-۳۸۷، ۴۰۵، ۴۲۲؛
-«گو زویو» (Gu Zuyu) 顧祖禹، ۳۷۹؛
-«گوان جینگ» (Guan jing) 觀經.
-Guan wuliang shou را ببینید
-
-جینگ گوان وودانگ 關無黨، 367 گوان وولیانگ شو جینگ 觀無量壽經، 209،
-
-384, 386, 418 Guanchang xianxing ji 宮場現形記, 219,
-
-386 Guanding 灌頂, 170, 373, 388, 401, 412, 414 Guanfo sanmeihai Jing 觀佛三昧海經, 226,
-
-384، 386–387 گوانگ چینگلیانگ ژوان 廣清涼傳، 146، 203،
-
-386, 387, 422 Guangdeng lu 廣燈錄.
-تیانسنگ را ببینید
-
-guangdeng lu Guangdong tongzhi 廣東通誌, 109, 387 Guangtong Fashi 光統法師, 329 Guangzan jing 光讃經.
-See Mohe bore
-
-boluomi jing Guannan, Venerable 關南長老, 253, 392 Guanshiyin pusa pumen pin 觀世音菩薩普
-
-門品, 170, 381, 388 Guanxi Zhixian 灌溪志閑, 74, 102 Guanxin lun 觀心論, Northern school
-
-text, 107, 387, 405; Tiantai text, 387 Guanxin lun yi ming jianru lun 觀心論
-
-亦名煎乳論.
-See Guanxin lun (Tiantai text) Guanyin 觀音 (Guanshiyin 觀世音), 39,
-
-128–129, 185, 203, 306–307, 310, 387, 409–410; Eleven-faced Guanyin, 307; Twelve-faced Guanyin, 39, 306–307.
-See also Avalokiteśvara Guanyin jing 觀音經.
-See Fahua jing Guanyin jing shu 觀音經疏.
-See Guanyin
-
-yishu Guanyin si 觀音寺, 75, 101 Guanyin yishu 觀音義疏, 170, 247, 367,
-
-388, 405 Guanyin yuan 觀音院, 94, 99 Gude chanyuan 古德禪院, 92 guest, 190; guest examines guest, 24, 247 guest and host, 5, 7, 12, 21, 23, 36, 51, 54,
-
-133–134, 144, 188, 232, 245–246, 297, 339; Fourfold Relation of Guest and Host, 134; guest examines host, 24, 246; host examines guest, 24, 247 Guifeng Zongmi 圭峰宗密, 93, 108, 121,
-
-129, 174, 192, 245–246, 252–253, 370–371, 406, 425, 429 Guishan Dayuan Chanshi jingce 潙山大圓
-
-禪師警策.
-See Guishan jingce Guishan jingce 潙山警策, 118, 388 Guishan Lingyou 潙山靈祐, 34, 43–47,
-
-51, 68, 71, 92, 94–97, 118, 136–137, 141, 159–160, 223, 290–291, 315, 317–320, 322–325, 327–328, 338–339, 388, 424 Guisi leigao 癸巳類稿, 281, 388 Guiyang 潙仰 school of Chan, vii, 78–79,
-
-96–97, 406, 417, 424 Guizong si 歸宗寺, 105, 256 Guizong Zhichang 智常歸宗, 26, 91, 184,
-
-254, 256.
-See also Lushan Zhichang Gujiyin 孤寂吟, 255, 388 Gulin Qingmao 古林淸茂, 114 Guṇabhadra (Qiunabatuoluo 求那跋陀
-
-羅), 126–127, 242, 278–279, 395–398, 408, 424, 427 guṇas (objects of sensory perception), 165 Gunavarman (Qiunabamo 求那跋摩), 426 Guo Ningzhi 郭凝之, Layman, 417, 424 Guo Tianxi 郭天錫, 87, 89, 112 Guoqing si 國清寺, 389 Guyin Yuncong 谷隱蘊聰, 83, 110, 414 Guzunsu yulu 古尊宿語錄, xxxi, 65, 86,
-
-371, 388–389, 411; cited, 88, 91, 113, 127–129, 134, 153–154, 157, 162, 164, 179, 190, 194, 197, 210, 219, 233, 245, 250, 264, 275, 277, 280, 287, 296, 301–303, 306, 322–323, 329, 336, 341, 366, 375, 380, 390, 392, 395, 402, 404, 427 Guzunsu yuyao 古尊宿語要, xii, 86, 88,
-
-296, 388, 389, 402, 411, 422–423 H
-
-aihui si 海會寺, 105, 382 Haiyun Yinjian 海雲印簡, 87, 111 Hakuin Ekaku 白隱慧鶴, 143 half-sitting, half-walking Tiantai meditation, 387 Han dynasty, 60, 89, 96; Eastern Han, 60;
-
-Later Han, 281, 373, 390, 394, 399 Han Wudi 漢武帝, Emperor, 408 Han Yu 韓愈, 297 Han Yunzhong 韓允忠, 103 Hangzhou 杭州, 68, 85, 87, 93, 95–96,
-
-110–111, 113, 366; Ten Temples of, 85 Hanlin Academy, 102, 366 Hanshan 寒山, 319, 389, 415 Hanshan shi 寒山詩, 248, 389, 407 Hanshan shi ji 寒山詩集.
-See Hanshan shi Hao Yixing 郝懿行, 249, 428 Hattō Enmyō 法燈圓明.
-See Shinchi
-
-Kakushin Hattō 法燈 lineage, 113 He Hongjing 何弘敬, 102–103 head of the lower hall, 334–335 head of the upper hall, 334 head-seat, 133 Hebei 河北, 47, 52, 54, 63, 64, 69, 71–72,
-
-74–75, 84–85, 87, 96–97, 100–101, 107– 108, 110, 117, 119, 128, 327, 333, 342 Hebu jinguangming jing 合部金光明經.
-See
-
-Jinguangming jing Hell of Uninterrupted Torment, 187, 276,
-
-282. See also Avīci Hell hell-dwellers, 144, 158, 231, 241, 428 Henan 河南, 47, 54, 66, 69, 75–76, 92–93,
-
-97, 102, 106, 108, 128, 133, 152, 255, 297, 327, 329 Henandao 河南道, 65 Hengyue Huisi 衡嶽慧思, 193 Heyang 河陽, Elder, 35, 73, 294 Heze Dashi xianzong ji 荷澤大師顯宗記.
-
-See Xianzong ji Heze 荷澤 school, 93, 108, 121, 246,
-
-370–371, 425, 429.
-See also Southern school Heze Shenhui 荷澤神會, 80–81, 107–109,
-
-163–164, 215, 252–253, 377, 389, 399–400, 403, 405, 419 Heze Shenhui Chanshi yulu 荷澤神會禪師
-
-語錄, 109, 377, 389 Hezhong 河中, 75–76, 102 Hinayana, xvii, 95, 122–123, 168, 187, 212,
-
-269، 283، 286، 370، 378، 385 موانع (avaraṇa)، 213; رهایی، 214; از نام‌ها، 31, 277; کارما گذشته، 239، 280; از زندگی‌های قبلی، 280 هوجو ساداتوکی 北條貞時، 114 هوجو توکیوری 北條時賴، 114 یادگار مقدس (شاریرا)، 235 خانه نشین، 12–13، 21–22، 27، 27، 32،
-
-188-189, 194, 198, 235, 238, 251, 261, 284, 308.
-همچنین رجوع کنید به śramaṇa Hongren 弘忍, 79-80, 95, 106-107, 121,
-
-181، 372، 398-399.
-همچنین نگاه کنید به پنجمین پاتریارک هنگجی ژنجو 宏智正覺, 111 هنگژو 洪州, 67, 90–91, 93, 95 Hongzhou 洪州 مدرسه چان، 246,
-
-370-371، 429 شاه بلوط آبی شاخدار، 17، 210 میزبان، 5، 7، 12، 21، 23-24، 36، 51، 54، 131،
-
-133-134, 141, 144, 188, 232, 245-247, 297, 339; میزبان بررسی میزبان، 24، 247 Hottō Enmyō 法燈圓明.
-شینچی را ببینید
-
-Kakushin Hou Han shu 後漢書, 108, 389, 390, 408 houses: of Chan, 3, 120, 121; چینی
-
-موسیقی زیتر، 121; پنج خانه چینی چان، 78-79، 108، 406، 417; پنج خانه و هفت مدرسه، ix، 121; Four Houses, 78 Hu Sanxing 胡三省, 249, 431 Hu Shi 胡適, 215, 389, 434 Huangbo Duanji Chanshi Wanling lu 黄蘗
-
-斷際禪師宛陵録.
-Wanling lu Huangbo Duanji yulu 黃檗斷際語錄 را ببینید.
-ببینید
-
-Huangbo Xiyun Chanshi yulu Tree Huangbo, 26, 258 Huangbo Xiyun 黃檗希運 (Duanji 斷
-
-際)، ix، xiii، 3، 6، 34، 40-49، 52، 54، 67-69، 71-74، 81، 83، 91-95، 100، 102، 110، 120-49، 52، 54، 121-121، 159، 164-165، 167-168، 171، 179-180، 182، 190، 194، 197، 199، 203، 210-211، 220، 230، 236، 232، 232، 232، 241، 272–273, 280, 289–291, 310–312, 314–318, 320–331, 334, 342, 372, 390, 402, 412, 415–416 Huangbo Xiyuluun ⧡
-
-師語錄، 93، 390 黃檗希運禪Huanglong Huinan 黃龍慧南، 78، 104–105 Huanglong 黃龍 خط Linji Chan، 78،
-
-105، 111 دکترین Huayan، 370-371، 392 Huayan fajie guanmen 註華嚴法界觀門،
-
-390, 429 Huayan fajie xuanjing 華嚴法界玄鏡، 205،
-
-390, 429 Huayan Jing 華嚴經, 105, 130, 164, 184, 196,
-
-203، 209، 230، 231، 254، 286، 287، 366، 374، 390-391، 420.
-همچنین به Dafangguang fo huayan jing, Avataṃsaka Sutra Huayan jing 華嚴經-191,374 مراجعه کنید.
-جینگ شو 華嚴經疏.
-Dafangguang fo huayan jing suishu yanyi chao Huayan jing tanxuanji 華嚴經探玄記، 243 را ببینید،
-
-391 هوایان جینگ ییهای بایمن 華嚴經義海百
-
-門, 161, 205, 391 Huayan 華嚴 مدرسه، ix, 61, 66, 93, 121, 129,
-
-145، 149، 151، 161، 203، 205، 253، 285-286، 367، 369، 370، 371، 374، 390-392، 407، 425، 427 ⦁ Huayan، 329 ⦁ 329 Huayan Zhizang 華嚴智藏華嚴院, 333 Huijiao 慧皎, 385 Huiju 慧炬 (Zhiju 智炬), 119, 367 Huijue 慧覺, 286, 🧦1,38  264-265، 329، 372،
-
-慧可398-399.
-همچنین نگاه کنید به پاتریارک دوم Huilin si 慧林寺, 235, 255 Huiming 慧明, 175 Huineng 慧能, ix, 80–81, 106–109, 119,
-
-138, 175, 181–182, 215, 240–241, 261, 367, 399–400, 428 Huishi Shiming 晦室師明, 86, 111, 422 Huiwen  Huiwen  晦翁悟明, 100, 慧文431 Huixiang 慧祥, 203, 386 Huiyan 慧嚴, 208, 404 Huiyan Zhizhao 晦巖智昭, 406 Huizong 徽宗, , ⟧ Emiran 73، 78، 92، 94-95، 97، 100-101،
-
-湖南111، 138، 172 شبح گرسنه، 13، 20، 25، 144، 187، 192، 230،
-
-254. همچنین رجوع کنید به preta Hunlun 渾崙, 38, 304 Huo, Elder 奯上座, 74 Huo’an Shiti 或庵師體, 422 Huozhi zhuan 貨殖傳, 283 Huozhuyin ,39 Shaolong 虎丘紹隆, 111, 425 獲珠吟Hurvitz, Leon, xxii, 194, 224, 434 Hutuo 滹沱 رودخانه، 52, 69, 117, 342
-
-ایچانتیکا (Icchantika)، 124، 381، 404؛
-راهب ایچانتیکا، 282؛
-جهل (آویدیا)، 32، 175، 187، 241، 249،
-
-256، 263؛
-جهل بنیادین، 241.
-همچنین نگاه کنید به: آویدیا؛
-دگرگونی‌های وهمی، 19، 26، 224،
-
-254–255، 259، 279؛
-ماهیت نامعین، 280؛
-هند، vii، 60–61، 122، 135، 203، 208،
-
-214–215، 272، 386، 390، 395، 421، 433؛
-به عنوان «سرزمین غربی»، 28، 180، 264؛
-بودیسم هندی، vii، 151، 168، 194، 320،
-
-326، 417؛
-استادان دیانای (dhyāna) هندی، 62؛
-پیشوایان (پاتریارک‌های) هندی، 118–119، 182، 205، 244،
-
-263, 269, 340, 367, 372, 399, 409, 417, 423, 428, 431, 432 Indra, 19, 226, 282 Indriya, 165, 394 informal discourses, talks, 131, 150, 375,
-
-383, 390, 402, 423, 425 Ingen Ryūki 隱元隆琦.
-See Yinyuan Longqi Iriya Yoshitaka 入矢義高, x, xi–xii, xxi, xxiii–xxiv, xxvi, xxix, 59, 131, 136, 156, 171, 174, 179, 198, 234, 339, 434, 435 Issan Ichinei 一山一寧.
-See Yishan Yining J ade hare pushes open the blue sea gate, 332 Jambudvīpa, 234 Japanese Rinzai Zen, x, 78, 88–89, 105,
-
-111, 113–114, 143, 154, 167, 333–334, 369, 395, 419 Japanese Tendai, 90–91 Jātaka, 124 Jayata (Sheyeduo 闍夜多), 269 Je-gwan 諦觀, 269, 414 Ji 齊 (of Dongchan), 296 Jiang Shen 蔣伸, 75–76, 102 Jiang Yi 蔣乂, 102 Jiangnan 江南, 67, 105 Jiangxi chanyuan 江西禪院, 75–76 Jiangxi Mazu Daoyi Chanshi yulu 江西馬
-
-祖道一禪師語錄.
-See Mazu yulu Jianzhong Jingguo xudeng lu 建中靖國續燈
-
-録, 417, 431 Jianzong 鑒宗, 310 Jiashan Shanhui 夾山善會, 74, 100–101,
-
-167, 324 Jiashe jie jing 迦葉結經, 130, 392 Jiashe Moteng 迦葉摩騰, 189, 412 Jiatai pudeng lu 嘉泰普燈録, 417, 431 Jijie lu 撃節録, 383 Jikaku Daishi 慈覺大師.
-See Ennin Jikaku Daishi shōrai mokuroku 慈覺大師
-
-將來目錄, 91, 367, 392 Jin shu 晉書, 296, 392 Jing 静, 432 Jingang jing 金剛經, 66, 142, 224, 393 Jingde chuandeng lu 景德傳燈錄, xxxi, 64,
-
-89, 393, 414, 417, 431; cited, 91, 93–94, 97, 99–102, 109, 118, 120–121, 129–131, 136, 138, 143–145, 147–148, 150, 153, 155, 159– 160, 163–167, 171–172, 184–186, 192–193, 211, 219–220, 234, 237, 239, 245, 248, 253, 255–256, 258, 261–262, 264–266, 269, 288–289, 292, 294–298, 301–302, 305, 307, 309–310, 313–315, 317–319, 321–323, 326–327, 330–331, 333, 337–340, 369, 394, 421, 430 Jinghui Fayan Chanshi zongmen shigui
-
-lun 淨慧法眼禅師宗門十規論.
-See Zongmen shigui lun Jingjue 淨覺, 105, 154, 398 Jingluan bu’er 淨亂不二, 214 Jingqing Daofu 鏡淸道怤, 103, 177 Jingshan Hongyan 徑山鴻諲, 325 Jingtu lun zhu 淨土論註.
-See Wangsheng
-
-lun zhu Jinguangming jing 金光明經, 207, 394 Jinguangming zuishengwang jing 金光明最
-
-勝王經.
-See Jinguangming jing Jingzhou 荊州, 106, 108, 401 Jingzhuan shici 經傳釋詞, 191, 394 Jinling 金陵, 105, 332–333 Jinniu 金牛, 51, 339 Jiu Tang shu 舊唐書, 70, 94, 133, 152, 394,
-
-413, 420 Jiu Wudai shi 舊五代史, 71, 98, 394–395,
-
-398, 416 Jizang 吉藏, 327, 381 Jizhou 吉州, 97, 106 jñāna, 212, 225, 242, 394 Jñānagupta (She’najueduo 闍那崛多), 381,
-
-430 Jōwa ruishu soon renpōshū 貞和類聚祖苑
-
-聯芳集, 112, 395 Jue’an Baozhou 覺岸寶洲, 409 Jueduo Sanzang 崛多三藏, 214 Juefan Huihong 覺範慧洪, 94, 369, 409 Jueguan lun 絕觀論, 287, 395 Juexin 覺心, Laywoman, 389 Juhō kaisan Hattō Enmyō Kokushi gyōjitsu
-
-nenpu 鷲峰開山法燈圓明國師行實年譜.
-See Enmyō Kokushi gyōjitsu nenpu Junna 淳和, Empress, 91 Jurchen, 111, 152 Jushe lun 俱舍論, 225, 241, 395–394 Jushi zhuan 居士傳, 94, 394 K
-
-aifeng, 開封, 76, 85, 111 Kaihe ji 開河記, 294, 394 Kaiyuan si 開元寺, 94–95, 108 Kakushin 覺心.
-See Shinchi Kakushin Kālayaśas (Jiangliangyeshe 畺良耶舍), 386 kalpa, 8, 27, 29, 143, 157, 158, 166, 260, 261,
-
-270, 275, 283, 328; asaṃkhyeya k., 10, 19, 21, 170, 223, 231, 328; k. of destruction, 262; minor, 271 kalpa-stone, 223 kalyāṇamitra (good friend), 174 kāmadhātu (sense realm), 158 Kamakura, xix, 88, 112–114 Kameyama 龜山, Emperor, 113 Kanadeva (Jianatipo 迦那提婆), 269 Kanaseki Hisao 金関寿夫, x, xi, xxi, xxix Kang Mengxiang 康孟詳, 130, 429 Kapilavastu, 217 karma, 10, 12–13, 17–18, 29–30, 32, 42,
-
-۱۵۳–۱۵۴، ۱۷۱، ۱۷۳، ۱۸۶–۱۸۷، ۱۸۹، ۱۹۴، ۲۱۰، ۲۱۲–۲۱۳، ۲۱۶–۲۱۷، ۲۲۱، ۲۲۷، ۲۳۹، ۲۶۸، ۲۷۳، ۲۷۵، ۲۸۰، ۲۸۲، ۳۱۳، ۳۳۸، ۳۷۶–۳۷۷، ۳۹۴؛
-کارمای تولد و مرگ، ۱۷، ۱۷۳، ۲۱۰؛
-[کارمای] مرگ، ۱۸۹؛
-کارمای دوزخ‌ساز، ۱۳، ۱۹۴؛
-کارمای دوزخ، ۱۷، ۲۱۲، ۲۶۷؛
-کارمای گذشته، ۱۰، ۴۲، ۱۷۱، ۲۲۷، ۲۳۹، ۲۸۰، ۳۱۳؛
-کارمای پاک، ۱۷، ۲۱۲–۲۱۳؛
-از سامسارا، 249 فعالیت آفریننده کارما، 10، 171، 173 موجود کارما آفرین، 12، 188-189 کارما-طبیعت، 263 قرابت کارمایی، 314 علیت کارمایی، 428 آگاهی کارمایی، 27، 263 انسداد کارما، 33 夾山鈔, 167, 394 Kāśyapa, 392.
-همچنین رجوع کنید به Mahākāśyapa Kāśyapa Buddha, 290 Kāśyapa Mātanga, 189, 412 Kattō gosen 葛藤語箋, 115,23943, همچنین ببینید: میدان بدن Kenchō-ji 建長寺, 88, 114 Kennin-ji 建仁寺, 88, 112–114 King Māra, 270 King of Geese, 12, 188–189 Kissa yōjōki 喫茶養生記⟓4kleing,35 126، 212–214، 249 کوان 公案، xi، xix، xxv، xxvii، 99، 102، 104،
-
-110-113، 127، 144، 238، 246، 252، 308، 326، 375، 383، 394، 401، 417، 423، 424، 425، 431.
-مجموعه‌های، 100، 104، 110، 112-113، 146، 367-369، 372، 379، 383، 394-395، 401، 406، 418، 422، 426، 43.228، 4328، 428، 426، 4328، 426، 428، 426، 428، 428 یولو، وومن گوان، و ژئودو بایزه سانگگو کوآن-درون نگر چان، 111 کوکوکو جی 興國寺، 88، 113، 419 کنگگو جی 空谷集، 112، 394، 424 کونگزی ژیانگ شوی 
-
-相問書، 233 Kōno Mukai 河野霧海، xviii Kōshō Chidō 光紹智堂، 380 Kōshō-ji 興聖寺، 孔子項託113، 380، 414 Kōshō Chidō 395 kṣana (فور فکر)، 156، 160، 166 kṣānti (مدارا)، 212 校訂臨濟錄Kśitigarbha (Dizang 地藏)، 203; K. و
-
-Mount Jiuhua، 203 Kūge 空花, xviii Kūge nichiyō kufū ryakushū 空華日用工夫
-
-略集, 112, 395 Kuiji 窺基.
-رجوع کنید به Ci’en Dashi Kuiji Kumārajīva (Jiumoluoshi 鳩摩羅什)، 118،
-
-124، 127، 159، 177، 186، 191، 195، 202، 222، 224، 231، 271، 367، 373، 378، 381-382، 385، 393، 202، 309 416–417, 419, 427, 429–430 Kuśinagara, 19, 223 Kuyai heshang manlu 枯崖和尚漫錄, 267,
-
-395 Kuyai Yuanwu 枯崖圓悟, 395
-
-L
-
-abor, monastic, vii, 44, 45, 62, 79–80, 90, 107, 320–321, 323–324, 435 Lamp records, 414, 417, 431–432 lands, 13, 163; Buddha l., 9, 17, 130,
-
-162-163، 195، 210، 243، 244، 415، 418; از تبدیلات وابسته، 19، 222; دارما l., 9, 17, 162-163, 210; رهایی، 16، 25، 209، 254; از عدم تمایز، 16، 209; راز محض، 16، 209; [ماندالای] خلوص، ۲۵، ۲۵۴؛
-[ماندالای] نیروهای فراطبیعی، ۲۵، ۲۵۴؛
-ماندالایِ دارایِ سرشتِ خویشتن (خود-سرشت)، ۱۶۲؛
-[ماندالای] سه‌چشم، ۱۶، ۲۰۸–۲۰۹؛
-[ماندالای] وایروچانا، ۲۵، ۱۹۵، ۲۵۴؛
-لانگ‌ژو 朗州، ۶۸، ۹۲، ۱۰۰، ۳۰۱؛
-سوترا لانکاواتارا، ۱۰۵، ۱۲۶، ۲۴۲، ۲۷۳، ۲۷۸،
-
-۲۸۰، ۲۹۷، ۳۴۲، ۳۹۵–۳۹۸، ۴۰۶.
-(نیز بنگرید به: لنگ‌چیه جینگ)؛
-فانوس‌ها، ۲۱، ۱۷۷، ۲۳۴؛
-لان‌شی دائولونگ 蘭溪道隆، ۸۸، ۱۱۴؛
-لائوتزو 老子، ۳۷۶؛
-لاجورد، ۲۷۰، ۳۳۱–۳۳۲؛
-هانِ متأخر 後漢، ۱۳۰، ۲۸۱، ۳۷۳، ۳۹۰، ۳۹۵، ۳۹۹؛
-لیمن پانگ (پانگِ غیرراهب) 龐 (نیز بنگرید به: پانگ یون)؛
-نشت، تخلیه، تراوش، ۲۰، ۲۱۲، ۲۲۸؛
-تالارهای سخنرانی (مراکز تدریس)، ۳۴۱؛
-استاد سخنرانی، ۴، ۳۷، ۷۲، ۱۰۱، ۱۲۲، ۱۲۴–۱۲۵،
-
-۲۹۹–۳۰۰؛
-لِدائو گه 樂道歌، ۱۷۲، ۱۸۵–۱۸۶، ۲۲۳، ۲۸۲،
-
-۲۹۲، ۳۹۵؛
-لنگ‌چیه آبادوئولوبائو جینگ 楞伽阿跋多羅
-
-寶經، ۱۲۶، ۲۴۲، ۲۷۸، ۳۴۲، ۳۹۵–۳۹۸.
-همچنین ببینید Lengqie Jing Lengqie Jing 楞伽經, 395–398 Lengqie shizi ji 楞伽師資記, 80, 105, 121,
-
-154، 398–399 لپو یوآنان 樂普元安، 37–38، 73–74، 100،
-
-167, 300–301, 304 Li Baojia 李寶嘉, 219, 386 Li Bo 李渤, 256, 333 Li Dashi 李大師, 402 Li Fang 李昉 0 J8, 413, 413 Tongxuan 李通玄, 164, 李璟204, 302, 420 Li Yanshou 李延壽, 402 Li Zunxu 李遵勗, 83, 109–110, 129, 414 Liandeng huiyao ⟦.
-زونگمن را ببینید
-
-聯燈會要لیاندنگ هویائو لیانگ بائوژی 梁寶志.
-Baozhi Liang gaoseng zhuan 梁高僧傳 را ببینید.
-گائوسنگ ژوان لیانگ تانگ جین هان ژو شو 梁唐晉漢周 را ببینید
-
-書. ببینید Jiu Wudai shi Liang Wudi 梁武帝، Emperor, 142, 166,
-
-252 آهنگ Liangchao Fu Dashi jin'gang jing 梁朝
-
-傅大士頌金剛經, 224, 398 Liaoyuan ge 了元歌, 262, 398–399 Lidai fabao ji, 81, 109, 333, 399 light, 10, 13, 28, 130, 1319, 160, 160
-
-243, 264, 266, 276, 287; از بدن، 243-244; ال ابدی، 244; علم، 243-244; ذهن، 160; غیر متمایز کننده l., 9, 15, 160, 161, 204; بدون تبعیض l., 9, 160, 161; همه جا حاضر l., 196; خالص l., 9, 28, 160; Radiant L., 244; شش پرتو الهی، 8، 158، 159 لینگ کوان یوان 靈泉院، 102، 110، 368 لین‌جی پوکسیا ینیوان 臨濟破夏因緣، 326 لین‌جی 臨濟 مدرسه، ix، 2، 57، 16
-
-77–78, 84–85, 87, 101, 110–111, 134, 144, 149–150, 153, 318–319, 326, 367, 411, 414, 432 لین‌جی ⧓ لو ⦟.
-رجوع کنید به رکورد Linji Linji Yixuan 臨濟義玄, 臨濟錄vii, ix, 59, 64–79,
-
-89، 117، 312-317; مرگ، 51، 52، 55، 77-78، 340، 343; روشنگری، 42–43، 67–69، 91، 315–316 لین‌جی یوان 臨濟院، 69، 71، 74، 87، 89، 117 چهار فریاد لین‌جی، 40، 134، 3057، 308، 308، 134، 305، 134، 308، 308، 71 344 عناوین پس از مرگ لین‌جی، 52، 77–78، 344 لینکوان کانگلون 林泉從倫، 87، 89، 112،
-
-394, 423 Linquan Laoren pingchang Touzi Qing
-
-heshang songgu kong gu ji 林泉老人評唱投子青和尚頌古空谷集.
-Konggu ji Little Śākya (Yangshan) 仰山小釋迦، 52 را ببینید،
-
-342 لیو بانونگ 劉半農 (لیو فو 劉復)، 379 لیو جیشو 劉季述، 249 لیو ژو 劉昫، 394، 420 لیو یی کینگ 劉義慶 ، ژو 劉昭، 409 Zhiyuan 劉知遠، 399 Liu Zhiyuan zhugongdiao 劉知遠諸宮調،
-
-266، 399 لیوشی ارمو جی 劉氏耳目記، 98 لیوزو تانجینگ 六僧壇經، 80–81، 86، 399 پاتریارک زنده، 8، 18، 155–156، 220 لوکاکسما (Zhiloujia ⟧4) 龍光، 47–48، 330–331 Longmen 龍門، 61، 108 Longtan Chongxin 龍潭崇信支婁迦讖، 92، 136، 300 Longxing si 龍興寺، 914-95، 914، 914، 914، 914، 914، 914، 914، 914، 914، 914، 914، 914 龍牙居遁, 73, 99–100, 413 Lord He 何公, 75, 76.
-همچنین He Hongjing Lord Jiang 蔣公, 75–76 را ببینید.
-همچنین ببینید مدرسه نیلوفر آبی جیانگ شن، 193 لوتوس سوترا، 62، 103، 118، 132، 135، 159،
-
-169–170, 193, 209, 231, 243, 270–271, 282–283, 292, 302, 325, 327, 380–381, 385, 388, 400, 400, fahua24, 435 نیز ببینید.
-Ying 樓頴, 407 Lou Zhao 樓炤, 407 سالن پایین، 45, 133, 332, 334–335 Lu 廬, Mount, 256, 370, 372, 377, 377 Lu39, Qiu 閭丘胤, 389 Lu Xingzhe 廬行者陸亘, 138.
-Huineng Lu Xisheng 陸希聲, 98 Luechen mingshu lun 略陳名數論 را ببینید.
-ببینید
-
-توده گوشت قرمز بایفا لون، 4، 129–130 لو گوانژونگ 羅貫中، 411 لوهان گویچن 羅漢桂琛، 105، 253 لوجینگ هزه شنهوی داشی یو 洛京荷澤
-
-神會大師語، 389، 400 لویانگ 洛陽، 61، 81، 106–108، 128، 172،
-
-272, 274, 279, 287, 373 Lushan Guizong 廬山歸宗, 315.
-همچنین ببینید
-
-Guizong Zhichang Lushan Huiyuan 廬山慧遠, 372, 377 Lushan Zhichang 廬山智常, 26, 91, 184,
-
-254، 256.
-همچنین به Guizong Zhichang مراجعه کنید
-
-م
-
-a Fang 馬防, ix, xii, xxvii, 54, 77, 85–89, 103 Madyamaka doctrine, 370–371 Magadha, Queen, 386 Mahābhijñājñānabhibhū.
-تاثاگاتا را ببینید
-
-Mahābhijñājñānabhibhū Mahakaruṇa (Avalokiteśvara), 128 Mahakaśyapa, 118, 154, 182, 221, 309, 340;
-
-و انتقال دارما، 118 Mahamati Bodhisattva، 126، 242-243، 278 Mahamaudgalyāyana، 126 Mahaparinibbāna-sutta، 403 Mahaparinirvāṇa Sutra، 130، 207-242.
-
-383، 400، 403-404.
-همچنین رجوع کنید به Niepan jing Mahā-prajñā-pāramitā śāstra, 177, 225,
-
-400. همچنین رجوع کنید به Dazhidu lun Mahā-prajñā-pāramitā Sutra, 191, 193,
-
-201–202, 211, 262, 368, 378 Mahasatya Nirgrantha, 274, 376 mahāvaipulya (جامع) سوترا،
-
-390 Mahavairocana Sutra, 207, 260, 374 Mahavyutpatti, 224, 243, 400 Mahayana Budism, 161, 184, 212, 381 Mahayana śatadharmā-prakāśamukha
-
-śāstra, 366 Mahāyāna-karmasiddha śāstra, 376 Mahayāna-saṃgraha-byāṣya, 408 مدرسه Mahiśasaka, 417 Maitreya (مایل 彌勒), 13, 16, 27,
-
-195-196, 208, 225, 262, 286, 393, 398, 400, 426; Maitreya’s Buddha-land, 244; برجِ...، ۱۳، ۱۶، ۱۹۵، ۲۰۸ مایتریه (مایله 彌勒)، پیشوای مکتب یوگاچاره،
-
-393، 426 ماکیتا تایریو 牧田諦亮، 172، 434 مردِ روزگارانِ پیشین، 9–10، 12، 17–19، 23، 25، 29، 33،
-
-162، 171–173، 175، 186، 210، 215، 218–219، 224، 244، 248–249، 272، 287، 302 مردِ طریقت، 14، 16، 20، 25، 28، 172،
-
-197–198، 206، 227، 250، 264–265.
-همچنین ببینید: شخصِ طریقت؛
-ماناس (قوه تفکر)، 263؛
-ماندالا، 392، 404؛
-گوهرِ مانی، 159؛
-مانجوشری (وِنشو 文殊)، 11، 15، 31، 91،
-
-99، 127، 142، 145–147، 176، 184–185، 187، 196، 202–204، 221، 246، 255، 272، 276، 279–280، 286، 292، 342، 376، 383، 386، 407، 416؛
-و کوه چینگ‌لیانگ، 146، 184، 203، 386؛
-و کوه ووتای، 15، 22، 91، 99، 145-147، 184-185، 202-203، 383-384، 386 مانومایاکایا (جسم ایجاد شده از طریق
-
-فکر)، 242 Manorhita (Monaluo 摩拏羅)، 244 مارا، 12، 16، 127، 188، 190-191، 203، 208،
-
-238, 270, 274–275 Maudgalyayana (Mulian 目連), 233 Mayu 麻谷, 4, 26, 39, 73, 99, 128, 234, 254,
-
-257–258، 306–307 مزدائیسم، 402 مازو دائوئی 馬祖道一، ix، 67، 83، 90–91، 93،
-
-95، 97، 99، 109، 110، 120، 136، 157، 171-172، 175، 179، 182، 184، 186-187، 211، 219، 220، 225، 242، 245، 245، 245 273، 288، 297، 301، 329، 332، 333، 336، 339، 367، 370-371، 379، 400، 402، 405، 412، 430 مازو یولو 馬祖語錄، 172، 257، 392، 400 مک‌گاورن، ویلیام ام.، xvii مک‌ری، جان آر.، xxx، 59، 119، 387، 434 مراقبه، xvi، xxiv، 10، 21، 38، 45، 66–67،
-
-95، 106، 173–174، 179، 195، 212، 215، 225، 235، 240، 248–250، 264، 301، 322، 326، 370، 373، 376، 387، 402، 410، 420، 421، 424؛
-ماهیت مراقبه بودایی، 266؛
-پنج نوع مراقبه، 412؛
-غذای مراقبه، 243؛
-موانع مراقبه، 250؛
-مراقبه قلمروِ دارما (در مکتب هوایان)، 390، 429؛
-صندلی مراقبه، 327؛
-تالار مراقبه، xviii، xxi، 133، 184، 234، 334؛
-سکوی مراقبه، 231؛
-خلوتگاه مراقبه، xviii؛
-روش مراقبه، 248–249؛
-توصیه‌های نانیوئه درباره مراقبه، 95؛
-مراقبه نشسته، 215؛
-مراقبه سامادهیِ سورانگاما، 410؛
-ده دروازه مراقبه بر شمولِ فراگیر، 390؛
-Tiantai m., 103, 193, 412 Meiwu Nianchang 梅屋念常, 409 کتیبه یادبود، Linji, 65–66, 69,
-
-71-78, 84-87, 91, 98, 101, 313, 341; برای فو داشی، 407; برای Guifeng Zongmi، 93; برای Guishan Lingyou، 94; برای Guyin Yuncong، 110; برای Huineng، 109; برج یادبود i. برای Baizhang Huihai, 109, 321, 366; استل i. برای Xinghua Cunjiang، 74–76، 101، 102; استل آی.
-Xuedon Chongxian، 401; استل i. برای یانگشان هویجی، 98; آرامگاه I. برای بودیدارما، 166; آرامگاه I. برای موسو سوسکی، 395; سلسله یوان م. من برای لین‌جی، 96 مدیکانسی، 61–62، 79، 416 منگ گونگ 孟珙، 419 منگ هائوران 孟活然، 293 می 米، 306–307 میائوده 妙德.
-جینگ 妙法蓮華經، 118، 381،
-
-400 Miaoji chanyuan 妙濟禪院, 100 Miaojie 妙解, 7, 145–146.
-نیز ببینید: Mañjuśrī Miaoli yuancheng guan 妙理圓成觀، ۱۰۷،
-
-۴۰۰ Miaoxie 妙叶، ۳۷۹، ۴۳۰؛
-راه میانه، ۱۷۰، ۲۴۷، ۴۱۱؛
-Mile 彌勒، ۱۹۶، ۴۰۰–۴۰۱ (نیز ببینید: Maitreya)؛
-Mile dachengfo jing 彌勒大成佛經، ۲۴۴،
-
-۳۸۴، ۴۰۰؛
-ذهن، ۸، ۹، ۱۰، در سراسر متن؛
-ذهنِ بودا، ۱۱۸،
-
-۲۰۲، ۲۲۹، ۲۵۳؛
-ذهنِ کامل‌شده، ۱۶۸–۱۶۹؛
-ذهنِ کامل‌شده‌ی مرحله‌ی دهم، ۱۰، ۲۹، ۱۶۶، ۱۶۸، ۱۹۸، ۲۵۱، ۲۷۰؛
-داررمایِ (حقیقتِ) ذهن، ۱۱، ۱۸۰؛
-ذهنِ روشن‌یافته، ۱۶۸؛
-ذهنِ روشن‌یافته‌ی تمامِ تاتاگاتاها، ۱۷۰؛
-ذهنِ وصف‌ناپذیرِ نیروانا، ۱۱۸؛
-نورِ ذهن، ۱۶۰؛
-ذهن تهی است، ۱۰، ۱۵۳، ۱۶۵، ۱۶۶؛
-ذهن بی‌صورت است، ۹، ۱۱، ۱۶۵؛
-ذهنِ پاتریارکِ زنده، ۸، ۱۵۵؛
-ذهنِ یگانه، ۹۰، ۱۶۵، ۱۸۷، ۱۹۳، ۲۰۴، ۲۳۰، ۲۴۰، ۳۴۱، ۴۰۷؛
-ذهنِ معمولی، ۱۸، ۱۷۵، ۲۱۹–۲۲۰؛
-ذهنِ اصیل (یا نخستین)، ۲۷، ۱۵۷، ۱۶۶، ۲۶۲–۲۶۳، ۴۲۱؛
-خلوصِ اصیلِ ذهن، ۲۰۹؛
-بیرون از ذهن، داررما (یا بودا)یی وجود ندارد، ۱۷، ۲۱۰–۲۱۱؛
-ذهن واحد، ۲۶۹؛
-همین ذهن، بودا است، ۱۵۶، ۱۶۱، ۱۷۹، ۲۱۱، ۲۲۰، ۴۲۰؛
-سه مرتبه ذهن (ورود به ذهن، استقرار در ذهن، کمال ذهن)، ۱۶۸؛
-پادشاهِ ذهن، ۱۳۰–۱۳۱، ۴۲۰؛
-داررمایِ ذهن، ۱۸۱، ۳۷۲؛
-دارماهایِ ذهن، نام‌هایِ ذهن، ۲۵۷؛
-قوه ذهن، ۲۶۳؛
-ذهن‌آگاهی، ۱۵۶، ۲۲۲، ۲۶۸–۲۶۹، ۴۱۲؛
-ریشه
-
-of, 127.
-See also four foundations of mindfulness, four stages of mindfulness mind-ground, 11, 23, 181–183, 376; m. g.
-
-doctrine, 181 mind-only, 20, 228–230 mind-seal, 114 Minghua 明化, 49–50, 334–335 Mingji zhenge 銘記箴歌, 399 Mingjue Chanshi yulu 明覺禪師語錄, 139,
-
-289, 317, 401, 422 Minyue 閩越, 63 miraculous transformations, 26, 258 Misha saibu hexi Wufen lü 彌沙塞部和醯
-
-五分律, 233, 401, 417.
-See also Wufen lü Miura Isshū 三浦一舟, xi, xv, 434 Miyun Yuanwu 密雲圓悟, 114 Mo Junhe 默(墨)君和 (Mo Kunlun 墨崑
-
-崙), 52, 71, 98–99, 342–343 Mochizuki Bukkyō daijiten 望月佛教大辭
-
-典, 132, 135, 168, 181, 221, 256, 274, 401 Mohe bore boluomi jing 摩訶般若波羅蜜
-
-經, 368, 376, 378, 382, 387, 401.
-See also Mahā-prajñā-pāramitā Sutra Mohe zhiguan 摩訶止觀, 159, 401–402, 412 Mohr, Michel, xiv, xxx Mokṣala (Wuluocha 無羅叉 or Zhu Luocha 竺羅叉), 186, 382, 401 monastic code (m. discipline, m. rule),
-
-90, 95, 115, 320–321, 366–367, 370, 380, 392, 409, 414, 417, 427 Montoku 文德, Emperor, 91 morning star, 267 Mount Baiyai 白崖, 92 Mount Baiyun 白雲, 382 Mount Baizhang 百丈, 95, 109, 367 Mount Chi 赤, 90–91 Mount Daci 大慈, 332 Mount Dangyang 當陽, 106, 401 Mount Danxia 丹霞, 255 Mount Dawei 大隗, 297 Mount Daxiong 大雄, 90 Mount De 德, 92, 301 Mount Dong 東, 111 Mount Dufu 獨浮, 92 Mount Emei 蛾眉, 185, 203.
-See also
-
-Samantabhadra Mount Fenyang 汾陽, 104 Mount Fuji 富士, xiii Mount Gu 鼓, 289 Mount Gui 潙, 95–96, 319 Mount Guyin 谷隱, 110 Mount Heng 衡, 95, 172 Mount Hiei 比叡, 90–91, 112–113, 392 Mount Huangbo 黃檗, 46, 54, 67, 69,
-
-93–94, 326 Mount Huanglong 黃龍, 105 Mount Huangmei 黃梅, 106–107, 382 Mount Jia 夾山, 102, 110, 368 Mount Jin 金, 110 Mount Jing 徑, 40–41, 68, 96, 111, 310–311 Mount Jiuhua 九華, 203.
-See also
-
-Kśitigarbha Mount Kōya 高野, 112–113 Mount Lepu 樂普/洛浦/落浦, 100 Mount Liang 梁, 411 Mount Longya 龍牙, 100–101 Mount Lu 廬, 91, 106, 184, 256, 370 Mount Lumen 鹿門, 333 Mount Mayu 麻谷, 99 Mount Nanquan 南泉, 297 Mount Nanyue 南嶽, 172 Mount Potou 破頭, 106 Mount Putuo 普陀, 185, 203.
-See also
-
-Avalokiteśvara Mount Qingliang 清凉, 184, 203, 386, 388,
-
-422. See also Mañjuśrī Mount Sanjue 三角, 301 Mount Shimen 石門, 95 Mount Shou 首, 103, 411 Mount Simian 四面, 382 Mount Song 嵩, 172, 288, 297, 420 Mount Sumeru, 35, 213, 226, 252, 291 Mount Taiping 太平, 382 Mount Tianmu 天目, 96 Mount Tiantai 天台, 90, 93, 319, 389 Mount Tiantong 天童, 113 Mount Wutai 五臺, 15, 72, 91, 99, 145–147,
-
-184–185, 202–203, 383, 386, 392, 404 Mount Xing 杏, 100 Mount Xiong’er 熊耳, 329 Mount Xuefeng 雪峰, 110 Mount Yangqi 楊岐, 104 Mount Yao 藥, 337 Mount Yungai 雲蓋, 105 Mount Yunju 雲居, 111 Mount Zhongnan 終南, 309 mountain monk, xxvi, 3, 11, 117–118, 181 Mozi 墨子, 191 Muan Shanqing 睦庵善卿, 84, 110, 432 Muan Xingtao 木菴性瑫, 115 mugwort, branch of, 6, 68, 136–137 Muhu ge 牧護歌, 292, 402, 413 Mujaku Dōchū 無著道忠, 89, 96, 98, 115,
-
-119, 132, 136, 139, 140, 146, 147, 154, 157, 161, 164, 183, 191, 247, 251, 252, 267, 277, 283, 303, 306, 320, 332, 333, 394–395, 406, 427 Mujaku Ryōen 無著良緣, 88, 114 Mukou 木口, 100, 138 Mūlamadhyamaka śāstra, 378 Mūlasarvāstivādin school, 194, 385–386 Mumonkan.
-See Wumen guan Murano Senchū 村野宣忠, 271, 381, 435 Musō Soseki 夢窓疎石, 112, 395 Muta 木塔, 35, 73, 294 Muzhou Daoming 睦州道明 (Daozong 道
-
-蹤), 94–95, 119, 127, 338, 402 Muzhou yulu 睦州語錄, 95, 119, 127, 402 Myōan Yōsai (Eisai) 明庵榮西, 105, 113,
-
-333, 394 Myōshū 妙秀, 88, 114 Myōzen 明全, 113 mysterious principle, 11, 15, 23, 27,
-
-183–184, 206, 244, 260 N
-
-āgārjuna (Longshu 龍樹), 177, 225, 297, 366, 378 Nakamura Hajime 中村元, 321, 435 names, 9, 10, 11, 14, 15, 23, 27, 30, 31, 126,
-
-162, 163, 164, 168, 173, 174, 175, 180, 183, 197, 202, 244, 257, 260, 273, 277, 287; empty n., 16, 19, 25, 28, 174, 202, 208, 221, 238, 254, 264; of praise-bondage, 23, 239; tabooed n., 341; unreal n., 19, 224; worthless n., 19, 174, 222 Nan shi 南史, 172, 402 Nanben niepan jing shu 南本涅槃經疏.
-See
-
-Da banniepan jing shu Nancun chuogeng lu 南村輟耕録.
-See
-
-Chuogeng lu Nanhua 南華, 51, 65, 97, 341 Nanquan Puyuan 南泉普願, 36, 93, 95, 99,
-
-101, 121, 127, 162, 176, 210–211, 220, 237, 248, 256–257, 260, 262, 275, 277, 296, 297–298, 313–314, 331, 371, 389, 402, 408 Nanquan Puyuan Chanshi yuyao 南泉普
-
-願禪師語要, 260, 275, 371, 402–403 Nanquan yuan 南泉院, 297 Nanquan yuyao 南泉語要, 296, 402–403.
-
-See also Nanquan Puyuan Chanshi yuyao Nanshinken 南針軒, xviii Nanyang heshang dunjiao jietuo chanmen
-
-zhiliaoxing tanyu 南陽和上頓教解脱禪門直了性壇語, 80, 108–109, 403, 408 Nanyang heshang wenda zazheng yi 南陽
-
-和尙問答雜徵義, 108, 389, 403, 408 Nanyang Huizhong 南陽慧忠, 92, 97, 263 Nanyang Zhong heshang yanjiao 南陽忠和
-
-尙言敎, 109, 403 Nanyuan Chanshi yuyao 南院禪師語要,
-
-289, 403 Nanyuan Huiyong 南院慧顒, 78, 103, 134,
-
-144, 150, 318–319, 340–341, 403 Nanyue Huairang 南嶽懷讓, ix, 73, 95,
-
-100, 108, 136, 182, 287–288, 297, 331, 370, 389, 412, 414, 432 Nanyue Mingzan 南嶽明瓚, 172, 185–186,
-
-223, 282, 292, 395 Nanyue Qiji 南嶽齊己, 100, 413 Nanyue Shitou heshang cantong qi 南嶽石
-
-頭和尚參同契.
-See Cantong qi Nanzen-ji 南禪寺, xviii, 112, 114 Nanzong Heze Chanshi wenda zacheng 南
-
-宗荷沢禪師問答雜徴, 403 Nanzong Tianzhen 南宗天眞, 83 Nara 奈良, 90, 112 Narendrayaśas (Nalianyeshe 那連耶舍), 374 Neo-Confucian(ism), 407, 424, 429 Nichi’iki Sōdō shoso Dōgen zenji shingi 日域曹洞初祖道元禪師淸規.
-See Eihei shingi Nichiren 日蓮 school, 381, 435 Niepan jing 涅槃經, 373, 400, 402–404.
-See
-
-also Nirvana Sutra Niepan wuming lun 涅槃無名論, 427 Nihonkoku jōwa gonen nittō guhō
-
-mokuroku 日本國承和五年入唐求法目錄, 91, 392, 404–405 nirvana, xvii, xxv, 10, 14, 16, 19, 21, 26,
-
-51, 62, 95, 154, 159, 162, 166, 169–170, 191–192, 194, 196, 206–208, 212, 222, 234, 259, 275, 278, 280, 282, 285, 329, 340, 373, 381, 383, 385, 415, 427; Ineffable Mind of, 118 Nirvana school, 404 Nirvana Sutra, 124, 130, 159, 174, 208, 211,
-
-221, 229, 233, 249–250, 268, 275, 282, 286, 314, 373, 403–404; Northern N. S., 130, 159, 211, 221, 275, 282; Southern N. S., 208, 233, 286, 404.
-See also Niepan jing Nishida Kitarō 西田幾多郎, vii Nishimura Eshin 西村恵信, xiv, xxx Nittō guhō junrei kōki 入唐求法巡禮行記,
-
-64, 91, 404 Nittō shingu shōgyō mokuroku 入唐新求聖
-
-敎目錄, 91, 392, 404 Niutou Farong 牛頭法融, 171, 185, 239, 287,
-
-395, 405, 420 Niutou 牛頭 school of Chan, 96, 171, 185,
-
-192, 239, 246, 395, 420, 429 Niutoushan chuzu Farong Chanshi xin
-
-ming 牛頭山初祖法融禪師心銘.
-See Xin ming no-birth, 14, 196, 242, 269 no-mind, 20, 138, 173, 179–180, 227, 231, 372, 399 nondifferentiating, 9, 15, 160, 161, 204 nondiscriminating, 9, 160, 161 nonduality, 142, 196, 213, 272, 416; of enlightenment, 409; of truth, 421; of utter stillness, 191 Nongzhuyin 弄珠吟, 258, 405.
-See also
-
-Wanzhuyin nonleakage (anāsrava), 212, 275 nonseeking, 159 non-Way, 187 Northern Nirvana Sutra, 130, 159, 211, 221,
-
-275, 282 Northern school of Chan, 80, 107–108,
-
-121, 172, 215, 344, 370–372, 374, 377, 387, 395–398, 405, 434 nothing to do, 8, 11–13, 17, 20, 22, 28–31,
-
-158–159, 178–179, 185, 191, 193, 197, 210, 212, 218, 223, 238, 266, 270, 276, 281 no-thought, 158, 222, 419 nourish the sacred fetus, 172 Nowick, Walter, xv, xxii Ō
-
-baku-san 黃檗山, 115 objective world, 151, 161, 222, 263 objects; of cognition, 209; external o., 222;
-
-چهار [نوع] مراقبه، ۳۷۳؛
-ذهن، ۲۰۹؛
-ادراک حسی، ۱۶۵، ۲۲۹؛
-شش ریشه، ۲۲۲ اقیانوس رهایی، ۱۲، ۱۸۶–۱۸۷ اودا سسّو 小田雪窓، xx اوگدی، ۴۲۴ اوکیموتو کاتسومی 沖本克己، xiv، xxx یامای پیر (یان‌لائو 閻老)، ۱۰، ۱۷۶–۱۷۷ صد دارما، آموزه یوگاچارا
-
-درباره آن‌ها، ۳۶۶ ذهن یگانه، ۹۰، ۱۶۵، ۱۸۷، ۱۹۳، ۲۰۴، ۲۳۰، ۲۴۰،
-
-۳۴۱، ۴۰۷ یک پرتو ناب، ۱۰، ۱۶۵–۱۶۶ یک‌وسیله (ایکا-یانا)، ۳۷۶، ۴۰۷–۴۰۸؛
-یک‌وسیله‌ی
-
-کامل و آنی، ۱۹۳
-
-ردای یک‌تکه، ۴۱، ۳۱۱–۳۱۲ ذهن معمولی همان «راه» است، ۱۸، ۱۷۵، ۲۱۹–۲۲۰ مراسم تشرّف (رهبانیت)؛
-گواهی‌های تشرّف، ۱۰۸، ۱۱۸؛
-پلت فرم، 90، 101 روشنگری اصلی، 174-175 چهره اصلی، 223، 307 ذهن اصلی، 27، 157، 166، 262-263، 421 نام اصلی، 103، 394 طبیعت اصلی، 185، 211، 22، 23332، ذهن، 209 نذر اصلی، 212–213، 243 Óryadeva (Tipo 提婆)، 366، 378 Ōta Tatsuo 太田辰夫، 155، 157، 178، 435 قدرت دیگر، 2، 2، 2، 2، 1،5، خروجی
-
-274 قانون شکن، 15، 132، 206-207 قانون شکن مرداب (Shuihu zhuan 水滸
-
-傳), 138, 294, 411 Ouyang Xiu 歐陽脩, 394–395, 420 Oxhead school, 96, 239, 370-371, 395.
-رجوع کنید به
-
-همچنین مدرسه نیوتو P
-
-ali Mahāparinibbāna-sutta, 403 Pali Majjhima Nikāya, 428 Pañcaviṃśatisāhasrikāprajñāpāramitā
-
-Sutra, 186, 368, 382, ​​401 Pang Jushi yulu 龐居士語錄, xxi, xxiii, 133,
-
-141, 405 Pang Yun 龐蘊 (Layman Pang 龐居士),
-
-پانشان بائوجی 141، 207، 228، 255، 405 盤山寶積, 97, 252 پارامارتا (ژن‌دی 眞諦)، 263, 377, 385,
-
-393, 395, 408, 426 پارامیتاها، 17, 28–29, 179, 210–212, 267,
-
-270, 272, 368, 378؛
-شش پارامیتا، 17, 28, 179, 202, 210–212, 267, 270, 378؛
-ده پارامیتا، 29, 211–212, 272 پارامیتی (بان‌سی‌می‌دی 般刺蜜帝)، 328, 410 پارینیروانا، 374, 404, 429 بازی انتقال کلام، 27, 261 امیال/هیجانات نفسانی، 20, 30, 196, 212, 231, 249, 274,
-
-276, 282, 315؛
-امیال آزارنده، 126؛
-امیال آلوده‌کننده (آسراوا)، 17, 190, 212–214, 225؛
-امیال گمراه‌کننده، 219, 239؛
-جریان امیال، 212؛
-امیال دنیوی، 229 مسیرهای هستی، 11, 23, 143, 158, 180, 231,
-
-241, 242, 253, 428؛
-پنج مسیر هستی، 11, 180؛
-شش مسیر هستی، ۲۳، ۱۴۳، ۱۵۸، ۱۸۰، ۲۴۱، ۲۴۲، ۲۵۳.
-همچنین ببینید: گاتی (مسیرهای ذهن)، ۲۳۸؛
-پاتریارک چان، ۱۰۷، ۴۳۱؛
-مکتب پاتریارکی، ۲۴، ۲۴۸، ۴۳۱؛
-پاتریارک-بودا، ۸-۹، ۱۸، ۱۵۵-۱۵۶، ۱۶۰،
-
-۱۶۳، ۲۲۰؛
-پاتریارک‌ها، ۱۰، ۱۳، ۱۵، ۱۷، ۱۹، ۲۲، ۲۳، ۲۸، ۳۱،
-
-۳۲، ۳۸، ۱۲۵، ۱۴۱، ۱۵۶-۱۵۷، ۱۵۹، ۱۶۸، ۱۷۴، ۱۹۲، ۲۰۲، ۲۰۵، ۲۱۲، ۲۱۴-۲۱۶، ۲۲۰-۲۲۲، ۲۲۳، ۲۳۶، ۲۳۹، ۲۸۱، ۲۸۵، ۳۰۱، ۳۲۶، ۳۷۰؛
-موانعِ پاتریارک، ۲۳۸؛
-پاتریارک چینی، ۷۹، ۱۱۸-۱۱۹، ۱۶۵، ۱۸۱، ۳۶۷، ۴۱۷؛
-پاتریارک مکتب فاکسیانگ (Faxiang)، ۱۶۲، ۳۷۷، ۳۸۱؛
-پاتریارک مکتب فوکه (Fuke)، ۹۷؛
-پاتریارک مکتب هزه (Heze)، ۹۳، ۱۰۸، ۱۲۱، ۲۵۳، ۳۹۸، ۴۲۵؛
-پاتریارک مکتب هوایان (Huayan)، ۹۳، ۱۲۱، ۱۶۱، ۲۰۴، ۲۰۵، ۲۳۶، ۲۵۳، ۳۷۴، ۳۹۰، ۳۹۱، ۴۰۷، ۴۲۵، ۴۲۹؛
-سنت هندی، ۱۱۸–۱۱۹، ۱۸۲، ۲۰۵، ۲۴۴، ۲۶۳، ۲۶۹، ۳۴۰، ۳۶۷، ۳۷۲، ۳۹۹، ۴۱۷، ۴۲۳، ۴۲۸، ۴۳۱، ۴۳۲؛
-سنت تندای (Tendai) ژاپنی، ۹۰، ۳۹۲، ۴۰۴؛
-سنت مکتب لین‌جی (Linji)، ۷۸، ۱۰۱، ۱۳۴، ۱۴۴، ۱۴۹، ۳۱۸، ۴۱۱؛
-سنت زنده، ۸، ۱۸، ۱۵۵–۱۵۶، ۲۲۰؛
-سنت مکتب نیوتو (Niutou)، ۱۷۱، ۱۸۵، ۱۹۲، ۴۲۰؛
-سنت مکتب شمالی، ۱۷۲، ۳۷۴، ۳۸۷؛
-سنت سرزمین پاک (Pure Land)، ۱۹۲، ۴۱۵؛
-[سنت] سه زمان و ده جهت، ۱۱، ۱۸۰؛
-سنت یوگاچارا (Yogācāra)، ۳۹۳، ۴۲۶؛
-سنت مکتب یون‌من (Yunmen)، ۳۷۲؛
-آمدن پاتریارک (پیشوای معنوی) از غرب، ۲۸،
-
-۳۹–۴۰، ۱۰۰، ۱۷۷، ۲۵۸، ۲۹۸، ۳۰۵–۳۰۶، ۳۰۹–۳۱۰؛
-پی‌ئی شیو (Pei Xiu) 裴休، ۶۷، ۹۳–۹۴، ۲۴۶، ۳۷۲، ۴۰۶، ۴۱۶،
-
-۴۲۹؛
-مجموعه پلیو (Pelliot)، ۲۴۸، ۳۷۹، ۴۳۴؛
-پنگ جی‌چینگ (Peng Jiqing) 彭際清، پیرو غیرراهب (Layman)، ۳۹۴؛
-پنگ‌لای (Penglai) 蓬來، کوه اسطوره‌ای، ۳۳۲؛
-کمال خرد (پراجنا-پارامیتا).
-رجوع کنید به prājñā
-
-سوترا‌ی پارامیتا (کمال خرد)، ۸۰، ۱۰۶، ۱۲۱،
-
-۱۵۵، ۱۶۷، ۱۸۶، ۳۶۸، ۳۷۶، ۳۷۸، ۳۸۲، ۳۹۳، ۴۰۱، ۴۱۶؛
-رهروِ طریقت، ۲۹، ۱۵۹، ۲۷۰.
-همچنین رجوع کنید به
-
-مردِ طریقت؛
-شهر خیالی، ۲۷۱؛
-ققنوس طلایی، ۴۸، ۳۳۱–۳۳۲؛
-زیارت، ۲۲، ۳۹–۴۰، ۴۷، ۵۲، ۶۶، ۷۲،
-
-74–76, 79, 93, 95, 97, 99–101, 105, 111, 113, 115, 127, 145–146, 185, 194, 203, 239, 253, 286, 305, 310, 313, 319, 330, 342, 386, 404, 421 ستون، 21، 36، 234، 298؛
-ستون فضای باز، 234، 298 پین‌دولا (بین‌تولو 賓頭盧)، 184 درختان کاج، 13، 43، 48، 54–55، 120، 317، 332 پینگ 平، استاد محترم، 48، 330–331 گودال، 21، 24، 232، 247؛
-گودال سیاه بی‌انتها،
-
-25، 248–250؛
-گودال عمیق، 138–139، 276؛
-گودال دیو شهوت، 176؛
-گودال رهایی، 250 سکو، 81؛
-سکوی مراقبه (سکوی نشستن)، 21،
-
-45، 231، 322؛
-سکوی تشرف (سکوی احکام)، 90، 101، 108، 403 سوترا سکو (از پاتریارک ششم)،
-
-xxiii, 80, 108–109, 175, 181, 195, 219, 222, 240, 285–286, 288, 399, 405, 435–436.
-نیز ببینید: *لیوزو تان‌جینگ* (Liuzu tanjing)، بخش «پو شیانگ لون» (Po xiang lun) 破相論، 420.
-نیز ببینید: *گوان‌شین لون*
-
-(Guanxin lun) (متن مکتب شمالی)؛
-پوتالا (لهاسا)، 416؛
-قدرت‌ها، 63، 233، 410؛
-قدرت وابسته، 20، 227؛
-
-قدرت جادویی، 209، 227؛
-قدرت معجزه‌آسا، 141، 416؛
-قدرت پاداش، 20، 227؛
-شش قدرت فراطبیعی، 19–20، 225، 227؛
-قدرت روحی، 227؛
-قدرت معنوی، 192، 258؛
-قدرت فراطبیعی، 131، 243، 279، 280، 342، 386، 409؛
-ستایش-بند (praise-bondage)، نام‌هایِ، 23، 239؛
-*پراجنا* (prājñā)، 79، 163–164، 170، 175، 181–182، 212،
-
-219، 247، 254، 258، 378، 393، 419، 427؛
-چشمِ، 209؛
-انتقال داررمایِ، 108؛
-نورِ، 272، 406؛
-خردِ، 184؛
-ریشهٔ، 127؛
-دریایِ، 164؛
-*پراجنا پارامیتا* (prājñā pāramitā)، 202، 213، 368، 374، 393،
-
-430؛
-سوتراهایِ *پراجنا پارامیتا* (کمال خرد)، 368، 401.
-نیز ببینید: *بوره جینگ* (Bore jing)؛
-سوترا *پراجنا-پارامیتا-هریدایا* (Prajñā-pāramitā-hṛdaya)، 368؛
-*پرانیدهانا* (praniḍhāna).
-رک: شش پارامیتا (کمالات)؛
-پراتیکابودا (بودای انفرادی)، ۱۰، ۱۲۲–۱۲۳، ۱۶۶، ۱۷۰، ۱۷۴،
-
-۱۸۱، ۲۶۹، ۲۷۴، ۲۸۰، ۳۷۶، ۳۸۱، ۴۱۱؛
-احکام/قواعد (وینایا)، ۱۰۱، ۱۴۶، ۱۶۹، ۱۸۱، ۱۸۹،
-
-۱۹۳–۱۹۵، ۲۱۱، ۲۳۵، ۲۴۰، ۲۶۷، ۲۶۹، ۳۴۱، ۳۷۷، ۳۸۲، ۳۹۹، ۴۰۳، ۴۱۰، ۴۳۰؛
-احکام بودی‌ساتوای مهایانه، ۹۱، ۱۸۱، ۳۸۲؛
-احکام مولاسارواستی‌وادین، ۳۸۶؛
-پرتا (روح گرسنه)، ۱۴۴، ۴۲۸؛
-جهل نخستین (جهل بنیادین)، ۲۴۱؛
-منشأ نخستینِ تمام بوداها، ۹،
-
-۱۶۳–۱۶۴؛
-اصل، ۱۸، ۲۹، ۷۲، ۱۲۴، ۱۴۹، ۱۵۰، ۱۸۶–۱۸۷،
-
-۱۸۹، ۲۰۳–۲۰۴، ۲۱۵، ۲۱۸، ۲۵۲، ۲۵۶، ۲۶۸، ۳۴۱، ۳۸۰، ۴۰۹، ۴۲۹؛
-اصلِ دیریاب (پیچیده/عمیق)، ۲۲۰؛
-اصلِ «بهوتاتاتا» (واقعیتِ آن‌چنان‌که هست)، ۱۶۲–۱۶۳؛
-اصلِ بنیادین، ۳، ۵، ۳۹، ۴۲، ۱۱۹–۱۲۰، ۱۳۲، ۱۳۵–۱۳۶، ۲۲۳، ۳۰۶، ۳۱۲، ۳۱۵؛
-اصلِ کامل و آنیِ [سوترا]ی نیلوفر، ۱۹۳؛
-اصلِ شگفت‌انگیز، ۲۲۲؛
-[امر] رازآمیز، ۱۱، ۱۵، ۲۳، ۲۷، ۱۸۳–۱۸۴، ۲۰۶، ۲۴۴، ۲۶۰؛
-قلمروِ آن، ۱۹۶؛
-پو‌هوا (Puhua) 普化، ۳۵–۳۶، ۴۱، ۴۶، ۵۲، ۷۱–۷۲، ۹۷، ۱۵۱،
-
-۲۹۱–۲۹۶، ۳۱۱–۳۱۲، ۳۲۵، ۳۴۲؛
-پو‌جی (Puji) 普寂، ۱۷۲، ۲۱۵؛
-پو‌من‌پین‌شو (Pumen pin shu) 普門品疏، ۱۷۰، ۳۸۱، ۳۸۸،
-
-۴۰۵. (نیز نک: گوان‌یین یی‌شو)؛
-پونیاتارا (Puṇyatara / Furuoduoluo 弗若多羅)، ۴۰۹؛
-پونیا‌یاشاس (Punyayaśas / Funayeshe 富那夜奢)، ۲۰۵؛
-پو‌چوان‌جی (Puquan ji) 瀑泉集، ۳۱۷، ۴۰۱؛
-آگاهی ناب (arūpadhātu)، ۱۵۸؛
-سرزمین پاک (Pure Land)، ۱۳، ۱۹۲–۱۹۳، ۱۹۶، ۲۰۹، ۳۸۶، ۴۰۹،
-
-۴۱۵، ۴۱۸؛
-سرزمین پاکِ سعادت (متعلق به آمیتابها)، ۳۸۶، ۴۱۸؛
-سوتراهای سرزمین پاک، ۳۸۶–۳۸۷، ۴۱۵، ۴۱۸؛
-آموزه‌های سرزمین پاک، ۹۱؛
-نور ناب، ۹، ۲۸، ۱۶۰، ۲۶۴؛
-راز ناب: سرزمینِ راز ناب، ۱۶، ۲۰۹؛
-وضعیتِ
-
-راز ناب.
-m., 16, 菩薩住所品206 Pūrṇa (Fulouna 富樓那), 243 Pusa dichi Jing 菩薩地持經, 426 Pusa shanjie Jing 菩薩善戒經, 426 Pusa zhusuo pin tionging, Pusa zhusuo 菩提達
-
-磨南宗定是非論, 109, 405 Putiliuzhi Sanzang 菩提流支三藏.
-ببینید
-
-Bodhiruci Putong chanyuan 普通禪院, 104 Puxian 普賢, 184, 203.
-همچنین Samantabhadra Puxian 普照pusa xing pin 普賢菩薩行品, 286 Puxiang Jiang Gong 蒲相蔣公⟧22, , 203 Puzhou 蒲州, 76, 99, 102, 332 Q
-
-ian Hongshu 錢弘俶, King of Wuyue, 414, 431 Qianqing Chu’nan 千頃楚南, 94 Qifeng 齊峰, 141 Qin ji 琴集, 121 Qin shi 琴史, ,Q 慶老، 370 Qingliang Chengguan 清凉澄觀، 204–205،
-
-236, 390, 407, 429 Qingliangshan zhuan 清凉山傳.
-رجوع کنید به گو چینگلیانگ ژوان چینگ پینگ 清平، 145 تبار کینگ یوان، 73، 99–100، 138 چینگیوان ژینگسی 靑原行思، 108، 331، 414،
-
-432 Qingzhuo Zhengcheng 淸拙正澄, 114 Qixin lun 起信論.
-Dasheng qixin lun Qizhou 蘄州, 106, 121 Qu Ruji 瞿汝稷, 428 Quanfa putixin wen 勸發菩提心文, 93, 406 Quantangwen 全唐文, xxxi, 406; نقل شده، 94،
-
-۹۸، ۱۰۲، ۱۰۹ کوان‌ژو 泉州، ۱۰۴، ۴۳۲ ملکه مادر غرب، ۳۰۴ ملکه ماگادا، ۳۸۶ ملکه شریمالا (بنگرید به شریمالا، ملکه)؛
-
-راهولا، پسر گوتاما، ۲۸۲؛
-راهولاتا، ۲۶۹؛
-راجاگریها (محل نخستین شورای بودایی)، ۸۱، ۳۹۲؛
-راکشاساها، ۲۸۶؛
-رانکی دوریو (بنگرید به لانشی دائولونگ)؛
-
-قلمرو: قلمرو آسوراها، ۳۲، ۲۸۴؛
-قلمرو حیوانات، ۲۵، ۲۵۴؛
-قلمرو دارما (بنگرید به قلمرو دارما)؛
-قلمرو صورت (فرم)، ۲۳، ۲۳۹؛
-قلمرو بی‌صورتی، ۲۳، ۲۳۹؛
-قلمرو ارواح گرسنه، ۲۵، ۲۵۴؛
-قلمرو زهدان نیلوفر، ۱۴، ۱۹۶؛
-قلمرو ماده، ۱۵۸؛
-قلمرو عدم‌دوگانگی، ۱۹۶؛
-قلمرو بی‌صورتی، ۲۳۹؛
-قلمرو اصل (مبدأ)، ۱۹۶؛
-قلمرو صورتِ ناب، ۱۵۸؛
-قلمرو نسبیت، ۲۴۱؛
-قلمرو اسکانداها (تجمعات)، ۲۲۹؛
-قلمرو «چنان‌بودگی» (Suchness)، ۱۴۱؛
-سه قلمرو (بنگرید به سه قلمرو)؛
-از غبارهای بی‌ارزش، 15، 205 رکورد لین‌جی، i، iii، vii–xv، xxii–xxx، 59،
-
-79، 82-89، 395 ثبت زیارات، 42، 52، 65، 67-69،
-
-71, 77, 86, 91, 96, 101, 133, 291, 312–313, 341–342, 359 Reishauer, Edwin, 64, 91, 99, 203, 290, 435 Renjian, 29⧀ 12-13، 21-22، 27، 32،
-
-188–189, 194, 198, 235, 238, 251, 261, 284, 376.
-همچنین رجوع کنید به śramaṇa Rentian yanmu 人天眼目, xxxi, 89, 406;
-
-نقل شده، 144، 145، 147-150، 232، 246 انصراف: ر. عالی، متوسط، و
-
-کوچک، 236; از سه دوره، 237 Renzong 仁宗، امپراتور، 83 Rinsen-ji 臨川寺، 112 Rinzai Eshō zenji goroku shō 臨濟慧照禪師
-
-語錄鈔.
-Bannan shō Rinzai Eshō zenji goroku soyaku 臨濟慧照 را ببینید
-
-禪師語錄疏瀹, 89, 98, 136, 147, 154, 406 Rinzai roku Bannan shō 臨濟錄萬安鈔.
-ببینید
-
-Bannan shō Rinzai roku Kassan shō 臨濟錄夾山鈔، ۳۹۴؛
-ردا (جامه)، ۱۴، ۲۶–۲۷، ۵۲، ۵۴، ۷۷، ۹۴، ۱۳۸، ۱۶۲، ۱۷۲،
-
-۱۹۴، ۱۹۹–۲۰۰، ۲۵۹، ۲۶۰، ۲۷۰، ۲۸۴، ۳۰۹، ۳۴۲–۳۴۳؛
-ردای بی‌زادی (عدم تولد)، ۲۶، ۲۵۹؛
-ردای بودی (بیداری)، ۲۶، ۲۵۹؛
-ردای درخشندگی، ۱۶، ۲۰۹؛
-ردای بودا، ۲۶، ۲۵۹؛
-ردای کنفوسیوسی، ۲۵۵؛
-ردای نیروانا، ۲۶، ۲۵۹؛
-ردای عدم تمایز، ۱۶، ۲۰۹؛
-ردای پاتریارک (پیشوای معنوی)، ۲۶، ۲۵۹؛
-ردای ارغوانی، ۱۱۱؛
-ردا و کاسه، ۱۰۷؛
-ردای خلوص (پاکی)، ۱۶، ۲۶، ۲۰۹، ۲۵۹؛
-صندلی با نشیمن‌گاه طنابی، ۳۹، ۴۴، ۱۷۷، ۳۰۶–۳۰۷،
-
-۳۰۹، ۳۱۸؛
-ریشه، ۱۴، ۲۵، ۱۷۹، ۱۹۸، ۲۵۱، ۲۵۲، ۲۵۷؛
-ریشه
-
-دارما، ۱۲۳؛
-ریشه پادشاهِ دارما، ۲۹۸؛
-ریشه کوشش، ۱۲۷؛
-ریشه ایمان، ۴، ۱۲۶–۱۲۷؛
-پنج ریشه معنوی، ۱۲۷؛
-ریشه نیکی، ۱۷۷، ۲۵۰، ۲۸۲؛
-ریشه آگاهی انسانی، ۳۹۵؛
-ریشه نیلوفر آبی (لوتوس)، ۱۹، ۲۲۶؛
-ریشه حضور ذهن (هشیاری)، ۱۲۷؛
-ریشه پراجنا (خرد)، ۱۲۷؛
-ریشه سامادی (تمرکز عمیق)، ۱۲۷؛
-six r., 222 Ru fajie pin 入法界品, 195–196, 286, 391, 420 Ru Lengqie Jing 入楞伽經, 273, 280, 398,
-
-406. همچنین نگاه کنید به Lengqie Jing Rulai zhuangyan zhihui guangming ru
-
-yiqie fojingjie jing 如來莊嚴智慧光明入一切佛境界經، 272، 428 قواعد: دارما، 204; مدرسه ماهیساکا
-
-ر.، 417; monastic r., 62, 80, 90, 115, 268, 326– 327, 366, 370, 380, 392, 409, 427; فصل تابستان، 46, 327; Theravada r.، 194 Runingfu 汝寧府، 152 rūpa (فرم)، 209 rūpadhātu (قلمرو شکل خالص)، 158 Ruzhou 汝州، 78، 103، 318 Ryōsen-an ⟦x, xx1 xxiii،
-
-xxvii، xxix Ryūge-in 龍華院، 115 Ryūtaku-ji 龍澤寺، xiii ś abda (صدا)، 209 śaḍ viśayā.
-رجوع به شش غبار صحابیجناح شود.
-شش قدرت فراطبیعی سادارما-پونداریکا سوترا را ببینید.
-نیلوفر را ببینید
-
-Sutra Saddharma-smṛty-upasthana Sutra, 428 Saichō 最澄, 90, 405 Saizen-ji 西禪寺, 114 Śākyamuni (Śākya), xxv, 4, 8, 6, 31, 31
-
-118-119، 126-127، 131، 135، 141، 159، 158-161، 165، 182، 184، 196، 231، 240، 243، 267، 271، 253،253،279، 273، 253، 279 374، 384، 386-387، 400، 409، 414، 416، 428، 431-432.
-همچنین رجوع کنید به درختان کوچک شاکیا، 19، 142، 223 سامادی، 龍泉庵، 23، 170، 175، 179، 182، 214-215،
-
-
-仁儉
-
-219، 242، 243، 247؛
-386–387، 396، 410؛
-سوترا‌ی آوالوکیتشوارا، 15، 204؛
-سوترا‌ی چانِ بی‌صورتی، 182؛
-سوترا‌ی الماس (واجراچِدیکا)، 169؛
-[سوترا‌ی] محوِ اصل، 162؛
-[سوترا‌ی] محوِ معنا، 162؛
-[سوترا‌ی] بازیِ شادمانه‌ی شیر، 201؛
-[سوترا‌ی] یک‌تمرینی، 121؛
-[سوترا‌ی] بازی، 297؛
-سوترا‌ی جبرانِ تولد، 192؛
-ریشه‌ی سوترا، 127؛
-قدرتِ سوترا در خلقِ پیکرها از طریق اندیشه، 243؛
-سوترا‌ی شورانگاما، 410؛
-چهار نوع سوترا‌ی تیان‌تای، 387؛
-سامادهیِ اقیانوسِ مراقبه بر بودا، 387؛
-سامانتابھادرا، 11، 15، 176، 184–185،
-
-203–204، 246، 286، 407؛
-پیکرِ ذاتیِ او، 407؛
-و کوه Emei، 185، 203 Samantamukha (فصل لوتوس سوترا)،
-
-381 śamatha، 401، 420-421 saṃbhogakāya، 16، 149، 160-161، 166-167،
-
-210، 222 سابوگاکایا بودا، 9-10، 16، 160،
-
-166–167، 209 ساغاورمان (کانگ سنگکای 康僧鎧)، 418 سامسارا، 21، 110، 153، 158، 190-191، 219، 228،
-
-231، 249، 368، 395، 411 saṃskṛta (مشروط)، 212-213 samyaksaṃbodhi (روشنگری کامل)، 171 Saṃyukta AGgama، 127، 365، 427، 427، نیکتای، 427، 427، نیکتای، 427، 427، نیکتای، 427، 427، نیکتای، 427، 427، نیکتای 8، 427، 368 427.
-نیز بنگرید
-
-زا آهن جینگ سان شنگ یوآنرونگ گوانمن 三聖圓融觀門, 204, 407 Sanfeng 三峯, 48, 330 sangha, 30, 177, 187, 192, 275–276, 279,
-
-282–283, 309, 384 سنگاورمان (Sengqiepoluo 僧伽婆羅),
-
-مدرسه 406 Sanguo zhi 三國志, 389–390, 408 Sanlun 三論 (سه رساله), ix,
-
-297, 381, 427 Sanping Yizhong 三平義忠, 257 Sansheng Huiran 三聖慧然، 3، 51–52،
-
-73–74، 77، 82، 84، 100–101، 117، 296، 335، 340–341، 343 Sansheng یوان 三聖院، 100 Sanyin ji 三隠集.
-رجوع کنید به Hanshan shi Sanzang fashu 三藏法數, 243, 407 sanzen 參禪, xix–xx, xxii, 88 Saptaśatikā-prajñā-pāramitā Sutra, 121 Śāriputra, 209,4, śa2, 209, śa2, 209 (آثار مقدس)، 235 سروبودا-ویشایاواتارا-جنا-
-
-lokālaṃkāra Sutra, 272, 406 Sarvadharmapravṛtti-nirdeśa, 127, 430 Sarvāstivāda, 194, 386, 395, 409; S. Abhidharma, 394 Sasaki, Ruth Fuller iii, v, x, xiii–xxix Sasaki Shigetsu 佐々木指月, x, xviii.
-ببینید
-
-همچنین Sōkei-an satori 悟り, xvii, 256 sea, 50, 286, 291, 331, 337; تولد و مرگ، 12، 20، 188-189، 231، 261; نفس در شکم، 26، 259; از هوس‌های ناپاک، 214; از دارما-طبیعت، 258; بزرگ s., 35; عالی اس اجساد مرده را بازداشت نمی‌کند، 33، 286; عالی اس رهایی، 187; از پرَجنا (Prajñā)، ۱۶۴؛
-از سامسارا (samsara)، ۲۴۹؛
-از تناسخ، ۱۸۱؛
-مُهر، ۱۴۵؛
-از دارما (dharma)، ۵۲، ۳۴۲؛
-از تأیید (مجوز)،
-
-۱۹، ۱۳، ۵۲، ۱۱۴، ۱۳۰، ۱۴۵، ۱۹۴–۱۹۵، ۳۴۲؛
-دومین پاتریارک (هوی‌که [Huike] 慧可)، ۲۸،
-
-۲۶۴–۲۶۵؛
-دومین بیان، ۷، ۲۸، ۱۴۵، ۱۴۷–۱۴۸، ۱۵۱،
-
-۲۰۳، ۲۲۹، ۲۶۴–۲۶۵؛
-امپراتور سیوا (Seiwa) 淸和، ۹۱؛
-خود-سرشت (self-nature)، ۱۹، ۲۵، ۱۰۳، ۱۶۵، ۲۱۰، ۲۱۳، ۲۲۱،
-
-۲۵۰، ۲۷۲، ۲۸۵، ۳۱۹، ۴۲۳، ۴۳۰؛
-از تمام دارماها، ۲۱۳؛
-پوچی جهانی، 210 تحقق خود (svasiddhānta)، 398 Sengbao zhuan 僧寶傳، xxxi، 340، 369-370،
-
-407. همچنین ببینید Chanlin sengbao zhuan Sengcan 僧粲, 106, 154, 180, 184, 265, 273,
-
-370, 372, 398-399, 421, 428 Sengjiu 僧就, 374 Sengshi lue 僧史略, 128-129, 378, 407.
-رجوع کنید به
-
-همچنین Dasong sengshi lue Sengting Shouze 僧挺守賾 (Ze Zangzhu
-
-賾藏主)، 86، 111، 389 سنگیو 僧祐، 373 سنگژائو 僧肇، 118، 178، 186–187، 222، 252،
-
-367، 369، 427، 429 اندام‌های حسی، 127-130، 159، 165، 373، 394 میدان‌های حسی، 31، 276-277 موجودات ذی شعور، 12-13، 27، 118، 123-124،
-
-156، 164، 174-175، 180-182، 189، 191-192، 210، 212-213، 221، 229-230، 241، 243، 263، 267، 274،20 307، 314، 368، 376، 381–382، 404، 416، 430؛
-و سرشت بودایی، 124؛
-با آگاهی کارمایی نامحدود، 27، 263 هفت بودای گذشته، 370، 374، 394،
-
-417، 428، 431–432 هفت مکتب.
-بنگرید به پنج خاندان و
-
-هفت مکتب هفتمین پاتریارک، 108، 253، 398.
-همچنین بنگرید به
-
-شن‌هویی (Shenhui) شاکو سوئِن (Shaku Sōen) 釋宗演، xix، 96 شاکو سوکاتسو (Shaku Sōkatsu) 釋宗活، x، xix–xx شان‌تسای تونگ‌زی (Shancai Tongzi) 善財童子.
-بنگرید به سودانا (Sudhana) شان‌دائو (Shandao) 善道، 100، 138، 386 شاندونگ (Shandong) 山東، 64–65، 90، 92، 99، 103، 128،
-
-341 Shangcai yulu 上蔡語錄, 109, 407 Shangtang duiji 上堂對機, 402 Shanhui Dashi 善慧大士.
-See Fu Dashi Shanhui Dashi lu 善慧大士錄, 142, 385, 407 Shanshan 杉山, 176 Shanxi 山西, 93, 99, 102, 104, 112, 152, 184,
-
-203, 386 Shao Yaofu 邵堯夫 (Shao Yong 邵雍), 302,
-
-315 Shaolin si 少林寺, 264, 419 Shaoshi liumen 少室六門, 419–420 Shaozhou 韶州, 80–81, 97, 108–109 She dasheng lun shi 攝大乘論釋, 249, 408 Shen Tao 沈濤, 369 Shengman jing 勝鬘經, 249, 385, 408 Sheng-yen, 420–421, 435 Shenhui tanyu 神會壇語, 81, 403, 408.
-See
-
-also Nanyang heshang dunjiao jietuo chanmen zhiliaoxing tanyu Shenhui yulu 神會語録, 403, 408.
-See also
-
-Nanyang heshang wenda zazheng yi Shenli Chanshi yulu 神力禪師語錄, 277, 408 Shenxing 神行, 109, 366 Shenxiu 神秀, 80, 106–108, 121, 214–215,
-
-240, 344, 372, 374, 377, 387, 395–398, 400 Shi Jingtang 石敬瑭, Emperor, 394 Shi Nai’an 施耐庵, 411 Shide 拾得, 389.
-See also Fenggan 豊干
-
-and Hanshan 寒山 Shiermen lun 十二門論, 378 Shigong Huizang 石鞏慧藏, 26, 254–259 Shigong Xin 石鞏新, 336 Shiji 史記, 121, 248, 283, 389, 408, 415, 426 Shijian qigu lue 釋鑑稽古略.
-See Shishi
-
-qigu lue Shijiazhuang 石家莊, 96, 128 Shimen bianhuo lun 十門辯惑論, 161, 409 Shimen wenzi chan 石門文字禪, 94, 409 Shinchi Kakushin 心地覺心, 88, 97,
-
-112–113, 380, 419 Shingon 眞言, 91, 113, 135, 392 Shishi qigu lue 釋氏稽古略, 95, 408–409 Shishi Shandao 石室善道 (Shishi Xingzhe
-
-石室行者), 100, 138 Shishuang Chuyuan 石霜楚圓, 78, 85,
-
-104–105, 110, 383 Shishuo xinyu 世說新語, 292, 409 Shisike song 十四科頌, 214, 367, 409 Shisong lü 十誦律, 274, 409 Shitou heshang caoan ge 石頭和尚草庵歌.
-
-See Caoan ge Shitou Xiqian 石頭希遷, 125, 141, 219, 255,
-
-266, 298, 330, 369 Shiyimian Guanyin shenzhou jing 十一面
-
-觀音神呪經, 307, 384, 409–410 Shizi xuemai chuan 師資血脈傳.
-See Lidai
-
-fabao ji Shōbōgenzō 正法眼藏, 113, 140, 410 Shōkun 聖薫, 380 Shouan 壽安, Princess, 70 Shoujian 守堅, 426 Shouleng’yanyan jing 首楞嚴經, 165, 373,
-
-410, 413 Shōun-an 祥雲庵, 88, 114 Shoushan Nian Heshang yulu 首山念
-
-和尚語錄, 134, 411.
-See also Shoushan Shengnian yulu Shoushan Shengnian 首山省念, 78, 85,
-
-103–104, 110, 134, 371 Shoushan Shengnian yulu 首山省念語錄,
-
-319, 411 Shoushan yulu 首山語錄, 134, 289, 411.
-See
-
-also Shoushan Shengnian yulu Shuihu zhuan 水滸傳, 138, 294, 411 Shunzhen 順貞, 384 Shuryō shingi 衆寮淸規, 380 Si jiao yi 四教義, 169, 269, 411–412, 414 Si nianchu 四念處, 222, 411–412 Sifen lü 四分律, 417 Sijia yulu 四家語錄, xxxi, 83, 87, 110, 400,
-
-412; cited, 162, 307, 336, 366 Sikongshan Benjing 司空山本淨, 118, 218 Śikṣānanda (Shicha’nantuo 實叉難陀,
-
-652–710), 130, 195, 374, 377, 391, 398 śīla (moral precepts), 211 Sīlabhadra 尸羅抜陀提, 371 silent-illumination meditation, 111 Sima Biao 司馬彪, 390 Sima Guang 司馬光, 414, 430 Sima Qian 司馬遷, 389, 408 Simhaṃati Bodhisattva, 213 Single Mind, 269 Sishi’er zhang jing 四十二章經, 188, 388, 412 sitting cloth, 39, 305 sitting platform, 45, 322 six daily times of worship, 29, 268–270 six dusts, 16, 208–209 six gati, 211.
-See also gati six objects of cognition.
-See six dusts six objects of sensory perception (guṇas),
-
-165 six pāramitās (perfections), 17, 28, 179,
-
-202, 210–212, 267, 270, 378 six paths of existence.
-See gati, paths of
-
-existence six sense organs (indriya, mūla), 159, 165 six supernatural powers.
-See powers sixteen contemplations for rebirth in the
-
-Pure Land, 387 Sixth Patriarch, ix, xxiii, 80–81, 97, 107,
-
-109, 118, 136, 138–139, 149, 154, 163, 175, 181–182, 195, 200, 214–215, 218–219, 222–223, 229, 240, 285–288, 338, 393, 398–400, 403, 405, 421–422, 428, 433, 435–436.
-See also Huineng skandas, 276 skillful means.
-See expedient means, upāya Snyder, Gary, xi, xv, xxi–xxii, xxix Sōkei-an 曹谿庵, x, xiv, xviii–xxii, xxix Song gaoseng zhuan 宋高僧傳, xxxi,
-
-۶۴–۶۵، ۶۹، ۷۳، ۷۸، ۸۱، ۳۸۵، ۴۱۲؛
-مورد استناد، ۹۷، ۱۲۸، ۱۴۶-۱۴۵، ۲۵۶-۲۵۵، ۳۳۳، ۳۳۷، ۳۷۸، ۳۸۳؛
-سونگ جیانگ 宋江، ۴۱۱؛
-سرود روشنگری (Song of Enlightenment)، ۱۱۸، ۱۵۹، ۲۰۰،
-
-۲۱۷، ۲۴۲، ۲۷۷، ۲۸۲، ۴۱۳، ۴۲۸.
-همچنین نگاه کنید به: ژنگ‌دائو گه (Zhengdao ge)؛
-سونگ چی 宋祁، ۳۹۴، ۴۲۰؛
-سوت‌هیل، دابلیو.
-ای.، ۲۷۱، ۳۸۱، ۴۳۵؛
-مکتب سوتو 曹洞، ۸۹، ۹۹، ۱۱۴، ۱۳۷، ۱۴۰، ۳۶۷،
-
-۳۶۹، ۴۱۰؛
-سو-شن جی 搜神記، ۲۰۵، ۴۱۳؛
-سوترا نیروانای جنوبی، ۲۰۸، ۲۳۳، ۲۸۶،
-
-۴۰۴. همچنین نگاه کنید به: دا بانی‌پان جینگ (متن هویی‌یان و هویی‌گوان)؛
-مکتب جنوبی 南 چان، ۸۰، ۱۰۸-۱۰۷،
-
-۲۱۵، ۲۵۲، ۳۷۹، ۳۸۹، ۴۰۳، ۴۰۵، ۴۱۹؛
-دودمان سونگ جنوبی، ۸۵، ۹۶، ۲۹۴؛
-سویمی، ام.، ۲۳۳، ۴۳۵؛
-شرامانا، ۱۲۷، ۱۸۹-۱۸۸، ۲۵۷، ۲۷۹؛
-شراواکا، ۱۲۳-۱۲۲، ۲۱۴، ۲۵۰، ۲۷۴، ۲۸۰، ۳۷۶،
-
-۳۸۱، ۴۱۱؛
-شراواستی، ۱۷۵، ۲۶۶؛
-ملکه سریمالا، ۲۴۹، ۳۸۵، ۴۰۸؛
-سوترا سریمالادوی-سیمهانادا، 408 استرلینگ، ایزابل، xv، xxx، 435 انبار-آگاهی (ālaya-vijñāna)،
-
-263, 371, 395, 410, 426 Su Dongpo 蘇東坡, 242 Śubhākarasiṃha (Shanwuwei 善無畏), 374 Subhūti, 192, 195, 224,2392, ذهن 224-2392, ذهن 222-223، 234 چنین، 13، 141، 149، 162، 186، 192-193،
-
-229, 249, 276, 369.
-همچنین ببینید bhūtatathatā, tathatā, واقعیت تقسیم ناپذیر Sudarśana bhikku (Shanxian biqiu 善現
-
-比丘)، 209 روشنگری ناگهانی، 80، 107، 215، 249،
-
-377, 400, 419, 425, 431 Śuddhādhimukti, Bodhisattva, 213 Sudhana (Shancai Tongzi 善財童子), 32,
-
-196، 209، 285-286، 391 سلسله سوئی 隋، ix، 61، 178، 315، 371-372،
-
-394، 423 سوئیچوتانگ شومو 遂初堂書目، 412 سوخاواتی-ویوها سوترا، 418 سان جو 孫覺، 422–423 سان ووکونگ 孫悟空 (میمون)، 421 سوناکخیکچان کوترا
-
-32، 282 دانش ماوراء طبیعی (āśravaksaya-
-
-jñāna)، 225 قدرت ماوراء طبیعی، 20، 35، 202، 228،
-
-291; از بودیساتوا، 409; فعالیت شگفت انگیز، 35، 291 دانش عالی (pariniṣpanna)، 398 Śūraṅgama samādhi، 410 Śūraṅgama Sutra، 165، 175، 282، 328، 338،
-
-410، 413 سوترای روشنگری کامل، 121، 170،
-
-191, 214, 240, 245, 253, 277, 280, 287, 291, 413, 425.
-همچنین ببینید Yuanjue Jing Suvarṇa-prabhāsa Sutra, 394 Suxi 蘇溪, Suxianghu, 4029 蘇溪和尚牧護歌.
-
-Muhu ge Suzong 肅宗, Emperor, 108, 263 Suzuki, Beatrice Lane, xvii Suzuki Teitarō (D. T. Suzuki) 鈴木貞太郎 را ببینید،
-
-viii, xvii–xviii, 435 شمشیر خرد، 18, 219, 279–280, 302 T
-
-aigong jiajiao 太公家教, 328, 413 Taimitsu 台密, 91.
-همچنین نگاه کنید به بودیسم باطنی Taiping guangji 太平廣記, 98, 413 Taipingxingguo chanyuan 太平興國禪
-
-院، 110 Taishō shinshū daizōkyō 大正新修大藏經،
-
-xii, xxxi, 190, 198, 267, 283 367, 395, 413 Taiyuan 太原, 104, 197 Taiyuan Fu, 太原孚, Elder, 145 Taizi 270 ⧰ Taiyuan 太宗, Emperor, 106, 393, 412 Takakusu Junjirō 高楠順次郎, 413 tāla trees, 279 Tang gaoseng zhuan 唐高僧傳.
-خو را ببینید
-
-گائوسنگ ژوان تانگ شو 唐書.
-Jiu Tang shu Tanguo 曇果, 130, 429 Tanlin 曇林, 105 Tanluan 曇鸞, 192, 415 Tanqian 曇遷, 118 Tantou Dayu 灘頭大愚 را ببینید.
-Dayu Tanxuanji 探玄記 را ببینید.
-رجوع کنید به *هوایان‌جینگ* (Huayan jing)
-
-*تان‌شوآن‌جی* (Tanxuanji)؛
-تان‌جو (Tanzhou) 潭州، ۶۸، ۹۵، ۹۷، ۱۰۴–۱۰۵، ۱۳۸،
-
-۳۰۱، ۳۱۹؛
-سرودِ چان‌شی دون (Dun Chanshi) از کوه لونگ‌یا در تان‌جو
-
-潭州龍牙山遁禪師頌، ۱۰۰، ۴۱۳؛
-تائو زونگ‌یی (Tao Zongyi) 陶宗儀، ۳۷۲؛
-تائوئیسم، ۶۳، ۸۲، ۱۰۶، ۱۰۸، ۱۳۰، ۱۳۷، ۱۴۸–۱۴۹،
-
-۱۵۴، ۱۷۱، ۱۷۶، ۲۰۹، ۲۳۰، ۲۶۴، ۳۰۴، ۳۳۲، ۳۷۶، ۴۰۶، ۴۰۹، ۴۱۲، ۴۳۰؛
-تاتاگاتا (Tathāgata)، ۱۹، ۱۲۶–۱۲۷، ۱۳۰، ۱۴۱، ۱۶۹،
-
-۱۷۰–۱۷۱، ۱۸۱، ۱۹۰، ۲۰۸، ۲۱۴، ۲۲۱، ۲۲۴، ۲۲۵، ۲۷۶؛
-ویژگی‌های جسمانیِ، ۱۹، ۲۲۴؛
-تاتاگاتای ماها‌بیجنیا‌نیانا‌بی‌بو (Mahābhijñājñānabhibhū)، ۲۷۱؛
-ماهیتِ تاتاگاتا، ۲۸۰؛
-زهدانِ تاتاگاتا، ۱۵۹، ۲۴۹؛
-تاتاگاتا‌گاربا (tathāgatagarbha)، ۲۴۹، ۳۳۸، ۳۶۷، ۳۷۰–۳۷۱،
-
-۳۹۵، ۴۰۸، ۴۱۰، ۴۳۰؛
-تاتا‌تا (tathatā)، ۱۲۷، ۳۶۹ (نیز رجوع کنید به «چنان‌بودگی» [suchness])؛
-چای، ۴۸–۴۹، ۱۸۵، ۳۳۱، ۳۳۳–۳۳۴، ۳۹۴؛
-فوایدِ
-
-آن، ۳۹۴؛
-ده منزلگاه، ده کنش، ده هدف، ده
-
-مرحله.
-به پنجاه و دو مرحله روشنگری و «ده دروازه مراقبه تیان‌تای درباره شمولِ فراگیر» بنگرید؛
-۳۹۰ ده روش تأمل (تیان‌تای).
-
-
-太子院
-
-۳۸۷، ۴۱۱، ۴۱۴ ده دروازه رازآلود (مکتب هوایان)، ۳۹۰؛
-ده تصویر چوپان و گاو، ۳۰۳؛
-ده پارامیتا (کمالات)، ۲۹، ۲۱۱–۲۱۲، ۲۷۲؛
-ده آموزه ژرف (مکتب هوایان)، ۱۴۹؛
-ده مرحله سلوک بودی‌ساتوا،
-
-۱۶۸–۱۶۹، ۳۹۴؛
-ده قلمرو (دوره پنج سلسله)، ۶۳؛
-مکتب تندای (ژاپنی)天台، ۶۴، ۹۰–۹۱، ۹۹، ۱۱۴، ۱۶۹، ۳۶۷، ۳۹۲، ۴۰۳–۴۰۵؛
-تمرین‌های مراقبه تندای، ۹۰؛
-سکوی تشرّف تندای، ۹۰؛
-زاسو (رئیس مکتب) تندای، ۹۱؛
-نیز 天台座主بنگرید به: تایمیتسو؛
-تیان‌تای؛
-تنگ‌تنگ، ۲۶۲،騰騰 ۳۹۹؛
-سرود تنگ‌تنگ هه‌شان لیائویوان
-
-.
-騰騰和尚了رک:元歌 *لیائویوان گه تنزو کیوکون* (Liaoyuan ge Tenzō kyōkun) 典座敎訓، 88، 380، 414؛
-مار با پوزه لاک‌پشتی، 293؛
-*ترا* (Thera/بزرگ‌راهب)، 102؛
-بوداگرایی *تراوادا*، xvi–xvii، 235، 417؛
-سومین پاتریارک (پیشوای معنوی)، 106، 154، 180، 273، 370، 421؛
-جایگاه سوم، 49، 333–334؛
-سومین گزاره (بیانیه)، 7، 28، 148، 264–265؛
-سی و دو نشان فرخنده جسمانیِ
-
-بودا، 19، 224، 243، 267، 387؛
-بدنِ برآمده از اندیشه، 242–243؛
-آنیِ اندیشه، لحظه اندیشه
-
-(*کشانا* / kṣana)، 14، 156، 190، 200، 402؛
-هزار چشمِ آن وجودِ سرشار از شفقتِ عظیم، 4، 128، 226؛
-سه بدن (رک: بدن سه‌گانه، *تریکایا* / trikāya)؛
-سه دسته شاگرد، 25، 251؛
-سه مرتبه ذهن (ذهنِ در حال ورود،
-
-ذهنِ مستقر، ذهنِ کامل‌شده)، 168؛
-سه (حالتِ) بنیادین، 7، 144–145،
-
-148–150؛
-سه چشم، 209؛
-به‌عنوان چشمِ دارما، چشمِ
-
-دانش و چشمِ پراجنا (خرد متعالی)، ۲۰۹؛
-سه اصل بنیادین، ۵۴.
-همچنین ببینید: سه
-
-وضعیتِ اساسی؛
-سه دوزخ، ۲۰، ۲۲۸، ۲۳۰–۲۳۱؛
-سه وجود مقدس (مانجوشری، سامانت‌بهادرا و آوالوکیتشوارا؛
-بودا وایروچانا، مانجوشری و سامانت‌بهادرا)، ۲۰۴، ۴۰۷؛
-سه کارما، ۱۸، ۲۱۸؛
-دوران سه پادشاهی، ۶۰، ۱۵۷؛
-سه کوه، ۴۹، ۳۳۲–۳۳۳؛
-سه کوه اسطوره‌ای، ۳۳۲؛
-سه قلمرو (تریلوکا)، ۸، ۹، ۱۳، ۱۴، ۱۶، ۲۰، ۲۳، ۲۷، ۹۰،
-
-۱۵۸–۱۵۹، ۱۶۳، ۱۷۵، ۱۸۱، ۱۹۲، ۱۹۷، ۲۰۲، ۲۰۷، ۲۰۸، ۲۲۸–۲۳۰، ۲۳۸–۲۴۰، ۲۴۲، ۲۴۹، ۲۵۳، ۲۶۰، ۲۸۳، ۳۴۱.
-همچنین ببینید: تریلوکا؛
-سه گزاره، ۱۳۴، ۱۴۴–۱۴۵، ۱۴۸–۱۴۹،
-
-۲۶۵؛
-سه دژ، ۶۳؛
-سه سوترا (رساله)ی بوداها و نیاکان، ۳۸۸؛
-سه حقیقت (تهی‌بودگی، هستیِ قراردادی و راه میانه)، ۴۱۱؛
-سه مَرکب (تری‌یانا)، ۴، ۱۹، ۳۱–۳۲، ۳۷، ۱۲۲، ۲۲۲،
-
-۲۸۰–۲۸۱، ۲۸۳، ۲۸۵–۲۸۶، ۲۹۹–۳۰۰، ۳۷۶، ۳۸۰–۳۸۱، ۴۱۱؛
-پیکر سه‌گانه (سه پیکر)، ۹، ۱۹،
-
-۱۶۰–۱۶۲، ۱۶۸، 210، 222، 409 وابستگی سه گانه، 9، 162، 209 تیانینگ وانشو سی 天寧萬壽寺، 111، 369 Tianpin miaofa lianhua جینگ 添品妙法蓮
-
-華經, 381 Tiansheng guangdeng lu 天聖廣燈錄, xxxi,
-
-64، 74، 82-84، 386، 414، 417، 431; نقل شده، 100، 102، 110، 128، 129، 134، 144، 147، 148، 150، 153، 190، 206، 245، 257، 264، 280، 305، 305، 306 天台 مدرسه، ix, 61–62, 114,
-
-159، 169-169، 193، 222، 250، 269، 280، 285-286، 370، 372-373، 381، 387، 401-402، 411-412، 4214، 414، سلسله مینگ T.، 430; T. Four Teachings, 269, 412, 414; T. مدیتیشن، 103، 248، 421.
-همچنین ببینید Tendai Tiantai si jiao yi 天台四教儀, 269, 414 Tianyi Yihuai 天衣義懷, 127 Tibet, 63 Tipodaduo pin 提婆達多品-209, T. 東大寺، 90، 112 کتیبه مقبره.
-مشاهده کتیبه‌های یادبود Tōmitsu 東密، 91 Tongjian jishi benmo 通鑑紀事本末، 70، 98،
-
-152, 249, 414, 430 Tongmeng zhiguan 童蒙止觀.
-Xiuxi را ببینید
-
-ژیگوان زوچان فایائو تونگسو بین 通俗編، 118، 283، 296، 315، 415 کل دارما-بدن به عنوان ماده ضروری،
-
-164 توجیا ژفومی جینگ 偸迦遮復彌經.
-ببینید
-
-*Xiuxing daodi jing* (سوترا درباره مراحل تزکیه)، 303، 305–306، 394؛
-*Tōyō Eichō*، 320؛
-انتقال ثواب (شایستگی معنوی)، 415؛
-انتقال ذهن توسط ذهن، 投子義青62، 79؛
-ابیات انتقال (انتقال مقام)東陽英朝، 77، 181–182، 205، 244–245، 367؛
-تری رالپاچن (Tri Ralpachen)، پادشاه تبت، 400؛
-*triloka* (سه جهان)، 158، 428 (نیز ببینید: سه قلمرو)؛
-*Tripiṭaka* (تری‌پیتاکا/سه سبد متون مقدس)، 17، 61، 86، 89–90، 106، 216، 285،
-
-373، 375، 387، 407، 411، 413، 421، 426، 431؛
-*triyāna* (سه یانه/سه وسیله نقلیه)، 122، 381 (نیز ببینید: سه یانه)؛
-چشمِ داررمای حقیقی، 51، 118، 256، 340؛
-بینش حقیقی، 8، 11–14، 31، 153، 178، 194–195،
-
-197، 281؛
-انسانِ حقیقیِ طریقت، 28، 264 (نیز ببینید...)
-
-سالکِ طریقت (مردِ طریقت)؛
-ذهن حقیقی، ۱۸۶، ۲۲۹، ۳۷۱؛
-سرشت حقیقی، ۱۵۶، ۲۱۸، ۳۹۰؛
-[مربوط به] ذهن،
-
-۴۰۲، ۴۱۰؛
-اصل حقیقی، ۱۸۹؛
-رهرو حقیقی، ۲۴، ۲۴۶؛
-[رهروِ] طریقت، ۱۳، ۲۰،
-
-۱۹۴–۱۹۵، ۲۲۸؛
-مرکب حقیقی، ۲۶۵؛
-«یک مرکب حقیقی»
-
-(اکایانا)، ۳۸۰–۳۸۱؛
-طریقت حقیقی، ۱۷، ۲۷، ۲۱۵–۲۱۶، ۲۶۳–۲۶۴؛
-بهشت ​​توشیتا، ۴۲۶؛
-کلامِ دگرگون‌ساز (عبارتِ تحول‌بخش)، ۳۴،
-
-۲۸۹–۲۹۰؛
-دوازده بخشِ آموزه‌ها (متون مقدس)، ۴، ۱۴، ۱۹، ۳۲، ۳۷، ۱۲۲–۱۲۴، ۱۶۹، ۱۹۷، ۲۰۸، ۲۲۲–۲۲۳، ۲۵۸، ۲۸۲، ۲۹۹–۳۰۰، ۳۷۸؛
-گوان‌یینِ دوازده‌چهره، ۳۹، ۳۰۶–۳۰۷.
-همچنین
-
-ببینید: گوان‌یین؛
-گفتارهای دوازده‌گانه بودا،
-
-آموزه‌های دوازده‌گانه بودا، ۱۲۳؛
-بیست‌وهشتمین پاتریارک (پیشوای) هندی.
-رجوع کنید به
-
-بودیدهارما: بیست و پنج روش کارآمد برای مراقبه، ۴۱۴؛
-بیست و چهار تاریخ‌نامه چین، ۳۹۳–۳۹۴،
-
-۴۲۰؛
-دو ورودی (اصل و عمل)، ۳۸۰؛
-دو مرکب/طریقت (شراوَکاها و پراتیکابوداها)، ۲۱۱؛
-U
-
-اودانا (نفس/دم)، ۱۲۳، ۲۵۹–۲۶۰؛
-درخت اودومبارا، ۳۲، ۲۸۴؛
-طریقت غایی دشواری ندارد، ۱۸۰؛
-غیرمشروط (آسامسکریتا)، ۱۶۰، ۲۱۲–۲۱۳،
-
-۲۲۸، ۳۶۶؛
-آشوب تمایزنایافته، ۳۰۴؛
-واقعیت تجزیه‌ناپذیر (بهوتاتاتا‌تا)، ۱۶۴؛
-پیوستگیِ نفوذ کامل، ۲۷۴؛
-اوپالی، ۳۹۲؛
-اوپامانا (پسر گوتاما)، ۲۸۲؛
-اوپایا، ۱۴۷، ۲۱۲، ۳۶۸ (همچنین رجوع کنید به: روش‌های ماهرانه)؛
-تالار فوقانی، ۱۳۳، ۳۳۵
-
-V
-
-وایدِهی (ملکه ماگادا)، ۳۸۶؛
-وایپولیا (گسترده/وسیع)، ۱۲۴؛
-متون مقدس وایپولیا، ۲۰۸،
-
-۳۹۰؛
-بودا وایرُچانا، ۱۳، ۲۵، ۱۶۰–۱۶۱، ۱۸۱، ۱۸۵،
-
-۱۹۵–۱۹۶، ۲۰۴، ۲۵۴، ۲۸۶، ۴۰۷؛
-Tower of V., 196, 286 Vaiśālī, 141, 177, 196 Vajracchedika-prajñā-pāramitā Sutra, 368,
-
-393. همچنین به Jingang jing varṣa (فصل تمرین)، 326 Vasubandhu (Shiqin 世親 یا Tianqin 天 مراجعه کنید.
-
-親)، 167، 225، 250، 299، 366، 371، 376، 385، 393، 395، 408، 415، 434 ودانا (احساس)، 268 Vidyāmātrasidśnastrasidśastradas7، vijyamātrasidśastradasa 165 Vijñaptimātratā siddhi، 229، 371 Vimalacitra (پادشاه آسوراها)، 226 Vimalakhirti (Weimojie 維摩詰)، 6، 126، 131،
-
-141–142, 187, 196, 221, 272, 274, 292, 416 Vimalakirti Sutra, 126, 131, 141, 187, 196,
-
-212–213, 217, 219, 222, 231, 244, 272, 275, 285, 291–292, 314, 408, 416, 429 Vimalakīrti-nirdeśa Sutra.
-رجوع به ویمالاکیرتی شود
-
-سوترا ویمو جینگ (Vimoksaprajñāṛṣi / Pimuzhixian) 毘目智
-
-仙، ۳۷۷؛
-وینایا (قوانین رهبانی)، ۲۱، ۵۲، ۶۱، ۶۶، ۹۴–۹۵، ۹۷، ۱۱۴، ۱۹۴، ۲۱۷،
-
-۲۳۵، ۲۷۴، ۲۹۷، ۳۳۲، ۳۴۱، ۳۷۳، ۳۸۲، ۳۸۵–۳۸۶، ۳۹۲، ۴۰۹، ۴۱۱، ۴۱۷، ۴۲۲؛
-وینایای چهاربخشی و پنج‌بخشی، ۴۱۷؛
-مکتب وینایا، ۱۱۴، ۳۸۲؛
-ویپاشیانا (بصیرت)، ۴۰۲، ۴۲۰–۴۲۱؛
-فضیلت، ۳۷۵، ۳۷۶؛
-فضیلتِ شایسته‌سازِ فراگیر، ۱۵۴؛
-فضیلتِ بوداییِ وایروچانا، ۴۰۷؛
-فضیلتِ شگفت‌انگیز، ۱۸۴؛
-فضیلتِ شایسته‌ساز، ۱۶۳، ۱۸۷؛
-فضیلتِ شایسته‌سازِ فراطبیعی، ۲۴۴؛
-ده فضیلت، ۱۷۴؛
-vīrya (غیرت و فداکاری)، 212 Vulture Peak، 118 W
-
-akayama 和歌山, 88, 113 Wang Changshi 王常侍, 70, 75, 117, 128 Wang Chengzong 王梵志詩集王承宗, 97, 152 Wang Chongmin 王重民, 3719 Wang Chengzong, 3719 Wang Chengzong 415 وانگ جینگچو 王敬初، 97 وانگ 王紹懿ریکسیو 王日休، 418 وانگ رونگ 王鎔، 71–72، 98–99 وانگ شاودینگ 王紹鼎، 70 وانگ شائویی ، وانگ شائویی  王隨, 371–372, 423 Wang Tingcou 王庭湊, 70 Wang Wei 王維, 108 Wang Xizhi 王羲之, 256 Wang Yinzhi 王引之 Wang, Yuan, 391 王元逵, 70 Wangsheng lun zhu 往生論註, 192, 394,
-
-415, 418 Wanji Xingmi 頑極行彌, 114 Wanling lu 宛陵錄, xxxi, 93, 372, 390, 415;
-
-نقل‌شده، 156،萬松行秀 179–180، 197، 翫珠吟199، 211، 221، 267، 273، 280 وانسونگ ژینگ‌شیو 96 واتسون، برتون، xi، xxi–xxii، xxv، xxix،
-
-130, 271, 284, 381 Watts, Alan, xvii, xx Wei Gaizhu 惟蓋竺, 401 Wei Ju 韋璩, 81, 107, 109 Weifu 魏府,  ⟧ jimo,  و 76 415-416.維摩經 همچنین ببینید
-
-Vimalakīrti-nirdeśa Sutra، Vimalakīrti Sutra Weimojie suoshuo jing 維摩詰所說經، 126،
-
-416 ویشی لان 唯識論.
-آهنگ Cheng weishi lun Weishi sanshi lun 唯識三十論頌 را ببینید.
-ببینید
-
-چنگ ویشی لون ویژو گو چان داد جیانگ گونگ تابی 魏
-
-州故禪大德奬公塔碑، ۱۰۲ وی‌ژو (Weizhou) 魏州، ۶۳، ۱۰۲–۱۰۳ *ونشو شو بو‌ره جینگ* (Wenshu shuo bore jing) 文殊說般若經، ۱۲۱ ون‌شی (Wenxi) 文喜، ۱۴۶ ون‌زونگ (Wenzong) 文宗، امپراتور، ۷۰ بهشت ​​غربی، ۴۹، ۳۳۴–۳۳۵ پادشاهِ چرخ‌دار (چاکراوارتین) مگس‌پران، ۵، ۳۴، ۳۹، ۱۳۵–۱۳۶، ۱۷۷، ۲۳۳، ۲۹۱، ۳۰۵، ۳۲۷؛
-مگس‌پران از موی سفید گاو تبتی (یاک)، ۱۳۵ گاو نر سفید، ۳۸، ۳۰۲–۳۰۳ کودک چینی مو‌سفید، ۷، ۱۵۱ ارواح روباه وحشی و اجنه طبیعت، ۲۱، ۲۲۸ خرد (حکمت)، ۹، ۲۱، ۱۳۷، ۱۴۹، ۱۶۰–۱۶۱، ۱۶۶، ۱۸۷،
-
-۲۱۲–۲۱۴، ۲۲۰، ۲۲۷، ۲۲۹، ۲۴۲–۲۴۳، ۲۶۳، ۳۱۳، ۳۹۴؛
-خرد بودایی، ۳۰۳؛
-چهار نوع خرد، ۲۲۹، ۳۷۶، ۳۸۳؛
-خرد ذاتیِ عظیم، ۲۵۴؛
-خرد بنیادین و تمایزنایافته‌ی مانجوشری، ۱۴۷؛
-خرد شگفت‌انگیز، ۱۶۹؛
-خرد رحیمانه، ۳۰۳؛
-در آگاهیِ حضور (mindfulness)، ۲۶۸؛
-خردِ عدم‌تمایز، ۳۰۳؛
-خرد کامل، ۴۹، ۳۳۲؛
-خردِ پرگیا (prājñā)، ۱۸۴؛
-خردِ یادآوری، ۲۴۹؛
-خردِ درست، ۲۶۳؛
-خردِ برتر، ۲۹؛
-شمشیرِ خرد، ۱۸، ۲۱۹، ۲۷۹–۲۸۰، ۳۰۲؛
-خرد متعالی، ۱۲۳، ۱۷۴؛
-گنجینه همه w., 214; تمایز نیافته w., 147; w متولد رهایی، 154; w.-کارکرد مانجوری، 407 عروسک چوبی، 7، 148 مفتخر جهان، 103، 127، 130، 154،
-
-186، 224، 236، 280، 287 رایت، آرتور، 吳承恩89، 436 رایت، دیل،吳元濟 59، 武436 وو چنگ ئن ملکه، 106.
-همچنین به Liang Wudi Wubai dizi shouji pin 五百弟子受記品, 283 Wuban 吳坂, 329 Wubuqian lun 物不遷論, 229, 427 Wudeng huiyuan 五燈會元, 4,
-
-416–417; نقل شده، 102، 146، 219، 264، 306، 313، 336 Wufen lü 五分律 (Vinaya پنج قسمتی)، 217،
-
-233, 401, 417 Wufeng Puxiu 五峯普秀, 87, 89, 112 Wugou 無垢, Layman.
-به Zhang Jiucheng Wujia yulu 五家語錄, 87, 98, 417, 424 Wujia zhengzong zan 五家正宗贊, xxxii مراجعه کنید.
-
-417–418; نقل شده، 94, 310 Wuliangshou gongyang yigui 無量壽供養
-
-儀軌.
-فو لین نیپان جی فاژو جینگ وولیانگشو جینگ 無量壽經، 244، 384، 386،
-
-415، 418 وولیانگشو جینگ یوپوتیشه یوانسنگ
-
-جی زو 無量壽經優婆提舍願生偈註.
-رجوع کنید به Wangsheng lun zhu Wuliangshou rulai hui Wumen guan 無門關, xxxi, 89, 113, 371,
-
-418-419; نقل شده، 104، 118، 238، 271، 290، 323 Wumen Huikai 無門慧開, 113, 380, 419 Wuming Huixing 無明慧性, 114 Wuxie Lingmo  五洩靈默, Wuming مدرسه 悟性論, 153, 175, 189, 239, 419 Wuxing 五性 (پنج طبیعت).
-ببینید
-
-مدرسه فاکسیانگ Wuzhong lu 五宗録.
-Wujia yulu Wuzhu 無住, 333, 399 Wuzhun Shifan 無凖師範, 96, 113–114 Wuzhuo 無著, 7, 145–147, 203, 4032, Emus, 4, 408, ⟡ 63-64،武宗 68، 91،
-
-93-94، 102، 332.
-همچنین نگاه کنید به سرکوب بودیسم Wuzu Fayan 五祖法演، 110، 302، 370، 382،
-
-419 ووزو فایان چنشی یولو 五祖法演禪師
-
-語錄، 382، 419
-
-X
-
-یان تایوئی ژونگ[شو]لینگ هی گونگ 先太尉中[書]令何公.
-پروردگار او 何公 را ببینید.
-همچنین ببینید He Hongjing Xiang Tuo 項託, 233 Xiangtian 象田, 49, 334–335 Xiangyan si 香嚴寺, 92 Xiangyan Zhixian 香嚴智閑, 66, 92 (Xxiangy, 66, 92) 襄陽(縣), 108, 333 Xiangyu Jiyin 湘雨紀蔭, 432 Xiangzhou 襄州, 49, 97, 333 Xianyu (yinyuan) jing 經因縁賢愚⟦🦟48⟦⟧⟧
-
-286–287, 419 Xianzong 憲宗, Emperor, 97, 102, 108, 152 Xianzong ji 顯宗記, 108, 379, 389, 419 Xiao 蕭, 102, 108, 152 Xianzong ji 小止觀.
-Xiuxi zhiguan را ببینید
-
-zuochan fayao Xiaoming 孝明, Emperor, 329 Xiaopin Jing 小品經.
-Xiaopin bore jing را ببینید Xiaopin bore boluomi jing 小品般若波羅密
-
-經, 195, 419.
-ببینید Xiaopin bore jing Xiaopin bore jing 小品般若經, 419 Xiaoshi liumen 小室六門, 199, 365, 380,
-
-419–420, 423 Xiaoyin Daxin 笑隠大訢, 367 Xiaozong 孝宗, Emperor, 111, 375 Xie 解寧Liangzuo 謝良佐, 109, 407 Xie Ning  Xie Ning  新華嚴經論، 164، 204،
-
-209, 283, 302, 420 Xin Jing song 心經頌, 420 Xin ming 心銘, 171, 185, 405, 420 Xin Tang shu 新唐書, 94, 194,209 新五代史, 395 Xing lu 行錄, 65, 101, 291.
-همچنین Record را ببینید
-
-از زیارت Xingfa zhi 刑法志, 137 Xinghua Cunjiang 興化存奬, 53, 73–78, 87,
-
-101, 102, 149, 341, 344 Xingju 行矩, 408 Xingshan Jianhong 杏山鑑[鑒]洪, 73, 100,
-
-138 Xingshan Weikuan 興善惟寛, 301 Xingyang Rang 興陽讓, 271 Xinjie pin 信解品, 169 Xinjing lu 心鏡錄.
-See Zongjing lu Xinwang ming 心王銘, 130, 385, 420 Xinxin ming 信心銘, 180, 184, 192–193,
-
-230, 254–255, 273, 370, 421, 428 Xisou Shaotan 希叟紹曇, 417 Xiuxi zhiguan zuochan fayao 修習止觀坐
-
-禪法要, 248, 414, 419, 421, 432 Xiuxiang Xiaoshuo 繡像小説, 386 Xiuxing benqi jing 修行本起經, 429 Xiuxing daodi jing 修行道地經, 268, 415, 421 Xiyou ji 西遊記, 138, 421 Xizong 僖宗, Emperor, 103, 133 Xu chuandeng lu 續傳燈錄, 104, 421 Xu gaoseng zhuan 續高僧傳, xxxii, 385,
-
-413, 422; cited, 105, 118, 125, 172, 193, 203, 338 Xu guzunsu yuyao 續古尊宿語要, xii, 388,
-
-422 Xu Han shu 続漢書, 390 Xu qingliang zhuan 續清凉傳, 203, 386, 422 Xuancheng 宣城, 111, 297 Xuangao 玄高, 118 Xuansha Shibei 玄沙師備, 315, 321, 422 Xuansha Zongyi 玄沙宗一, 86, 422 Xuansha Zongyi Dashi guanglu 玄沙宗一
-
-大師廣錄, 86, 385, 422 Xuanzang 玄奘, 122, 162, 201, 207, 229,
-
-250, 285, 300, 366, 371, 376–377, 382–383, 393, 395, 408, 416, 421, 426 Xuanzong 宣宗, Emperor, 94, 96, 102, 332,
-
-344 Xue Juzheng 薛居正, 395 Xuedou baize niangu 雪竇百則拈古, 383 Xuedou baize songgu 雪竇百則頌古, 110,
-
-368, 383, 401, 422, 433 Xuedou Chongxian 雪竇重顯, 110, 127, 139,
-
-146, 368, 401, 422 Xuedou heshang baize songgu 雪竇和尚百
-
-則頌古.
-See Xuedou baize songgu Xuedou Mingjue Chanshi yulu 雪竇明覺禪
-
-師語錄.
-See Mingjue Chanshi yulu Xuefeng Huikong Chanshi yulu 雪峰慧空
-
-禪師語錄, 336, 379, 423 Xuefeng Yicun Chanshi yulu 雪峰義存禪師
-
-語錄, 86, 423, 428 Xuefeng yulu 雪峰語錄, 293, 423.
-See Xuefeng Yicun Chanshi yulu Xuefeng Zhenjue Chanshi yulu 雪峰眞覺禪
-
-師語錄.
-See Xuefeng Yicun Chanshi yulu Xuemai lun 血脈論, 90, 200, 269, 341, 410,
-
-420, 423 Xuetang Puren 雪堂普仁, 87–89, 112 Xukai guzunsu yuyao 續開古尊宿語要, 86,
-
-88, 422, 423 Xukan guzunsu yuyao 續刊古尊宿語, 422,
-
-423 Xutang ji 虛堂集, 112, 395, 423 Xutang Zhiyu 虚堂智愚, 96 Y
-
-ajñadatta, 10, 173, 175, 193, 266 yakṣas, 286 Yamada Mumon 山田無文, vii, xiii Yamī, 177 Yampolsky, Philip B., xi–xii, xv, xxi–xxii,
-
-xxvi, xxix, 59, 119, 222, 436 Yan 演, of Yuanjue, 55.
-See also Yuanjue
-
-Zongyan Yanagida Seizan 柳田聖山, xi, xv, xxi,
-
-xxiii–xxvi, xxix, 59, 91, 98, 119, 131, 136, 156, 162, 171, 174, 179, 198, 199, 218, 221, 339 Yang 煬, Emperor, 315, 394 Yang Jie 楊傑, 431 Yang Yi 楊億, 383, 394 Yangjuemoluo jing 央掘魔羅經, 279, 424 Yangqi Fanghui 楊岐方會, 78, 87, 104–105 Yangqi 楊岐 school of Linji Chan, 78, 105,
-
-110 Yangshan Huiji 仰山慧寂, 34, 43–47, 51–52,
-
-71, 75, 96–98, 101, 136–138, 146, 223, 266, 290–291, 317–320, 322–326, 328, 338–339, 342, 424 Yangshan Huiji Chanshi yulu 仰山慧寂禪
-
-師語錄, 98, 424, 426 Yanguan Qian 鹽官齊安, 93, 310 Yangzhou 揚州, 90, 392, 404 Yanlao 閻老, Yanmo 閻魔.
-See Old Yama Yanshou 延壽, 130, 197, 431 Yantou 巖頭, 326–327 Yanxi Guangwen 偃溪廣聞, 320 Yanyi 延一, 146, 203, 386 Yanyi chao 演義鈔.
-See Dafangguang fo
-
-huayan jing suishu yanyi chao Yanzhao of Baoshou.
-See Baoshou Yanzhao Yao Xing 姚興, King, 367 Yaoshan Weiyan 藥山惟儼, 207, 241, 261,
-
-313–314, 337 Yasogupta (Yeshe Jueduo 耶舍崛多), 307,
-
-410 Yechengjiu lun 業成就論, 377 Yellow River, 63–65, 74–76, 78, 128, 152,
-
-424 Yexian Guixing 葉縣歸省, 303 Yichuan xiansheng yu 伊川先生語, 109,
-
-424 Yihai baimen 義海百門.
-See Huayan jing
-
-yihai baimen, 161, 205, 391, 424 Yiji 義寂, 377 Yijing 義淨, 194, 384, 385, 393–394, 401 Yilin zhang.
-See Dasheng fayuan yilin
-
-zhang Yingzhou 瀛州, mythical mountain, 332 Yingzong 英宗, Emperor, 430 Yinhua lu 因話錄, 316, 424 Yinyuan Longqi 隱元隆琦, 89, 114–115 Yiru 一如, 407 Yishan Liaowan 一山了萬, 114 Yishan Yining 一山一寧, 88, 114, 188 Yixing 一行, 207, 374 Yizong 懿宗, Emperor, 94, 103 Yogācāra (Weishi 唯識) school, 66, 162,
-
-198, 299, 366, 370–371, 376–377, 381, 383, 393, 395, 407–408, 410, 426, 431; Chinese Y., 371, 377, 381 Yogācārabhūmi śāstra, 366, 426 Yongjia Xuanjue 永嘉玄覺, 118, 159, 200,
-
-217, 222, 242, 277, 282, 371, 428 Yongming Yanshou 永明延壽, 431 Yōsai.
-See Myōan Yōsai (Eisai) Yoshizawa Katsuhiro 芳澤勝弘, xxx Youxian ku 遊仙窟, 178, 199, 293, 424 Youzhou Yanwang 幽州燕王, 99 Youzhou 幽州, 63, 97–98, 101 Yu Di 于頔, 405 Yuan Shu 袁樞, 414 Yuanchao mishi 元朝密史, 294, 424 Yuanfeng Qingman 元豐淸滿, 110 Yuanji Juding 圓極居頂, 421 Yuanjue jing 圓覺經, 170, 374, 413, 425.
-See
-
-also Sutra of Perfect Enlightenment Yuanjue jing dashu shiyi chao 圓覺經大疏
-
-釋義鈔, 121, 245, 253, 425 Yuanjue jing lüeshu chao 圓覺經略疏鈔,
-
-174, 425 Yuanjue Zongyan 圓覺宗演, 83, 110, 134,
-
-289 Yuanqu xuan 元曲選.
-See Yuanren baizhong qu Yuanren baizhong qu 元人百種曲, 266, 425 Yuanwu Chanshi xinyao 圜悟禪師心要.
-
-See Foguo Keqin Chanshi xinyao Yuanwu Chanshi yulu 圜悟禪師語録.
-See
-
-Yuanwu Foguo Chanshi yulu Yuanwu Foguo Chanshi yulu 圜悟佛果禪
-
-師語録, 384, 425 Yuanwu Keqin 圜悟克勤, 85, 110–111, 138,
-
-146, 166, 172, 252, 367–368, 370–371, 384, 425 Yuanzhong ming 玄中銘, 370 Yuanzhou 袁州, 104 Yuanzhou Yangshan Huiji Chanshi yulu
-
-袁州仰山慧寂禪師語錄.
-See Yangshan Huiji Chanshi yulu yuben 語本, 109, 400 Yuefu shiji 樂府詩集, 121, 426 Yufeng Yuanxin 語風圓信, 417, 424 yulu 語錄 (recorded sayings) literature,
-
-xxiii; development of, 79–82, 109 Yun 筠, 432 Yunju Xiaoshun 雲居曉舜, 127 Yunjushan Chang 雲居山昌, 261 Yunmen guanglu 雲門廣錄, 86, 111, 426;
-
-cited, 131, 148, 174, 252, 289, 335, 337 Yunmenheshangguanglu雲門和尚廣錄,426 Yunmen Kuangzhen Chanshi yulu 雲門匡
-
-眞禪師廣錄, xxxii, 426, 433 Yunmen 雲門 school of Chan, vii, 78–79,
-
-105, 110, 127, 148, 372, 406, 417, 422, 426, 433 Yunmen Wenyan 雲門文偃, 131, 148, 185,
-
-252, 273, 293, 323, 335, 337, 372, 406, 417, 422, 426, 433; Three Statements of, 148 Yunwen 蘊聞, 375 Yunyan 雲嵓, 207–208 Yunyan Tansheng 雲巖曇晟, 100, 124,
-
-313–314 Yuqie lun 瑜伽論, 66, 426 Yuqie shidi lun 瑜伽師地論, 366.
-See Yuqie
-
-lun Yuqie shidi lun lüezuan 瑜伽師地論略纂,
-
-168–169, 426 Yura, National Teacher.
-See Shinchi
-
-Kakushin Z
-
-a ahan jing 雜阿含經, 127, 268, 365, 407, 427 Zang Jinshu 臧晉叔 (Zang Maoxun 臧懋
-
-循), 425 Zanning 贊寧, 128, 378, 412 Zengyi ahan jing 增一阿含經, 241, 243, 309,
-
-365, 427 Zenrin shōkisen 禪林象器箋, 115, 427 Zetian Dasheng 則天大聖, Empress, 121 Zhang Bai 張伯, 97 Zhang Jiucheng 張九成, 152 Zhang Jun 張浚, 111, 425 Zhang Shangying 張商英, 203, 386 Zhang Wencheng 張文成, 424 Zhang Xiang 張相, 120, 436 Zhang Yunshen 張允伸, 101 Zhang Zhuo 張鷟, 178, 424 Zhantang Wenzhun 湛堂文準, 111 Zhao 趙, 96, 98; man of, 69–70 Zhao Lin 趙璘, 316, 424 Zhao lun 肇論, 118, 147, 186–187, 229, 252,
-
-369, 427 Zhao Wang 趙王, 72, 99 Zhaojue si 昭覺寺, 110 Zhaozhou Congshen 趙州從諗, 39, 69,
-
-73, 81, 99, 101, 140, 145, 157, 162, 188, 220, 230, 233, 238, 295, 297, 303, 305–306, 322, 371, 427 Zhaozhou lu 趙州錄, 99, 145, 295, 305–306,
-
-322, 427 Zhaozhou Zhenji Chanshi yulu 趙州眞際
-
-禪師語録, 99, 427 Zhendingfu 眞定府, 96, 339 Zheng suwen 證俗文, 249, 427 Zheng Yu 鄭愚, 94 Zhengdao ge 證道歌, 118, 159, 413, 428 Zhengfa nianchu jing 正法念處經, 189,
-
-211, 428 Zhengfahua jing 正法華經, 381 Zhengfayan zang 正法眼藏, xxxii, 73, 100,
-
-111, 410, 428; cited, 153 Zhengxinsi rushanzhu qing pushuo 政信寺
-
-如山主請普說, 324 Zhenjue Dashi yulu 眞覺大師語錄.
-See
-
-Xuefeng Yicun Chanshi yulu Zhenru yuan 眞如院, 111 Zhenyan 眞言 (Esoteric) school of Buddhism, 61, 135, 207 Zhenzhou 鎮州, v, 3, 46, 52–54, 63, 69–72,
-
-74–76, 84, 96, 98–101, 117, 146, 233, 296, 325, 339, 342, 344 Zhenzong 眞宗, Emperor, 110 Zhichang 智常, 91, 184, 256 Zhidu lun 智度論, 378, 428.
-See also
-
-Dazhidu lun Zhigong 誌公, 172, 189, 378.
-See also
-
-Baozhi Zhihui zhuangyan jing 智慧莊嚴經, 272,
-
-406 Zhijing 智境, 369 Zhimen Guangzuo 智門光祚, 389 Zhiqian 支謙, 416, 418 Zhishen 智詵, 399 Zhiyan 智巖, 192, 406, 422 Zhiyi 智顗, 159, 169–170, 193–194, 222,
-
-250, 370, 373, 388, 401, 411–412, 421 Zhiyue lu 指月錄, 336, 428 Zhong ahan jing 中阿含經, 365, 428 Zhong benqi jing 中本起經, 130, 428 Zhonghe Zhang 中和璋, 112 Zhonghua chuan xindi chanmen shizi
-
-chengxi tu 中華傳心地禪門師資承襲圖, 246, 429 Zhonglun 中論.
-See Mūlamadhyamaka
-
-śāstra Zhongzong 中宗, Emperor, 108 Zhu Bajie 豬八戒, 421 Zhu Changwen 朱長文, 405 Zhu Falan 竺法蘭, 189, 412 Zhu Fonian 竺佛念, 369 Zhu Huayan fajie guanmen 註華嚴法界觀
-
-門, 253, 429 Zhu Shulan 竺叔蘭, 382, 401 Zhu Weimojie jing 注維摩詰經, 222, 429 Zhu Xi 朱熹, 109, 266, 429 Zhu Xi yulu 朱熹語錄 (朱子語錄), 429 Zhu Zhangwen 朱長文, 121 Zhu Zi yulei 朱子語類, 266, 429 Zhu Zi yulu 朱子語錄, 109, 429 Zhuangzi 莊子, 130, 191, 230, 430 Zhufa wuxing jing 諸法無行經, 127, 430 Zhufang guangyu 諸方廣語, 83 Zhufang menren canwen yulu 諸方門人參
-
-問語錄, 179, 379, 430 Zhujia 祝家, 121 Zhuozhou Kefu 涿州剋符, 150–152 Zhuozhou Zhiyi 涿州紙衣, 150 Zhuzi bianlüe 助字辨略, 302, 430 Zihu Lizong 子湖利蹤, 127 zither (qin 琴) houses, 121, 405 Zizhi tongjian 資治通鑑, 70, 98, 249, 414,
-
-430 Zongbenyi 宗本義, 147, 427 Zongjing lu 宗鏡錄, xxxii, 81–83, 89, 420,
-
-431; cited, 130, 153, 155, 159, 160, 164, 166, 172, 179, 197, 199, 239, 245, 262, 266, 273, 395 Zongli zhongjing mulu 綜理衆經目錄, 89,
-
-373 Zongmen liandeng huiyao 宗門聯燈會要,
-
-xxxii, 73, 100, 398, 417, 431–432; cited, 97, 100, 102, 153, 169, 175, 176, 198, 202, 219, 223, 238, 245, 251, 257, 263, 264, 270, 285, 306, 310, 320, 336, 342 Zongmen shigui lun 宗門十規論, 78, 394,
-
-431 Zongmen tongyao ji 宗門統要集, 294, 336,
-
-432 Zongmen za lu 宗門雜錄, 406 Zongshao 宗紹, 418 Zongtong biannian 宗統編年, 96, 432 Zongyong 宗永, 432 Zoroastrianism, 402 Zunsheng tuoluoni.
-See Foding zunsheng
-
-tuoluoni jing Zuochan fayao 坐禪法要, 248, 415, 419,
-
-421, 432 Zuqing 祖慶, 375 Zürcher, E., 89–90, 436 Zutang ji 祖堂集, xxxii, 64–69, 72, 74,
-
-77–78, 81–84, 432; cited, 66, 72, 91, 93, 97, 100, 101, 109, 119, 121, 125, 130, 131, 137, 138, 140, 143, 145, 146, 155, 166, 167, 172, 176, 177, 182, 206, 207, 214, 223, 229, 239, 245, 255, 256, 258, 261, 263, 292, 294, 295, 303, 306, 309, 312, 313, 314, 319, 321, 323, 324, 325, 326, 331, 337, 344, 395, 400 Zuting shiyuan 祖庭事苑, 84, 110, 129, 199,
-
-218, 335, 432 Zuyong 祖詠, 375 About the Translator
-
-Ruth Fuller Sasaki (1892–1967) Theravada Buddhism and Indian languages Zen.
-After moving to Kyoto in 1949 she ers interested in Zen and to producing including Zen Dust (1966), The Recorded The Record of Lin-chi (1975).
-
-Thomas Yūhō Kirchner is an national Research Institute for Zen Buddhism Kyoto, Japan.
-A graduate of Ōtani University, Rinzai Zen monasteries before taking for Religion and Culture and, later, Hanazono include Entangling Vines: Zen Koans of Zensō ni natta Amerikajin (2006, in Japanese).
-
-and Editor
-
-combined an early interest in with the practice of yoga and devoted herself to helping Westerna highly regarded series of books, Sayings of Layman P’ang (1970), and
-
-associate researcher at the Interat Hanazono University in he spent ten years in Japanese positions at the Nanzan Institute
-
-University.
-His other books the Shūmon Kattōshū (2004) and
+<!-- parity: offset 1 -->
+شماره‌ها شمارهٔ صفحه‌های نسخهٔ چاپیِ انگلیسیِ کتاب‌اند.
+
+## A {.unnumbered}
+
+- آبهیدارما (Abhidharma)‏، ۲۴۱، ۳۹۵–۳۹۴، ۴۱۱
+- «آبهیدارماکوشا» (Abhidharmakōśa)‏، ۲۲۵، ۳۹۵
+- اصل ژرف (abstruse principle)‏، ۱۸۴، ۲۲۰
+- کنش شگرف (activity, marvelous)‏، ۱۸۷، ۲۲۸، ۲۹۲
+- کنش‌آگاهی (activity-consciousness)‏، ۲۶۳
+- کنش‌های گفتاری (acts of speech)‏، ۲۶، ۲۶۰
+- هیجانات آزارنده (afflicting passions)
+    - نگاه کنید به کلِشا (هیجانِ وهم‌آفرین) (kleśa / deluding passion)
+- افغانستان (Afghanistan)‏، ۳۸۰
+- سوتراهای آگاما (Āgama sutras)
+    - نگاه کنید به «آ‌هان جینگ» (Ahan jing)
+- «آ‌هان جینگ» (Ahan jing 阿含經)‏، ۳۶۵، ۳۶۹، ۳۷۹، ۴۰۷، ۴۲۷–۴۲۸
+- آلن واتس (Alan Watts)‏، xvii‏، xx
+- آلایا‌ویجنیانا (آگاهیِ مخزن) (ālaya-vijñāna)‏، ۳۹۵، ۴۱۰، ۴۲۶
+- صدقه‌دادن (almsgiving)‏، ۱۷۴، ۲۱۱، ۲۶۹، ۲۷۰
+- آمیتابها بودا (آمیتایوس بودا) (Amitābha Buddha / Amitāyus Buddha)‏، ۱۶۱، ۲۴۴، ۲۷۱، ۳۰۷، ۳۸۶–۳۸۷، ۴۱۵، ۴۱۸
+    - سرزمین پاکِ سعادتِ آمیتابها، ۲۴۴، ۳۸۶، ۴۱۵
+    - تجسم آن، ۴۱۵
+    - عهدهای او، ۴۱۵
+- سوترای آمیتایور‌دیانا (Amitāyur-dhyāna Sutra)‏، ۳۸۶
+- «آ‌می‌توئو جینگ» (Amituo jing 阿彌陀經)‏، ۳۸۶، ۴۱۸
+- آن لو‌شان (An Lushan 安祿山)‏، ۶۱، ۶۳، ۱۰۸
+    - شورش او، ۱۰۸
+- آن شی‌گائو (An Shigao 安世高)‏، ۱۳۰، ۲۸۷، ۳۷۳، ۳۹۲
+- آناگامین (Anāgāmin)‏، ۱۶۸
+- آناندا (Ānanda)‏، ۴۷، ۲۴۴، ۳۲۸، ۳۸۳، ۳۹۲
+- آناسراوا (بی‌هیجانی) (anāsrava / passionlessness)‏، ۲۱۲–۲۱۳
+- مکتب نیاکان (ancestral school)‏، ۳، ۱۱۷–۱۱۸، ۳۴۰
+- آنگولیمالا (Aṅgulimāla)‏، ۳۱، ۲۷۹، ۳۸۴، ۴۲۴
+- سوترای آنگولیمالا (Aṅgulimāla Sutra)
+    - نگاه کنید به «فو‌شوئو یانگ‌جوئه‌جی جینگ» (Foshuo Yangjueji jing)‏، «فو‌شوئو یانگ‌جوئه‌مو جینگ» (Foshuo Yangjuemo jing) و «یانگ‌جوئه‌مو‌لوئو جینگ» (Yangjuemoluo jing)
+- آنگوتارا نیکایا (Aṅguttara Nikāya)
+    - نگاه کنید به «زنگ‌یی آ‌هان جینگ» (Zengyi ahan jing)
+- آنیتیا (ناپایداری) (anitya / impermanence)‏، ۱۵۹
+- آنوتارا سامیاک سامبودی (روشنی‌یافتگیِ برین) (anuttarā samyak saṃbodhi / supreme enlightenment)‏، ۲۱۳، ۲۴۴
+- آن‌وان، غیرراهب (Anwan 安晩, Layman)‏، ۴۱۹
+- آن‌شین فا‌من (Anxin famen 安心法門)‏، ۱۹۹، ۲۷۲، ۳۶۵، ۴۲۰
+- «آ‌پی‌دا‌مو جو‌شه لون» (Apidamo jushe lun 阿毘達磨俱舍論)
+    - نگاه کنید به «جو‌شه لون» (Jushe lun)
+- اورس اپ (App, Urs)‏، xiv‏، xxx
+- آرهات (arhat)‏، ۱۰، ۱۳، ۲۲، ۳۱، ۱۲۳، ۱۳۰، ۱۶۶، ۱۶۸، ۱۷۰، ۱۷۷، ۱۸۷، ۱۹۲، ۲۲۸، ۲۳۶، ۲۷۴، ۲۷۹، ۳۹۲
+- دستهٔ صندلی (armrest)‏، ۴۷، ۵۴، ۱۶۷، ۳۲۷
+- آروپاداتو (قلمرو بی‌صورت) (arūpadhātu / formless realm)‏، ۱۵۸
+- کالپاهای آسامکهیِیا (asaṃkhyeya kalpas)‏، ۱۰، ۱۹، ۱۶۶، ۱۷۰، ۲۲۳، ۲۳۱، ۳۲۸
+- آسامسکریتا (asaṃskṛta)‏، ۲۱۲–۲۱۳
+- آسانگا (ووژو) (Asaṅga / Wuzhuo 無著)‏، ۴۰۸، ۴۲۶
+- آشیکاگا یوشیمیتسو (Ashikaga Yoshimitsu 足利義滿)‏، ۱۱۲
+- آسراوا (āsrava)‏، ۲۱۲–۲۱۳
+- آسورا (Asura)‏، ۱۹، ۱۴۴، ۱۸۰، ۲۲۶، ۲۸۲
+- آشواگوشا (مامینگ پوسا) (Aśvaghoṣa / Maming Pusa 馬鳴菩薩)‏، ۳۷۷، ۳۸۵
+- آوالوکیتشوارا (گوان‌یین) (Avalokiteśvara / Guanyin 觀音)‏، ۱۵، ۱۲۸، ۱۷۰، ۲۰۳–۲۰۴، ۲۴۷، ۳۸۱، ۳۸۸
+    - و کوه پوتوئو، ۱۸۵، ۲۰۳
+    - دروازهٔ جهانیِ او، ۱۷۰، ۲۴۷، ۳۸۱، ۳۸۷
+- جهان‌دارمای آواتامساکا (Avataṃsaka dharma-world)‏، ۳۹۰
+- سوترای آواتامساکا (Avataṃsaka Sutra)‏، ۱۰۵، ۱۰۷، ۱۳۰، ۱۶۱، ۱۶۴، ۱۸۴، ۱۹۶، ۲۰۳–۲۰۵، ۲۰۹، ۲۳۰–۲۳۱، ۲۳۶، ۲۴۳، ۲۵۴، ۲۸۳، ۲۸۶–۲۸۷، ۲۹۷، ۳۰۲، ۳۶۶، ۳۷۴، ۳۹۰–۳۹۱، ۴۲۰
+    - نیز نگاه کنید به «هوا‌یان جینگ» (Huayan jing)
+- دوزخ آویچی (Avīci Hell)‏، ۱۷۷، ۱۸۷، ۲۶۲، ۲۸۲
+- آویدیا (نادانی) (avidyā / ignorance)‏، ۱۷۵، ۱۸۷، ۲۴۰، ۲۴۱، ۲۴۲، ۲۴۸، ۲۴۹، ۲۷۵، ۲۷۶
+- بیداریِ شگرف (Awakening, Marvelous)‏، ۱۶۶، ۲۳۸
+- «بیداریِ ایمان» (Awakening of faith)
+    - نگاه کنید به «دا‌شنگ چی‌شین لون» (Dasheng qixin lun)
+
+## B {.unnumbered}
+
+- تکیه‌گاه (Backrest)‏، ۴۰، ۴۷، ۳۰۹، ۳۲۷
+- بای جو‌یی (Bai Juyi 白居易)‏، ۱۱۹، ۲۸۳، ۲۹۳، ۲۹۷، ۳۶۶
+- «بای لون» (Bai lun 百論)‏، ۳۷۸
+- «بای‌فا لون» (Baifa lun 百法論)‏، ۳۷، ۲۹۹، ۳۶۶، ۳۷۶، ۴۰۰
+- بای‌ما (Baima 白馬)‏، ۷۵–۷۶
+- بای‌شی ون‌جی (Baishi wenji 白氏文集)‏، ۱۱۹، ۳۶۶
+- «بای‌ژانگ گوانگ‌لو» (Baizhang guanglu 百丈廣錄)‏، xxxi‏، ۸۱، ۳۶۶، ۳۷۸، نقل‌شده در ۱۷۲، ۲۲۸، ۲۳۱، ۲۴۹، ۲۹۶
+- بای‌ژانگ هوای‌های (Baizhang Huaihai 百丈懐海)‏، vii‏، ix‏، xxxi‏، ۴۷، ۶۲، ۶۹، ۸۳، ۹۰، ۹۳، ۹۵، ۱۰۹–۱۱۰، ۱۲۰، ۱۳۱، ۱۵۴، ۱۵۷، ۱۵۹، ۱۶۷، ۱۹۴، ۱۹۷، ۲۰۷، ۲۲۸، ۲۶۷، ۲۷۱–۲۷۲، ۲۷۴، ۲۷۶–۲۷۷، ۲۹۰، ۲۹۶، ۳۲۰–۳۲۱، ۳۲۳، ۳۲۶–۳۲۷، ۳۲۹، ۳۳۲، ۳۶۶–۳۶۷، ۳۷۰، ۳۷۸، ۴۰۰، ۴۱۲
+    - کتیبهٔ یادبودِ او، ۱۰۹، ۳۲۱، ۳۶۶
+- «بای‌ژانگ هوای‌های چان‌شی یو‌لو» (Baizhang Huaihai Chanshi yulu 百丈懐海禪師語録)‏، ۳۶۶
+- «بای‌ژانگ هوای‌های چان‌شی یو‌یائو» (Baizhang Huaihai Chanshi yuyao 百丈懐海禪師語要)‏، ۳۶۶
+- «بای‌ژانگ چینگ‌گوئی» (Baizhang qinggui 百丈清規)‏، ۲۹۹، ۳۶۶–۳۶۷، ۳۷۰
+- بای‌ژانگ‌شان هه‌شانگ یائو‌جوئه (Baizhangshan heshang yaojue 百丈山和尙要訣)‏، ۱۰۹، ۳۶۷
+- بان بیائو (Ban Biao 班彪)‏، ۳۸۹، ۴۰۸
+- بان گو (Ban Gu 班固)‏، ۳۸۹، ۴۰۸
+- بان ژائو (Ban Zhao 班昭)‏، ۳۸۹، ۴۰۸
+- باندوپرابها (چین‌گوانگ) (Bandhuprabha / Qinguang 親光)‏، ۳۸۳
+- بان‌نان ایشو (Bannan Eishu 萬安英種)‏، ۱۳۷، ۱۶۹، ۳۶۷
+- «بان‌نان شو» (Bannan shō 萬安鈔)‏، ۱۳۷، ۱۶۷، ۳۶۷، ۴۰۶
+- بائو‌چه (Baoche 寶徹)‏، ۹۹
+    - نیز نگاه کنید به مایو بائو‌چه (Mayu Baoche)
+- بائو‌فو تسونگ‌ژان (Baofu Congzhan 保福從展)‏، ۱۴۶
+- بائو‌گوئی (Baogui 寶貴)‏، ۳۹۴
+- «بائو‌جی جینگ» (Baoji jing 寶積經)
+    - نگاه کنید به «دا بائو‌جی جینگ» (Da baoji jing)
+- «بائو‌لین ژوان» (Baolin zhuan 寶林傳)‏، xxxi‏، ۳۶۷، ۳۷۸، ۳۹۹، ۴۲۳، ۴۳۲، نقل‌شده در ۱۱۹، ۱۶۵–۱۶۶، ۱۸۲، ۲۰۲، ۲۰۵، ۲۴۴، ۲۶۳، ۲۶۹، ۳۲۹، ۳۴۰
+- بائو‌شو یان‌ژائو (Baoshou Yanzhao 保壽延沼)‏، ۵۳، ۷۳–۷۴، ۸۴، ۱۰۱، ۳۱۳، ۳۴۱، ۳۴۴
+- بائو‌تان (Baotan 寶曇)‏، ۱۳۹، ۳۷۳
+- بائو‌یینگ چان‌یوان (Baoying chanyuan 寶應禪院)‏، ۱۰۴، ۴۱۱
+- بائو‌یینگ سی (Baoying si 寶應寺)‏، ۱۰۸
+- بائو‌یینگ یوان (Baoying yuan 寶應院)‏، ۷۸
+- بائو‌یون (Baoyun 寶雲)‏، ۴۱۸
+- «بائو‌زانگ لون» (Baozang lun 寶藏論)‏، ۱۷۸، ۲۲۷، ۳۶۷
+- بائو‌ژی (Baozhi 寶 / 保志 / 誌)‏، ۱۶۸، ۱۷۲، ۲۱۴، ۳۶۷، ۳۷۸، ۴۰۹
+- «بائو‌ژی هه‌شانگ شی‌سی‌که سونگ» (Baozhi heshang shisike song 寶誌和尚十四科頌)
+    - نگاه کنید به «شی‌سی‌که سونگ» (Shisike song)
+- صندلیِ بربر (barbarian seat)‏، ۳۰۶
+- باسوئی توکوشو (Bassui Tokushō 拔隊得勝)‏، ۱۱۳
+- «بی‌شی» (Bei shi 北史)‏، ۴۰۲
+- مکتب بی‌زونگِ چان (Beizong school 北宗 of Chan)‏، ۲۴۶، ۳۷۷، ۴۲۹
+    - نیز نگاه کنید به مکتب شمالیِ چان (Northern school of Chan)
+- بن‌زه (benze 本則)‏، ۳۶۸
+- پیر آ. برنارد (Bernard, Pierre A.)‏، xvi
+- بیکوی رفتار درست (bhikku of right demeanor)‏، ۲۶۸
+- بومی (مرتبه) (bhūmi)‏، ۱۶۸، ۴۲۶
+    - نیز نگاه کنید به ده مرتبهٔ عملِ بودیساتوا (ten stages of bodhisattva practice)
+- بوتاتارا (فوتوئو‌دوئولوئو) (Bhutatāra / Fotuoduoluo 佛陀多羅)‏، ۴۲۵
+- بوتاتاتاتا (bhūtatathatā)‏، ۱۶۲–۱۶۴، ۱۸۶، ۲۴۹، ۲۸۵
+    - نیز نگاه کنید به چنان‌بودگی (suchness)
+- ادبیات بیان‌ون (bianwen 變文 literature)‏، ۱۹۱، ۲۸۳، ۲۹۳، ۳۷۹
+- بیه‌ونگ ژن (Bieweng Zhen 別翁甄)‏، ۲۶۷
+- بیه‌شینگ یی‌شو (Biexing yishu 別行義疏)
+    - نگاه کنید به گوان‌یین یی‌شو (Guanyin yishu)
+- شاه بیمبیسارا (Bimbisāra, King)‏، ۳۸۶
+- بینگ (Bing 幷)‏، ۸، ۱۵۱–۱۵۲
+- بینگ‌ژو (Bingzhou 幷州)‏، ۹۸، ۳۳۲
+- داستان‌های زادها (birth stories)
+    - نگاه کنید به جاتاکا (Jātaka)
+- زایش‌ومرگ (birth-and-death)‏، ۸، ۱۰، ۱۴، ۱۷، ۲۷، ۱۵۳، ۱۷۱، ۱۷۳، ۱۸۹، ۱۹۷، ۱۹۹–۲۰۰، ۲۱۰–۲۱۱، ۲۶۰، ۲۶۳، ۲۸۵
+    - بندهای آن، ۱۷۰
+    - دیوِ آن، ۱۶، ۲۰۸
+    - دریای آن، ۱۲، ۲۰، ۱۸۸، ۲۳۱
+    - نیز نگاه کنید به سامسارا (samsara)
+- بی‌زایشی (birthlessness)‏، ۲۶، ۲۵۹
+- سرشتِ زایش (birth-nature)‏، ۲۲۱
+- «بی‌یان لو» (Biyan lu 碧巖錄)‏، xxxi‏، ۸۹، ۱۱۰، ۳۶۷–۳۶۸، ۳۸۳–۳۸۴، ۳۹۵، ۴۰۱، ۴۱۹، ۴۲۲–۴۲۳، نقل‌شده در ۹۴، ۱۰۰–۱۰۲، ۱۰۴، ۱۱۵، ۱۲۷، ۱۳۸، ۱۴۰–۱۴۲، ۱۴۶، ۱۶۶، ۱۷۲، ۲۴۶، ۲۵۲، ۲۵۷، ۳۰۸، ۳۱۳، ۳۱۷، ۳۲۷، ۳۳۵
+- کاهن پیرِ لوبیاسیاه‌خور (Black-bean-eating old priest)‏، ۴۶، ۳۲۶
+- جان بلوفلد (Blofeld, John)‏، ۹۳، ۹۹، ۲۰۳
+- «سوابق صخرهٔ کبود» (Blue cliff record)
+    - نگاه کنید به «بی‌یان لو» (Biyan lu)
+- لاجوردِ کبود (blue lapis lazuli)‏، ۳۳۱
+- چشمانِ نیلوفرِ کبودِ گرامیِ جهان (blue-lotus eyes of The World-Honored One)‏، ۳۱۹
+- درخت بودی (bodhi tree)‏، ۲۳، ۱۰۷، ۲۴۰–۲۴۲
+- بودی (bodhi)‏، ۱۰، ۱۶، ۱۹، ۲۱، ۲۶، ۱۰۷، ۱۵۴، ۱۶۲، ۱۶۶، ۱۶۹–۱۷۱، ۱۷۴، ۱۷۹، ۲۰۶، ۲۱۲–۲۱۳، ۲۱۵، ۲۲۲، ۲۳۴، ۲۴۴، ۲۵۹، ۲۸۵، ۴۰۶
+- بودی‌چیتا (bodhicitta)‏، ۹۳، ۱۶۹، ۳۷۶، ۳۷۸، ۴۰۶
+- بودی‌دارما (پوتیدامو) (Bodhidharma / Putidamo 菩提達磨)‏، vii‏، ix‏، ۲۸، ۴۷، ۷۹، ۹۰، ۱۰۵–۱۰۶، ۱۱۸، ۱۵۳، ۱۵۶، ۱۶۵–۱۶۶، ۱۶۸، ۱۷۵، ۱۸۰–۱۸۲، ۱۸۹، ۱۹۹–۲۰۰، ۲۰۲، ۲۲۱، ۲۵۲، ۲۶۴–۲۶۵، ۲۶۹، ۲۷۲، ۳۲۹، ۳۳۳، ۳۴۱، ۳۶۵، ۳۷۲، ۳۸۰، ۳۸۷، ۳۹۸–۳۹۹، ۴۰۵، ۴۱۷، ۴۱۹، ۴۲۳
+- برجِ یادبودِ بودی‌دارما (Bodhidharma’s memorial tower)‏، ۴۷، ۶۹، ۳۲۹
+- بودی‌روچی (پوتی‌لیوژی) (Bodhiruci / Putiliuzhi 菩提流支)‏، ۱۶۷، ۲۰۷، ۲۷۳–۲۷۴، ۲۷۹، ۳۲۹، ۳۷۳، ۳۷۶، ۳۹۳، ۳۹۸، ۴۰۶، ۴۱۸
+- بودیساتوا آرونا (Bodhisattva Aruṇa)‏، ۲۳۶
+- آرمان بودیساتوا، عهدهای بودیساتوا (bodhisattva ideal, b. vows)‏، ۱۶۰، ۳۶۸، ۴۱۵، ۴۱۸
+- سرشتِ بودیساتوا (bodhisattva nature)‏، ۲۸۰
+- بودیساتوا (bodhisattva)
+    - [روشنی‌یافتگیِ] کامل و بی‌درنگ، ۱۳، ۱۹۳
+    - روشنی‌یافتگیِ هم‌سنگ، ۱۰، ۱۶۶، ۱۶۸–۱۶۹
+    - خردِ ذاتی، ۲۴۶
+    - روشنی‌یافتگیِ شگرف، ۱۰، ۱۶۶، ۱۶۹
+    - خردِ شگرف، ۱۴۵
+    - خردِ ناب، ۲۱۴
+    - قانونِ جهان‌شمول، ۲۴۶
+- بودیساتواهای ده مرتبه (bodhisattvas of the ten stages)‏، ۱۶۸–۱۶۹، ۳۹۴
+    - نیز نگاه کنید به ده مرتبهٔ عملِ بودیساتوا (ten stages of bodhisattva practice)
+- احکام بودیساتوا (bodhisattva precepts)‏، ۹۱، ۱۱۳، ۱۸۱، ۳۸۲
+- بودیساتواهای ساکن در رهاییِ تصورناپذیر (bodhisattvas-who-abide-in-inconceivable-emancipation)‏، ۲۸۵
+- پیکر بودا (body of buddha)‏، ۱۵۴، ۱۶۰–۱۶۱، ۱۹۶
+- قلمروِ پیکر، میدانِ پیکر (body-realm, body-field)‏، ۱۳۰، ۲۴۲
+    - نیز نگاه کنید به کایاداتو (kāyadhatū)
+- بو‌لوئو‌تی (Boluoti 波羅提)‏، ۱۶۵
+- «بو‌ره جینگ» (Bore jing 說般若經)‏، ۳۶۸، ۳۷۶، ۳۸۲، ۴۱۹
+- کاسه‌وانبان (bowl-bag)‏، ۲۵، ۲۵۲–۲۵۳
+- آسمان برهما (Brahma Heaven)‏، ۲۳۳، ۲۷۱
+- سوترای دامِ برهما (Brahma-net sutra)
+    - نگاه کنید به «فان‌وانگ جینگ» (Fanwang jing)
+- پرل باک (Buck, Pearl)‏، ۴۱۱
+- سرزمین‌های بودا (buddha lands)‏، ۹، ۱۷، ۱۳۰، ۱۶۲–۱۶۳، ۱۹۵، ۲۱۰، ۲۴۳، ۲۴۴، ۴۱۵، ۴۱۸
+- بودا (Buddha)‏، xxv‏، ۴، ۱۰، و جاهای دیگر
+    - روشنی‌یافتگیِ هم‌سنگِ او، ۱۶۹
+    - همچون پیکرِ خیالی، ۱۹، ۲۲۲
+    - همچون نابیِ ذهن، ۲۹، ۲۷۲
+- بودای رسوخِ برین و خردِ فراگذرنده (Buddha of Supreme Penetration and Surpassing Wisdom)‏، ۲۹، ۲۷۱
+    - نیز نگاه کنید به تاتاگاتا ماهابی‌جنیاجنیانابی‌بو (Tathāgata Mahābhijñājñānabhibhū)
+- زندگی‌های پیشینِ بودا (Buddha’s previous existences)‏، ۴۲۹
+- بودابهادرا (فوتوئو‌باتوئولوئو) (Buddhabhadra / Fotuobatuoluo 佛陀跋陀羅)‏، ۳۸۷، ۳۹۱، ۴۰۴، ۴۱۸
+- «بوداچاریتا» (Buddhacarita)‏، ۳۸۵
+- بودادارما (buddhadharma)‏، ۳، ۵، ۶، ۸، ۱۱، ۲۴، ۲۶، ۲۹، ۳۵، ۳۹، ۴۲، ۴۳، ۶۲، ۶۷، ۶۸، ۱۱۹، ۱۲۰، ۱۳۲، ۱۳۵، ۱۳۶، ۱۴۶، ۱۵۳، ۱۷۳، ۱۷۹، ۱۸۰، ۱۸۵، ۲۱۳–۲۱۴، ۲۴۷، ۲۴۸، ۲۵۰، ۲۵۳، ۲۵۴، ۲۵۸، ۲۶۱، ۲۶۷، ۲۷۱–۲۷۲، ۲۷۵، ۲۹۳، ۳۰۰، ۳۰۲، ۳۰۶، ۳۱۲، ۳۱۴، ۳۱۶، ۳۲۹، ۳۴۲، ۳۷۴
+- زمینِ بودا (buddha-ground)‏، ۳۰۳
+- بودایی (مقام بودا) (buddhahood)‏، ۱۰، ۱۵–۱۶، ۱۸–۱۹، ۹۲، ۱۲۳–۱۲۴، ۱۶۸، ۱۷۰–۱۷۱، ۱۷۴، ۱۷۹، ۱۸۷، ۱۹۱–۱۹۲، ۲۰۶، ۲۱۸، ۲۲۲–۲۲۳، ۲۴۴، ۲۸۰، ۲۸۲، ۳۸۰–۳۸۱، ۳۸۷، ۴۰۰، ۴۰۷، ۴۰۹، ۴۱۱، ۴۱۵، ۴۱۸
+- بوداجیوا (فوتوئوشی) (Buddhajīva / Fotuoshi 佛陀什)‏، ۴۱۷
+- بودا‌مارا (Buddha-Māra)‏، ۱۲، ۱۹، ۱۸۸، ۱۹۰، ۲۲۳
+- ذهنِ بودا (buddha-mind)‏، ۱۱۸، ۲۰۲، ۲۲۹، ۲۵۳
+- بودامیترا (فوتوئومیتوئو) (Buddhamitra / Futuomituo 伏駄密陀)‏، ۳۴۰
+- بودانندی (فوتوئونانتی) (Buddhanandi / Fotuonanti 佛陀難提)‏، ۲۶۳
+- سرشتِ بودا (buddha-nature)‏، ۴، ۱۰۷، ۱۲۲، ۱۲۴، ۱۲۶، ۱۶۲، ۱۶۴، ۱۷۵، ۲۰۰، ۲۰۸، ۲۲۹–۲۳۰، ۲۴۱–۲۴۲، ۲۴۵–۲۴۶، ۲۵۰، ۳۲۹، ۳۷۸، ۳۸۵، ۴۰۴، ۴۰۸
+    - کارکردِ تمامِ پیکرِ سرشتِ بودا، ۲۴۵–۲۴۶
+- بوداپالی (فوتوئوبولی) (Buddhapāli / Fotuoboli 佛陀波利)‏، ۲۰۳، ۳۸۳–۳۸۴
+- قلمرو بودا (buddha-realm)‏، ۱۹۱، ۳۷۴، ۴۰۶
+- بوداتا (buddhatā)
+    - نگاه کنید به سرشتِ بودا (buddha-nature)
+- طریقِ بودا (buddha-way)‏، ۲۹، ۱۸۷، ۱۹۰، ۲۰۹، ۲۷۱–۲۷۲
+- خردِ بودا (buddha-wisdom)‏، ۳۰۳
+- بودایانا (buddhayāna)‏، ۳۸۰
+    - نیز نگاه کنید به ایکایانا (تک‌مرکب) (ekayāna)
+- سوترای بودادیانا‌سامادیساگارا (Buddhadhyāna-samādhisāgara Sutra)‏، ۳۸۷
+- بودایاشاس (فوتوئویه‌شه) (Buddhayaśas / Fotuoyeshe 佛陀耶舍)‏، ۲۵۶، ۳۶۹
+- آیین بودا (Buddhism)‏، vii‏، ix‏، xvii‏، ۱۱۸
+    - نیز نگاه کنید به آیین بودای چینی (Chinese Buddhism)
+- متون مقدس بودایی (Buddhist canon)‏، ۵۹، ۶۲، ۱۶۲، ۳۷۵، ۴۱۳
+- تمثیل خانهٔ آتش‌گرفته (burning house parable)‏، ۸، ۱۵۸–۱۵۹، ۳۰۲
+- «بو‌ژن‌کونگ لون» (Buzhenkong lun 不眞空論)‏، ۱۸۶، ۳۶۸، ۴۲۷
+
+## C {.unnumbered}
+
+- تسای‌لیانگ (Cailiang 才良)‏، ۳۸۲
+- تسای‌ژو (Caizhou 蔡州)‏، ۱۵۲
+- چاکراوارتین (شاهِ چرخ، فرمانروای جهانی) (cakravartin / wheel-king, universal monarch)‏، ۱۹، ۲۲۴
+- یوغ گردن (cangue)‏، ۲۴، ۳۱، ۱۷۰، ۱۷۹، ۲۴۵، ۲۴۷، ۲۷۹
+- تسان‌تونگ چی (Cantong qi 參同契)‏، ۲۱۹، ۳۶۹، ۴۰۳
+- کائو (Cao 曹)‏، ۵۱، ۶۵، ۱۳۳، ۳۰۳، ۳۴۱
+- «کائو‌آن گه» (Caoan ge 草庵歌)‏، ۳۶۹، ۴۰۹
+- مکتب کائودونگِ چان (Caodong 曹洞 school of Chan)‏، vii‏، ۷۸–۷۹، ۹۹، ۱۰۴، ۱۱۱–۱۱۳، ۱۲۵، ۳۹۴، ۴۰۶، ۴۱۷، ۴۲۳، ۴۳۲
+- کائو‌شی (Caoxi 曹溪)‏، ۱۰۷–۱۰۸، ۱۳۶، ۲۰۰، ۲۲۳، ۳۶۷
+- کائو‌ژو (Caozhou 曹州)‏، ۹۹، ۳۴۱
+- اصل بنیادینِ بودادارما (cardinal principle of the buddhadharma)‏، ۳، ۵، ۳۹، ۴۲، ۱۱۹–۱۲۰، ۱۳۲، ۱۳۵–۱۳۶، ۲۲۳، ۳۰۶، ۳۱۲، ۳۱۵
+- خمیازهٔ گربه (Cat’s Yawn)‏، xix
+- قانونِ علت و معلول (cause-and-effect, law of)‏، ۳۲، ۱۲۳، ۱۲۴، ۲۸۲، ۲۸۵، ۲۹۰، ۴۰۷
+- تسن، راهبِ محترم (Cen, Venerable 岑和尙)‏، ۱۰۱
+- تبارِ چان و ذن (Chan and Zen lineage)‏، xxiv‏، ۶۵، ۷۷–۷۸، ۸۳، ۸۹، ۹۶، ۱۰۴–۱۰۵، ۱۰۷، ۱۱۳، ۱۱۸–۱۲۱، ۱۶۵، ۲۴۳، ۲۹۴، ۲۹۷، ۳۱۹، ۳۶۷، ۳۷۲، ۳۷۳، ۳۹۸–۴۰۰، ۴۰۹، ۴۱۲، ۴۱۴، ۴۲۹، ۴۳۱–۴۳۲
+- ادبیات چان (Chan literature)‏، ۷۲، ۱۱۹، ۱۴۰، ۱۴۳، ۱۶۷، ۱۷۰، ۲۳۸، ۲۵۷، ۲۶۶، ۳۰۳، ۳۳۰، ۳۸۹، ۴۲۱، ۴۲۸
+- مکتب چان (Chan school)‏، ۶۲–۶۴، ۷۸–۸۳، ۹۴، ۱۵۷، ۱۶۵، ۱۹۳–۱۹۴، ۱۹۶، ۲۴۵–۲۴۶، ۳۶۷، ۳۶۹–۳۷۱، ۳۹۹، ۴۰۶، ۴۱۰، ۴۱۷، ۴۲۹، ۴۳۱–۴۳۲
+- «چانگ آ‌هان جینگ» (Chang ahan jing 長阿含經)‏، ۲۲۵، ۲۷۷، ۳۰۶، ۳۶۵، ۳۶۹، ۳۷۹
+- چانگ‌آن (Chang’an)‏، ۶۱، ۹۱، ۹۳، ۱۰۷، ۱۸۱، ۲۵۵، ۳۰۹، ۳۷۶، ۴۰۴، ۴۰۹، ۴۲۷
+- چانگ‌چینگ هوی‌لنگ (Changqing Huileng 長慶慧稜)‏، ۱۰۵
+- چانگ‌شا جینگ‌تسن (Changsha Jingcen 長沙景岑)‏، ۲۹۷–۲۹۸
+- چانگ‌شا ژن‌لانگ (Changsha Zhenlang 長沙振朗)‏، ۲۹۸
+- چانگ‌شان ژن‌شی ژی (Changshan zhenshi zhi 常山貞石志)‏، ۹۶، ۳۳۹، ۳۶۹
+- چانگ‌شی (Changshi 常侍)‏، ۹۶–۹۷
+- چانگ‌ونگ رو‌جینگ (Changweng Rujing 長翁如淨)‏، ۱۱۳
+- چانگ‌زی کوانگ (Changzi Kuang 長髭曠)‏، ۱۳۸
+- چان‌لین لی‌جو (Chanlin leiju 禪林類聚)‏، ۱۲۰، ۳۶۹
+- «چان‌لین سنگ‌بائو ژوان» (Chanlin sengbao zhuan 禪林僧寶傳)‏، xxxi‏، ۳۴۰، ۳۶۹–۳۷۰، ۴۰۷، نقل‌شده در ۹۴، ۱۴۴، ۱۴۵، ۱۴۷، ۱۴۸، ۱۵۰
+- چان‌من گوئی‌شی (Chanmen guishi 禪門規式)‏، ۱۳۱، ۲۸۹، ۳۷۰
+- چان‌من ژانگ (Chanmen zhang 禪門章)‏، ۲۵۰، ۳۷۰
+- چان‌من ژو‌زو‌شی جیه‌سونگ (Chanmen zhuzushi jiesong 禪門諸祖師偈頌)‏، ۱۰۰، ۳۷۰، ۳۹۹، ۴۱۳
+- چان‌یوان ژو‌چوان‌جی دو‌شو (Chanyuan zhuquanji duxu 禪源諸詮集都序)‏، ۸۶، ۸۹، ۱۲۹، ۱۹۲، ۲۵۲، ۳۷۰
+- چان‌زونگ وو‌من گوان (Chanzong wumen guan 禪宗無門關)
+    - نگاه کنید به وو‌من گوان (Wumen guan)
+- «چان‌زونگ یونگ‌جیا جی» (Chanzong Yongjia ji 禪宗永嘉集)‏، ۲۲۲، ۳۷۱
+- چن چانگ‌چی (Chen Changqi 陳昌齊)‏، ۳۸۶
+- چن پو‌شیه (Chen Puxie 陳蒲鞋)
+    - نگاه کنید به چن زون‌سو (Chen Zunsu)
+- چن شو (Chen Shou 陳壽)‏، ۳۹۰، ۴۰۸
+- چن شو (Chen Xu 陳詡)‏، ۱۰۹، ۳۲۱
+- چن زون‌سو (Chen Zunsu 陳尊宿)‏، ۹۴
+- چنگ گوان (Cheng Guan 澄觀)‏، ۳۷۴
+- چنگ هائو (Cheng Hao 程顥)‏، ۴۰۷، ۴۲۴
+- «چنگ وی‌شی لون» (Cheng weishi lun 成唯識論)‏، ۲۲۹، ۳۷۱، ۴۱۶
+- چنگ یی (Cheng Yi 程頤)‏، ۱۰۹، ۴۰۷، ۴۲۴
+- چنگ‌دِفو (استان نظامی چنگ‌ده) (Chengdefu 成德府 / Chengde Military Prefecture)‏، ۵۴، ۷۰، ۷۵، ۸۵، ۹۶–۹۷، ۱۲۸
+- امپراتور چنگ‌زونگ (Chengzong 成宗, Emperor)‏، ۱۱۴
+- چی‌جوئه دائو‌چونگ (Chijue Daochong 痴絶道冲)‏، ۱۱۴
+- چهار کوهِ بزرگِ بوداییِ چین (China’s four great Buddhist mountains)‏، ۲۰۳
+- آیین بودای چینی (Chinese Buddhism)‏، vii‏، xxiv‏، ۶۰–۶۴، ۷۹، ۱۴۸، ۱۹۴، ۳۷۸، ۳۸۲
+    - سرکوبِ آن، ۶۳–۶۴، ۶۸، ۹۱، ۹۴، ۲۰۳، ۳۳۲
+- تری‌پیتاکای چینی (Chinese Tripiṭaka)‏، ۶۱، ۸۹
+- وینایای چینی (Chinese Vinaya)‏، ۴۱۷
+- دایرةالبروجِ چینی (Chinese zodiac)‏، ۲۱۷
+- چنگیز خان (Chinggis Khan)‏، ۱۱۲، ۴۲۴
+- چی‌یان گوی‌زونگ (گوی‌زونگِ سرخ‌چشم) (Chiyan Guizong 赤眼歸宗 / Red-eyed Guizong)‏، ۲۵۶
+- چی‌ژو (Chizhou 池州)‏، ۹۳، ۹۹، ۲۹۷
+- «چی‌ژو نان‌چوان پو‌یوان چان‌شی یو‌یائو» (Chizhou Nanquan Puyuan Chanshi yuyao 池州南泉普願禪師語要)‏، ۲۶۰، ۳۷۱
+- «چونگ‌که گو‌زون‌سو یو‌لو» (Chongke guzunsu yulu 重刻古尊宿語錄)
+    - نگاه کنید به «گو‌زون‌سو یو‌لو» (Guzunsu yulu)
+- چونگ‌شون (Chongshun 重順)‏، ۱۰۲
+- چونگ‌یوان (Chongyuan 崇遠)‏، ۱۰۸–۱۰۹، ۴۰۵
+- چوئو نیوجو (Chōō Nyojō 長翁如淨)
+    - نگاه کنید به چانگ‌ونگ رو‌جینگ (Changweng Rujing)
+- «چوان‌دنگ دا گوانگ‌مینگ زانگ» (Chuandeng da guangming zang 傳燈大光明藏)
+    - نگاه کنید به «دا گوانگ‌مینگ زانگ» (Da guangming zang)
+- «چوان‌دنگ لو» (Chuandeng lu 傳燈錄)‏، ۶۴، ۶۶، ۶۹، ۷۴، ۷۷، ۸۲–۸۴
+    - نیز نگاه کنید به «جینگ‌ده چوان‌دنگ لو» (Jingde chuandeng lu)
+- «چوان‌دنگ یو‌یینگ جی» (Chuandeng yuying ji 傳燈玉英集)‏، ۱۰۲، ۳۷۱
+- چوان‌فا بائو‌جی (Chuanfa baoji 傳法寶紀)‏، ۳۷۲
+- «چوان‌فا ژن‌زونگ جی» (Chuanfa zhenzong ji 傳法正宗記)‏، xxxi‏، ۶۴، ۷۴، ۳۷۲
+- «چوان‌شین فا‌یائو» (Chuanxin fayao 師傳心法要)‏، xxxi‏، ۸۱، ۸۳، ۸۹، ۹۳–۹۴، ۳۷۲، ۳۹۰، نقل‌شده در ۱۶۴–۱۶۵، ۱۶۷–۱۶۸، ۱۷۱–۱۷۳، ۱۸۰، ۱۸۲، ۱۹۰، ۲۰۳، ۲۱۰–۲۱۱، ۲۲۹، ۲۷۲، ۳۴۲
+- چوان‌زی ده‌چنگ (Chuanzi Decheng 船子德誠)‏، ۱۰۱–۱۰۲
+- چوی‌شی (chuishi 垂示)‏، ۳۶۸
+- چو‌جی (Chuji 處寂)‏، ۹۵، ۳۹۹
+- «چوئو‌گنگ لو» (Chuogeng lu 輟耕錄)‏، ۱۶۹، ۳۷۲، ۴۰۲
+- چو‌سان‌زانگ جی‌جی (Chusanzang jiji 出三藏記集)‏، ۸۹، ۳۷۳
+- چو‌ژن (Chuzhen 處眞)‏، ۳۳۳
+- تسی‌دی چان‌من (Cidi chanmen 次第禪門)‏، ۴۲۱
+- تسی‌اِن دا‌شی کوی‌جی (Ci’en Dashi Kuiji 慈恩大師窺基)‏، ۱۶۲، ۱۶۸، ۲۱۰، ۳۷۷، ۳۸۱، ۴۲۶
+- تسی‌مینگ (Ciming 慈明)
+    - نگاه کنید به شی‌شوانگ چو‌یوان (Shishuang Chuyuan)
+- شکل‌های دایره‌ای (circle-figures 圓相)‏، ۹۶–۹۷
+- چیتا (ذهن) (citta / mind)‏، ۲۱۳، ۲۴۲، ۲۶۸
+- گاوهای گِلی (clay oxen)‏، ۳۳۱
+- چینیِ محاوره‌ای (colloquial Chinese)‏، x‏، ۶۲، ۸۹، ۱۱۸–۱۱۹، ۱۲۰، ۱۲۱، ۱۲۵، ۱۲۶–۱۲۷، ۱۳۱–۱۳۲، ۱۳۵، ۱۳۷–۱۳۹، ۱۴۳، ۱۴۵، ۱۵۷، ۱۶۹، ۱۷۱، ۱۷۴، ۱۷۶، ۱۷۸، ۱۹۹–۲۰۰، ۲۰۵، ۲۱۹، ۲۲۳–۲۲۴، ۲۳۲–۲۳۳، ۲۴۸، ۲۵۸، ۲۶۱، ۲۶۳، ۲۶۵، ۲۸۳، ۲۹۳، ۳۰۹، ۳۱۴، ۳۱۶–۳۱۸، ۳۳۵، ۴۲۷
+- تک‌مرکبِ کامل و بی‌درنگ (Complete and Immediate One Vehicle)‏، ۱۹۳
+- احکام کامل و بی‌درنگ (Complete and Immediate Precepts)‏، ۱۹۳
+- خرسندیِ کامل (سَمتوشتی) (complete satisfaction 知足 / saṃtuṣṭi)‏، ۲۷۰
+- ذهنِ کمال‌یافته (completed mind)‏، ۱۶۸–۱۶۹
+- ذهنِ کمال‌یافتهٔ مرتبهٔ دهم (completed mind of the tenth stage)‏، ۱۰، ۲۹، ۱۶۶، ۱۶۸، ۱۹۸، ۲۵۱، ۲۷۰
+- «گزیدهٔ جامع ایهی» (Comprehensive records of Eihei)
+    - نگاه کنید به «ای‌هی کوروکو» (Eihei kōroku)
+- آیین کنفوسیوس (Confucianism)‏، ۸۸، ۱۰۶، ۱۰۸
+- کنفوسیوس (Confucius)‏، ۱۰۱، ۲۳۳
+- «تسونگ‌رونگ لو» (Congrong lu 從容錄)‏، ۳۹۵، ۴۲۳
+- آگاهیِ محض (consciousness-only)‏، ۲۰، ۶۶، ۲۲۱، ۲۲۸–۲۳۰، ۳۷۱، ۴۰۸
+    - نیز نگاه کنید به مکتب یوگاچارا (ویشی) (Yogācāra / Weishi  school)
+- نشستنِ پیوسته (constant sitting)‏، ۳۸۷
+- راه‌رفتنِ پیوسته (constant walking)‏، ۳۸۷
+- آشپز، سرآشپز (cook, chief)‏، ۳۷، ۹۵، ۲۹۹، ۴۱۴
+    - سرآشپزِ برنج، ۳۴، ۲۸۹
+    - سرآشپزِ سبزیجات، ۲۹۵
+- شورای لهاسا (Council of Lhasa)‏، ۲۸۵
+- رایزن وانگ (Councilor Wang 王常侍)‏، ۳–۴، ۳۸، ۵۲، ۷۰–۷۱، ۷۴، ۹۷، ۱۱۷، ۱۲۸، ۳۰۱، ۳۴۳
+- کوزهٔ ترک‌خورده (cracked jug)‏، ۱۶، ۲۰۸
+- سنجش‌های موشکافانه (critical examinations)‏، ۸۶، ۲۸۹
+- تسویی (Cui 崔)‏، ۱۱۰
+- تسویی‌فنگ (Cuifeng 翠峯)‏، ۴۹، ۳۳۴–۳۳۵
+- تسویی‌وی وو‌شوئه (Cuiwei Wuxue 翠微無學)‏، ۱۰۰، ۳۰۵
+- کتیبهٔ ستونِ یادبودِ تسون‌جیانگ (Cunjiang’s stele inscription)‏، ۷۴–۷۸، ۱۰۱–۱۰۲
+- هدیهٔ مرسوم (customary gift)‏، ۳۶، ۴۳، ۲۹۶، ۳۱۶
+
+## D {.unnumbered}
+
+- «دا آن‌بان شو‌یی جینگ» (Da anban shouyi jing 大安般守意經)‏، ۲۸۷، ۳۷۳
+- «دا بان‌نیه‌پان جینگ شو» (Da banniepan jing shu 大般涅槃經疏)‏، ۲۵۰، ۳۷۳
+- «دا بائو‌جی جینگ» (Da baoji jing 大寶積經)‏، ۲۰۷، ۲۱۱، ۲۷۹–۲۸۰، ۳۷۳، ۴۱۸
+- «دا بو‌ره بو‌لوئو‌می‌دوئو جینگ» (Da bore boluomiduo jing 大般若波羅蜜多經)‏، ۲۰۱، ۲۰۶، ۲۱۳، ۳۶۸، ۳۹۳
+- «دا فو‌دینگ رو‌لای می‌یین شیو‌ژنگ لیائو‌یی ژو‌پو‌سا وان‌شینگ شو‌لنگ‌یان جینگ» (Da foding rulai miyin xiuzheng liaoyi zhupusa wanxing shouleng’yan jing 大佛頂如來密因修證了義諸菩薩萬行首楞嚴經)
+    - نگاه کنید به «شو‌لنگ‌یان جینگ» (Shouleng’yan jing)
+- «دا فو‌دینگ شو‌لنگ‌یان جینگ» (Da foding shouleng’yan jing 大佛頂首楞嚴經)
+    - نگاه کنید به «شو‌لنگ‌یان جینگ» (Shouleng’yan jing)
+- «دا گوانگ‌مینگ زانگ» (Da guangming zang 大光明藏)‏، ۱۰۲، ۱۳۹، ۱۵۰، ۳۷۱، ۳۷۳
+- «دا هوا‌یان جینگ شو» (Da Huayan jing shu 大華嚴經疏)‏، ۱۰۷، ۳۷۴
+- «دا پی‌لو‌ژه‌نا چنگ‌فو جینگ شو» (Da piluzhe’na chengfo jing shu 大毘盧遮那成佛經疏)‏، ۲۰۷، ۲۶۰، ۳۷۴
+- دا‌چوان پو‌جی (Dachuan Puji 大川普濟)‏، ۴۱۶
+- دا‌تسی هوان‌ژونگ (Daci Huanzhong 大慈寰中)‏، ۴۸–۴۹، ۳۳۲–۳۳۳
+- دا‌دا وو‌یه (Dada Wuye 大逹無業)‏، ۲۳۷
+- دا‌فان سی (Dafan si 大梵寺)‏، ۸۰، ۱۰۷–۱۰۹، ۳۹۹
+- «دا‌فانگ‌دنگ دا‌جی جینگ» (Dafangdeng daji jing 大方等大集經)‏، ۲۳۶، ۲۵۰، ۳۷۴، ۳۷۵
+- «دا‌فانگ‌گوانگ فو هوا‌یان جینگ» (Dafangguang fo huayan jing 大方廣佛華嚴經)‏، ۱۳۰، ۲۶۲، ۳۷۴، ۳۹۰، ۳۹۱، ۴۲۴
+    - نیز نگاه کنید به سوترای آواتامساکا (Avataṃsaka Sutra) و «هوا‌یان جینگ» (Huayan jing)
+- «دا‌فانگ‌گوانگ فو هوا‌یان جینگ سوی‌شو یان‌یی چائو» (Dafangguang fo huayan jing suishu yanyi chao 大方廣佛華嚴經隨疏演義鈔)‏، ۳۷۴، ۳۹۰
+- «دا‌فانگ‌گوانگ یوان‌جوئه شیو‌دوئو‌لوئو لیائو‌یی جینگ» (Dafangguang yuanjue xiuduoluo liaoyi jing 大方廣圓覺修多羅了義經)
+    - نگاه کنید به «یوان‌جوئه جینگ» (Yuanjue jing)
+- دا‌گوئی (Dagui 大潙)‏، ۳۰۳
+- داهوی (از داوِی) (Dahui 大慧 / of Dawei 大隗)‏، ۲۹۷
+- دا‌هوی نیان‌پو (Dahui nianpu 大慧年譜)
+    - نگاه کنید به دا‌هوی پو‌جوئه چان‌شی نیان‌پو (Dahui Pujue Chanshi nianpu)
+- دا‌هوی پو‌جوئه (Dahui Pujue 大慧普覺)
+    - نگاه کنید به دا‌هوی زونگ‌گائو (Dahui Zonggao)
+- دا‌هوی پو‌جوئه چان‌شی نیان‌پو (Dahui Pujue Chanshi nianpu 大慧普覺禪師年譜)‏، ۱۵۲، ۳۷۴–۳۷۵
+- دا‌هوی پو‌جوئه چان‌شی پو‌شوئو (Dahui Pujue Chanshi pushuo 大慧普覺禪師普說)
+    - نگاه کنید به دا‌هوی پو‌شوئو (Dahui pushuo)
+- «دا‌هوی پو‌جوئه چان‌شی یو‌لو» (Dahui Pujue Chanshi yulu 大慧普覺禪師語錄)‏، ۱۳۱، ۲۶۱، ۲۶۷، ۳۷۵
+- دا‌هوی پو‌شوئو (Dahui pushuo 大慧普說)‏، ۳۲۴، ۳۷۵
+- دا‌هوی وو‌کو (Dahui wuku 大慧武庫)‏، ۱۲۷، ۳۷۵
+- «دا‌هوی یو‌لو» (Dahui yulu 大慧語錄)
+    - نگاه کنید به «دا‌هوی پو‌جوئه چان‌شی یو‌لو» (Dahui Pujue Chanshi yulu)
+- دا‌هوی زونگ‌گائو (Dahui Zonggao 大慧宗杲)‏، ۸۵، ۹۶، ۱۰۰، ۱۱۱، ۱۲۷، ۱۳۱، ۱۵۲، ۲۶۱، ۲۶۷، ۳۲۰، ۳۲۴، ۳۶۸، ۳۷۰، ۳۷۴–۳۷۵، ۳۹۵، ۴۰۶، ۴۲۸، ۴۳۱
+- داینیچی نونین (Dainichi Nōnin 大日能忍)‏، ۳۸۸
+- «داینیهون کوتِی مانجی‌بان زوکیو» (Dainihon kōtei manjiban zōkyō 大日本校訂卍版藏經)
+    - نگاه کنید به «دای‌نیپون کوتِی زوکیو» (Dai-Nippon kōtei zōkyō)
+- «دای‌نیپون کوتِی زوکیو» (Dai-Nippon kōtei zōkyō 大日本校訂藏經)‏، ۱۵۲، ۳۷۵
+- دایتوکوجی (Daitoku-ji 大徳寺)‏، x‏، xiv‏، xviii‏، xx–xxii
+- امپراتور دای‌زونگ (Daizong 代宗, Emperor)‏، ۱۰۶، ۱۰۸، ۱۳۷، ۳۲۹
+- دا‌جی (Daji 大寂)
+    - نگاه کنید به ما‌زو دائو‌یی (Mazu Daoyi)
+- «دا‌جی جینگ» (Daji jing 大集經)‏، ۳۷۵
+    - نیز نگاه کنید به «دا‌فانگ‌دنگ دا‌جی جینگ» (Dafangdeng daji jing)
+- دا‌جوئه (Dajue 大覺)‏، ۳۹، ۷۳–۷۴، ۱۰۰، ۱۰۲، ۳۰۴–۳۰۵
+- سوترای دامه‌موکا‌نیدانا (Damamūka-nidāna Sutra)
+    - نگاه کنید به «شیان‌یو جینگ» (Xianyu jing)
+- دا‌می فا‌چانگ (Damei Fachang 大梅法常)‏، ۹۵
+- استان دامینگ (Daming 大名 Prefecture)‏، ۵۲–۵۴، ۷۴، ۷۶، ۷۷، ۸۷، ۳۴۳–۳۴۴
+- دا‌مینگ سان‌زانگ فا‌شو (Daming sanzang fashu 大明三藏法數)
+    - نگاه کنید به سان‌زانگ فا‌شو (Sanzang fashu)
+- «دا‌مو لون» (Damo lun 達磨論)‏، ۱۰۵
+- دانا (بخشیدن) (dāna / giving)‏، ۲۱۱
+- دان‌شیا چون (Danxia Chun 丹霞子淳)‏، ۴۲۳
+- دان‌شیا هه‌شانگ وان‌ژو‌یین (Danxia heshang wanzhuyin 丹霞和尚翫珠吟)
+    - نگاه کنید به وان‌ژو‌یین (Wanzhuyin)
+- دان‌شیا تیان‌ران (Danxia Tianran 丹霞天然)‏، ۲۶، ۲۳۵، ۲۵۴–۲۵۸، ۳۰۹، ۳۳۱، ۳۷۵، ۳۸۸، ۴۱۶
+- دان‌یوان یینگ‌ژن (Danyuan Yingzhen 耽源應眞)‏، ۹۷، ۳۰۷
+- دائو‌آن (Daoan 道安)‏، ۳۷۳
+- دائو‌تسان (Daocan 道璨)‏، ۱۰۹
+- «دائو‌ده جینگ» (Daode jing 道德經)‏، ۱۴۸، ۲۰۹، ۳۷۶، ۴۳۰
+- دائو‌چین (Daoqin 道欽)‏، ۹۶، ۳۱۰
+- دائو‌شنگ (Daosheng 道生)‏، ۱۲۴، ۴۱۷، ۴۲۹
+- دائو‌شی (Daoshi 道世)‏، ۱۷۲، ۳۸۲
+- دائو‌وو یوان‌ژی (Daowu Yuanzhi 道吾圓智)‏، ۱۰۱
+- دائو‌وو زونگ‌ژی (Daowu Zongzhi 道吾宗智)‏، ۳۱۳
+- دائو‌شین (Daoxin 道信)‏، ۷۹–۸۰، ۱۰۶، ۱۸۱، ۳۷۲، ۳۹۸–۳۹۹
+- دائو‌شینگ (Daoxing 道興)‏، ۳۳۸
+- دائو‌شوان (Daoxuan 道宣)‏، ۴۲۲
+- «دا‌پین بو‌ره بو‌لوئو‌می جینگ» (Dapin bore boluomi jing 大品般若波羅)
+    - نگاه کنید به «مو‌هه بو‌ره بو‌لوئو‌می جینگ» (Mohe bore boluomi jing)
+- «دا‌پین جینگ» (Dapin jing 大品經)
+    - نگاه کنید به «مو‌هه بو‌ره بو‌لوئو‌می جینگ» (Mohe bore boluomi jing)
+- «دا‌ری جینگ شو» (Dari jing shu 大日經疏)‏، ۳۷۶
+- سوترای داشابومیکا (Daśabhūmika Sutra)‏، ۳۹۱
+- «دا‌سا‌ژه نی‌چیان‌زی سوئو‌شوئو جینگ» (Dasazhe Niqianzi suoshuo jing 大薩遮尼乾子所說經)‏، ۲۷۴، ۳۷۶
+- «دا‌شنگ بای‌فا مینگ‌من لون» (Dasheng baifa mingmen lun 大乘百法明門論)
+    - نگاه کنید به «بای‌فا لون» (Baifa lun)
+- «دا‌شنگ بن‌شنگ شین‌دی گوان جینگ» (Dasheng bensheng xindi guan jing 大乘本生心地觀經)‏، ۱۸۱–۱۸۲، ۳۷۶
+- «دا‌شنگ چنگ‌یه لون» (Dasheng chengye lun 大乘成業論)‏، ۲۵۰، ۲۶۰، ۳۷۱، ۳۷۶–۳۷۷
+- «دا‌شنگ دون‌جیائو سونگ» (Dasheng dunjiao song 大乘頓教頌)‏، ۲۴۹، ۳۷۷
+- دا‌شنگ فا‌یوان یی‌لین ژانگ (Dasheng fayuan yilin zhang 大乘法苑義林章)‏، ۱۶۲، ۳۷۷، ۳۸۲، ۴۲۴
+- «دا‌شنگ چی‌شین لون» (Dasheng qixin lun 大乘起信論)‏، xxxi‏، ۳۷۷، ۴۰۶، نقل‌شده در ۱۷۴، ۲۴۹، ۲۶۳، ۲۷۳
+- دا‌شنگ وو فانگ‌بیان بی‌زونگ (Dasheng wu fangbian beizong 大乘五方便北宗)‏، ۳۷۷
+- دا‌شنگ وو‌شنگ فانگ‌بیان من (Dasheng wusheng fangbian men 大乘無生方便門)‏، ۸۰، ۱۰۷، ۲۴۱، ۳۷۷
+- دا‌شنگ یی‌ژانگ (Dasheng yizhang 大乘義章)‏، ۲۵۰، ۳۷۷
+- «دا‌شنگ زان» (Dasheng zan 大乘讚)‏، ۱۷۲، ۱۸۹، ۲۳۱، ۲۶۱، ۳۷۸، ۳۹۸
+- «دا‌سونگ سنگ‌شی لوئه» (Dasong sengshi lue 大宋僧史略)‏، ۱۲۸–۱۲۹، ۳۷۸، ۴۰۷
+- دا‌سوی فا‌ژن (Dasui Fazhen 大隨法眞)‏، ۳۲۱
+- «دا‌تانگ شائو‌ژو شوانگ‌فنگ‌شان کائو‌هو‌شی بائو‌لین ژوان» (Datang shaozhou shuangfengshan caohouxi baolin zhuan 大唐韶州雙峯山曹候溪寶林傳)
+    - نگاه کنید به «بائو‌لین ژوان» (Baolin zhuan)
+- داتونگ، استاد چان (Datong 大通, Chan master)‏، ۱۰۷
+- بودا داتونگ‌ژی‌شنگ (Datong Zhisheng Fo 大通智勝佛)
+    - نگاه کنید به تاتاگاتا ماهابی‌جنیاجنیانابی‌بو (Tathāgata Mahābhijñājñānabhibhū)
+- دا‌یو (Dayu 大愚)‏، ۴۲–۴۳، ۵۲، ۵۴، ۶۶–۶۹، ۹۱–۹۳، ۲۵۶، ۳۱۴–۳۱۷، ۳۴۲
+- دا‌یوان (Dayuan 大原)‏، ۲۱۴
+- دا‌یون سی (Dayun si 大雲寺)‏، ۱۰۸–۱۰۹، ۴۰۵
+- «دا‌ژی چان‌شی یو‌یائو» (Dazhi Chanshi yuyao 大智禪師語要)
+    - نگاه کنید به «بای‌ژانگ گوانگ‌لو» (Baizhang guanglu)
+- «دا‌ژی‌دو لون» (Dazhidu lun 大智度論)‏، xxxi‏، ۲۲۵، ۳۷۸، ۴۰۰–۴۰۱، ۴۲۸، نقل‌شده در ۱۷۷، ۱۹۰، ۲۲۵، ۲۴۳، ۲۵۹، ۲۶۸، ۲۷۰
+    - نیز نگاه کنید به «ژی‌دو لون» (Zhidu lun)
+- دا‌ژو هوی‌های (Dazhu Huihai 大珠慧海)‏، ۱۷۹، ۲۷۳، ۳۷۹، ۴۳۰
+- اجساد (dead bodies)‏، ۲۴، ۳۳، ۲۴۵، ۲۴۸، ۲۸۶
+- دیوِ مرگبارِ ناپایداری (death-dealing demon of impermanence)‏، ۹، ۱۵۸–۱۶۰
+- دیو (demon)
+    - دیوِ زایش‌ومرگ، ۱۶، ۲۰۸
+    - دیوِ شهوت، ۱۷۶
+- نیروهای وابسته (dependent powers)‏، ۲۰، ۲۲۷
+- دگرگونی‌های وابسته (dependent transformations)‏، ۱۶، ۱۹، ۲۰۹، ۲۲۲
+- دشان شوان‌جیان (دشانِ نسلِ دوم) (Deshan Xuanjian 德山宣鑑 / Deshan of the second generation)‏، ۳۷، ۳۸، ۴۴، ۶۶، ۶۸، ۷۳، ۹۲، ۱۰۱، ۱۰۵، ۱۳۶، ۱۴۱، ۱۶۸، ۱۷۵–۱۷۷، ۱۹۸، ۲۰۲، ۲۲۳، ۲۳۷–۲۳۸، ۲۴۵، ۲۵۱، ۲۷۰، ۲۸۵، ۲۹۶، ۳۰۰، ۳۰۱، ۳۰۳، ۳۱۸
+- دشان یوان‌مینگ (Deshan Yuanming 德山圓明)‏، ۱۴۸
+- دشان زونگ‌یین (Deshan Zongyin 德山總印)‏، ۳۰۱
+- دوا مارا (Deva Māra)‏، ۲۳۸
+- امپراتور دزونگ (Dezong 德宗, Emperor)‏، ۱۰۲، ۱۰۸، ۱۷۲
+- دارما (dharma)
+    - دارمای نهان و آشکار، ۲۰۵
+    - دارمای ذهن، ۱۱، ۱۸۰
+    - دارمای بنیادِ ذهن، ۱۱، ۱۸۱
+    - دارمای بی‌کنشی، ۱۹۹
+    - دارمای میدان‌های حس، ۳۱، ۲۷۷
+    - دارمای شش پارامیتا، ۲۱۰
+    - دارمای غایی، ۲۹۲
+    - دارمای نامشروط، ۱۸۹
+    - دارمای نابیِ جهان‌شمولِ چیزها، ۲۱۰
+    - دارمای تهی‌بودگیِ جهان‌شمولِ سرشتِ خویش، ۲۱۰
+    - دارمای طریقت، ۱۸۹
+- دارماها، ناب و ناناب (dharmas, pure and impure)‏، ۲۲۱
+- انجمن دارما (dharma assembly)‏، ۴، ۱۲۵
+- دارما‌کالبد (dharma body)‏، ۱۶۴، ۲۴۲، ۳۲۸، ۳۳۷
+- دروازهٔ دارما (dharma gate)‏، ۳۳۳
+    - دروازهٔ بنیادِ ذهن، ۱۸۲
+    - ظریف، ۱۱۸
+- استاد دارما یین‌زونگ (Dharma Master Yinzong 印宗法師)‏، ۱۰۷
+- قلمرو دارما (dharma realm)‏، ۱۳، ۱۴، ۲۵، ۲۹، ۳۰، ۳۳، ۱۵۱، ۱۹۲، ۱۹۳، ۱۹۵، ۱۹۶، ۲۰۵، ۲۱۲، ۲۱۴، ۲۲۰، ۲۲۹، ۲۵۴، ۲۷۲، ۲۷۶، ۲۸۶، ۲۸۷، ۳۶۹، ۳۹۱
+    - قلمرو بی‌زایش، ۱۴، ۱۹۶
+    - قلمرو وایروچانا، ۱۳، ۱۹۵
+- پایگاهِ دارما (dharma-base)‏، ۱۲۳
+- چشم دارما (dharma-eye)‏، ۲۱، ۲۸، ۶۸، ۲۳۵، ۲۵۶، ۲۶۸
+    - چشم دارمای ناب، ۳۴۰
+- دارماگوپتا (داموجیدوئو یا جیدوئو) (Dharmagupta / Damojiduo 達磨笈多 or Jiduo 笈多)‏، ۲۷۹، ۳۸۱، ۳۹۳، ۴۰۸
+- وینایای دارماگوپتا (Dharmagupta-vinaya)‏، ۴۱۷
+- شاه دارماکارا (Dharmākara, King)‏، ۴۱۸
+- دارماکایا (dharmakāya)‏، ۹، ۱۶، ۱۰۱، ۱۳۷، ۱۴۹، ۱۶۰–۱۶۲، ۱۶۸، ۱۷۰، ۱۷۹، ۱۹۶، ۲۰۴، ۲۰۷، ۲۰۹–۲۱۰، ۲۲۲، ۲۴۷، ۳۰۳، ۳۹۴، ۴۰۴، ۴۰۶
+    - نیز نگاه کنید به پیکر بودا (body of buddha)
+- بودیساتوای دارماکایا (Dharmakāya Bodhisattva)‏، ۱۹۲
+- شاهِ دارما (Dharma-King)‏، ۲۹۸
+- دارماکشما (تان‌ووچن) (Dharmakṣema / Tanwuchen 曇無讖)‏، ۱۳۰، ۳۷۴، ۳۹۴، ۴۰۴، ۴۲۶
+- دارمامتی (فایی) (Dharmamati / Fayi 法意)‏، ۳۸۱
+- سرشتِ دارما (dharma-nature)‏، ۱۶۳، ۲۱۰، ۲۵۸
+- پیکرهای دارماسرشت، سرزمین‌های دارماسرشت (dharma-natured bodies, dharma-natured lands)‏، ۹، ۱۷، ۱۶۲–۱۶۳، ۲۱۰
+- دارماپالا (هوفا) (Dharmapāla / Hufa 護法)‏، ۳۶۶، ۳۷۱
+- دارماراکشا (ژو فاهو) (Dharmarakṣa / Zhu Fahu 竺法護)‏، ۳۸۱، ۳۸۴، ۳۹۸، ۴۰۱، ۴۰۶، ۴۲۱
+- مراقبه بر قلمرو دارما، هوایان (dharma-realm meditation, Huayan)‏، ۳۹۰، ۴۲۹
+- دارماروچی (تان‌مولیوژی) (Dharmaruci / Tanmoliuzhi 曇摩流支)‏، ۲۷۲، ۴۰۶
+- جوهرِ دارما (dharma-substance)‏، ۲۵۳
+- دارماویکوروَنا (بودیساتوا) (Dharmavikurvaṇa / bodhisattva)‏، ۲۷۲
+- دیانا (مراقبه) (dhyāna / meditation)‏، ۶۲، ۷۹، ۲۱۲
+- دی هائو (Di Hao 翟灝)‏، ۴۱۵
+- کوزهٔ الماس (diamond jar)‏، ۲۰۸
+- سوترای الماس (Diamond Sutra)‏، ۶۶، ۹۲، ۱۰۷، ۱۴۲، ۱۹۷، ۲۲۴–۲۲۵، ۳۶۸، ۳۷۸، ۳۹۳، ۳۹۸
+    - نیز نگاه کنید به «جین‌گانگ جینگ» (Jingang jing)
+- سوترای الماسِ ژو (Diamond Sutra Zhou)‏، ۹۲
+- شمشیر الماسِ شاهِ وجرا (Diamond Sword of the Vajra King)‏، ۴۰، ۳۰۸
+- بودیساتوای انبارِ الماس (Diamond-Storehouse Bodhisattva)‏، ۲۳۰
+- دیگا نیکایا (Dīgha Nikāya)‏، ۳۶۹
+- استاد دینگ (Ding, Elder 定上座)‏، ۳۹، ۷۴، ۱۰۲، ۳۰۶
+- دیرغا آگاما (Dīrgha Āgama)‏، ۲۲۵، ۳۶۵، ۳۶۹، ۳۷۹
+- دیواکارا (دیپوهه‌لوئو) (Divākara / Dipoheluo 地婆訶羅)‏، ۳۸۴
+- دوگن کیگن (Dōgen Kigen 道元希玄)‏، ۸۸، ۱۱۳، ۱۴۰، ۳۷۹–۳۸۰، ۴۰۳، ۴۱۰، ۴۱۴
+- دونگ گائو (Dong Gao 董誥)‏، ۴۰۶
+- دونگ‌شان لیانگ‌جیه (Dongshan Liangjie 洞山良价)‏، ۹۹–۱۰۰، ۱۲۵، ۱۴۳، ۱۵۶، ۲۳۹، ۳۲۵، ۳۷۰، ۳۸۳
+- دونگ‌شان شو‌چو (Dongshan Shouchu 洞山守初)‏، ۳۰۳
+- دونگ‌شان سی (Dongshan si 東山寺)‏، ۱۰۶
+- «دونگ‌شان شوئه‌فنگ کونگ هه‌شانگ یو‌لو» (Dongshan Xuefeng Kong heshang yulu 東山雪峰空和尚語録)
+    - نگاه کنید به «شوئه‌فنگ هوی‌کونگ چان‌شی یو‌لو» (Xuefeng Huikong Chanshi yulu)
+- دونگ‌یانگ ده‌هوی (Dongyang Dehui 東陽徳輝)‏، ۳۶۶
+- اژدها‌فیل (dragon-elephant)‏، ۳۲، ۲۸۴–۲۸۵
+- اژدها ققنوسی زرین زاده است (dragon’s given birth to a golden phoenix)‏، ۴۸، ۳۳۱
+- دو فی، غیرراهب (Du Fei 杜朏, Layman)‏، ۳۷۲
+- دو فو (Du Fu 杜甫)‏، ۲۸۳
+- دو مو (Du Mu 杜牧)‏، ۲۹۷
+- دو شون (Du Shun 杜順)‏، ۲۵۳، ۳۹۰، ۴۲۹
+- دو شینگ‌یی (Du Xingyi 杜行顗)‏، ۳۸۴
+- دو‌گو پی (Dugu Pei 獨孤沛)‏، ۱۰۹، ۴۰۵
+- دست‌نوشته‌های دون‌هوانگ (Dunhuang, manuscripts)‏، ۸۰، ۹۲، ۱۰۰، ۱۰۵، ۱۰۸–۱۰۹، ۱۳۷، ۱۴۲، ۱۸۱، ۱۹۱، ۱۹۵، ۲۰۶، ۲۱۵، ۲۲۲، ۲۲۴، ۲۳۳، ۲۴۰–۲۴۱، ۲۴۵، ۲۵۳، ۲۶۱، ۲۶۵، ۲۷۵، ۲۸۳، ۲۸۵، ۲۹۳، ۳۳۳، ۳۳۵، ۳۳۸، ۳۷۲، ۳۷۷، ۳۷۹–۳۸۰، ۳۸۹، ۳۹۵، ۳۹۸–۳۹۹، ۴۰۳، ۴۰۵، ۴۱۳، ۴۱۵، ۴۱۹–۴۲۰، ۴۲۸
+- «دون‌هوانگ بیان‌ون جی» (Dunhuang bianwen ji 敦煌變文集)‏، xxxi‏، ۳۷۹، نقل‌شده در ۱۳۷، ۱۳۹، ۱۴۳، ۱۹۹، ۲۱۱، ۲۳۳، ۳۰۲، ۳۱۸، ۳۳۹
+- دون‌هوانگ دوئو‌سوئو (Dunhuang duosuo 敦煌掇瑣)‏، ۱۴۳، ۳۷۹
+- «دون‌وو رو‌دائو یائو‌من لون» (Dunwu rudao yaomen lun 頓悟入道要門論)‏، ۲۷۳، ۳۷۹، ۴۳۰
+- «دون‌وو وو‌شنگ بو‌ره سونگ» (Dunwu wusheng bore song 頓悟無生般若頌)‏، ۱۰۸، ۳۷۹، ۴۱۹
+- «دون‌وو یائو‌من» (Dunwu yaomen 頓悟要門)
+    - نگاه کنید به «دون‌وو رو‌دائو یائو‌من لون» (Dunwu rudao yaomen lun)
+- دو‌شی فانگ‌یو جی‌یائو (Dushi fangyu jiyao 讀史方輿紀要)‏، ۳۴۱، ۳۷۹
+- راهبِ مسئول (duty-monk)‏، ۴۴، ۴۹، ۲۵۷، ۳۲۰–۳۲۱، ۳۳۳
+- دوادَشانیکایا شاسترا (Dvādaśanikāya śāstra)‏، ۳۷۸
+
+## E {.unnumbered}
+
+- تالار شرقی (Eastern Hall)‏، ۵۲، ۵۴، ۷۴، ۷۷، ۳۴۳
+- هشت جهت (eight directions)‏، ۳۶، ۲۷۱، ۲۹۵
+- هجده قلمرو حس (داتو) (eighteen sense-realms / dhātu)‏، ۱۶۵
+- مرتبهٔ هشتمِ بودیساتوایی (eighth stage of bodhisattvahood)‏، ۲۴۲
+- هشتاد نشانهٔ فرعیِ بودا (eighty secondary marks of a buddha)‏، ۱۹، ۲۲۴، ۳۸۷
+- «ای‌هی کوروکو» (Eihei kōroku 永平廣錄)‏، ۱۱۳، ۳۷۹
+- «ای‌هی شینگی» (Eihei shingi 永平淸規)‏، ۱۱۳، ۳۸۰، ۴۰۳، ۴۱۴
+- ای‌هی‌جی (Eihei-ji 永平寺)‏، ۱۱۳، ۳۸۰
+- ایکایانا (تک‌مرکب) (ekayāna)‏، ۳۸۰–۳۸۱
+- اکوتارا آگاما (Ekottara Āgama)‏، ۳۶۵، ۴۲۷
+- استاد دینگ (Elder Ding 定上座)
+    - نگاه کنید به استاد دینگ (Ding, Elder)
+- استاد هوئو (Elder Huo 奯上座)
+    - نگاه کنید به هوئو، استادِ محترم (Huo, Elder)
+- استاد تای‌یوان فو (Elder Taiyuan Fu 太原孚上座)
+    - نگاه کنید به استاد تای‌یوان فو، پیر (Taiyuan Fu, , Elder) و استاد دینگ (Elder Ding)
+- گوان‌یینِ یازده‌چهره (Eleven-faced Guanyin)‏، ۳۰۷، ۴۰۹–۴۱۰
+    - دارانی، ۴۰۹–۴۱۰
+- تهی‌بودگی (emptiness)‏، ۱۰، ۱۴، ۱۴۱، ۱۶۶، ۱۷۰، ۱۷۹، ۱۸۶، ۱۸۹، ۱۹۶، ۱۹۸، ۲۱۳، ۲۱۹، ۲۲۲، ۲۳۶، ۲۵۱، ۲۵۴، ۳۶۸–۳۶۹، ۳۷۶، ۴۰۹، ۴۱۱، ۴۱۹، ۴۲۱
+- نمودهای تهی (empty appearances)‏، ۲۳، ۲۴۰
+- صورت‌های تهی (empty forms)‏، ۲۰، ۳۰، ۲۲۷–۲۲۸، ۲۷۵
+- نام‌های تهی (empty names)‏، ۱۶، ۱۹، ۲۵، ۲۸، ۱۷۴، ۲۰۸، ۲۲۱، ۲۵۴، ۲۶۴
+- اِن‌چین (Enchin 圓珍)‏، ۱۰۹، ۳۶۷، ۴۰۳
+- اِنگاکوجی (Engaku-ji 圓覺寺)‏، xix‏، ۱۱۴
+- روشنی‌یافتگی (enlightenment)‏، ۱۲۴، ۱۴۱، ۱۵۳، ۱۸۷، ۱۹۲، ۲۴۱، ۲۶۷، ۳۹۱، ۳۹۵–۳۹۸
+    - روشنی‌یافتگیِ کامل و بی‌درنگ، ۱۳، ۳۱، ۳۲، ۱۹۳، ۲۸۰، ۲۸۱، ۲۸۵
+    - روشنی‌یافتگیِ هم‌سنگ، ۱۰، ۱۶۶، ۱۶۸–۱۷۰
+    - روشنی‌یافتگیِ تدریجی، ۱۰۷، ۱۹۴، ۲۱۵، ۴۲۵
+    - در هینایانا، ۱۶۸، ۱۷۰
+    - روشنی‌یافتگیِ آغازین، ۱۷۵
+    - علت‌های کرمه‌ایِ آن، ۳۱۳
+    - روشنی‌یافتگیِ لین‌جی، ۴۲–۴۳، ۶۷–۶۹، ۹۱، ۳۱۵–۳۱۶
+    - روشنی‌یافتگیِ شگرف، ۱۰، ۱۶۶، ۱۶۸–۱۷۰
+    - روشنی‌یافتگیِ مازو، ۹۵
+    - روشنی‌یافتگیِ اصیل، ۱۷۴–۱۷۵
+    - روشنی‌یافتگیِ کاملِ برین، ۱۷۱، ۱۹۰، ۲۱۳، ۲۱۴، ۲۴۴، ۲۷۰–۲۷۱، ۴۲۵
+    - مُهرِ آن، ۱۹۵
+    - روشنی‌یافتگیِ ناگهانی، ۸۰، ۱۰۷، ۱۹۴، ۲۱۵، ۳۷۷، ۴۰۰، ۴۱۹، ۴۲۵، ۴۳۱
+    - صُفّهٔ آن، ۲۷۱
+    - در تیان‌تای، ۱۶۸
+    - درختِ آن، ۱۰۷، ۲۴۱
+    - روشنی‌یافتگیِ حقیقی، ۲۱۳
+    - در حینِ کار، ۳۲۴
+    - در یوگاچارا، ۴۲۶
+- «سال‌نگاشتِ زندگیِ کوکوشی انمیو» (Enmyō kokushi gyōjitsu nenpu 圓明國師行實年譜)‏، ۸۸، ۳۸۰، ۳۹۵
+- اِن‌نین (Ennin 圓仁)‏، ۶۴، ۹۰–۹۱، ۹۹، ۱۰۹، ۲۰۳، ۳۶۷، ۳۹۲، ۴۰۳–۴۰۵، ۴۳۵
+- اِنپوکوجی (Enpuku-ji 圓福寺)‏، xviii‏، ۱۱۲
+- اِر ژونگ رو (Er zhong ru 二種入)‏، ۴۲۰
+- «اِر‌رو سی‌شینگ لون» (Erru sixing lun 二入四行論)‏، ۱۰۵–۱۰۶، ۲۷۵، ۳۸۰
+- بودیسمِ نهان (esoteric Buddhism)‏، ۹۰، ۹۱، ۱۱۲، ۱۲۹، ۱۳۵، ۱۷۶، ۱۸۴، ۳۰۷، ۳۷۴، ۳۸۷
+- ادوارد وارن اِوِرِت (Everett, Edward Warren)‏، xvi‏، xviii
+- النور اِوِرِت (Everett, Eleanor)‏، xvi‏، xvii
+- راه‌های بد (گاتی) (evil paths / gati)‏، ۲۱۲، ۲۳۱، ۲۴۳، ۲۸۰
+- وسایل مصلحت‌آمیز (وسایل ماهرانه) (expedient means / skillful means)‏، ۷، ۴۸، ۸۰، ۱۲۷، ۱۴۵، ۱۴۷، ۱۴۸، ۱۴۹، ۱۵۴، ۱۷۱، ۱۹۸–۱۹۹، ۲۱۲، ۲۳۱، ۲۶۷، ۲۷۳، ۲۸۰، ۳۲۵، ۳۳۰، ۳۶۸، ۳۷۶، ۳۷۷، ۳۸۱، ۴۱۴، ۴۳۰
+- چشم (eye)
+    - چشم دارما، ۲۰۹
+    - چشم دانش، ۲۰۹
+    - چشم پراجنا، ۲۰۹
+    - چشم دارمای حقیقی، ۳۴۰
+    - نیز نگاه کنید به سه چشم (three eyes)
+- ریختنِ ابروها (eyebrows, loss of)‏، ۲۱، ۲۳۵
+- اِژو ژو‌یو‌شان (Ezhou Zhuyushan 鄂州茱萸山)‏، ۱۲۱
+
+## F {.unnumbered}
+
+- فا‌های (Fahai 法海)‏، ۸۰، ۸۱، ۱۰۹، ۳۹۹
+- «فا‌هوا جینگ» (Fahua jing 法華經)‏، ۳۸۰–۳۸۱، ۴۰۰
+    - نیز نگاه کنید به سوترای نیلوفر (Lotus Sutra)
+- فا‌هوا شوان‌زان (Fahua xuanzan 法華玄贊)‏، ۲۸۲، ۳۸۱، ۴۰۰
+- فا‌هوا یی‌شو (Fahua yishu 法華義疏)‏، ۳۲۷، ۳۸۱
+- ایمان (faith)‏، ۱۲۷، ۱۵۵–۱۵۶، ۱۶۸، ۱۷۲، ۱۷۴–۱۷۵
+- فا‌جو (Faju 法炬)‏، ۳۸۴
+- فان یه (Fan Ye 范曄)‏، ۳۹۰، ۴۰۸
+- فانگ لا (Fang La 方腊)‏، ۴۱۱
+- فانگ شوان‌لینگ (Fang Xuanling 房玄齡)‏، ۳۹۳
+- «فانگ‌گوانگ بو‌ره جینگ» (Fangguang bore jing 放光般若經)‏، ۱۸۶، ۳۸۲، ۴۰۱
+- فانگ‌ژانگ، کوه اسطوره‌ای (Fangzhang 方丈, mythical mountain)‏، ۳۳۲
+- «فان‌وانگ جینگ» (Fanwang jing 梵網經)‏، ۱۸۱، ۳۸۲
+- مری فارکاس (Farkas, Mary)‏، xvi–xvii
+- فا‌رو (Faru 法如)‏، ۳۷۲
+- فا‌شیان (Faxian 法顯)‏، ۳۸۱، ۴۰۴، ۴۱۷–۴۱۸
+- مکتب فاشیانگِ بودیسم (Faxiang 法相 school of Buddhism)‏، ix‏، ۶۱، ۱۶۲، ۲۸۰، ۳۷۱، ۳۷۷، ۳۸۱
+    - و آموزهٔ پنج سرشت، ۲۸۰–۲۸۱
+    - و لین‌جی، ۲۸۰
+- «فا‌یان چان‌شی یو‌لو» (Fayan Chanshi yulu 法演禪師語錄)‏، ۲۵۷، ۳۸۲، ۴۱۹
+- مکتب فایانِ چان (Fayan 法眼 school of Chan)‏، vii‏، ۷۸–۷۹، ۱۰۵، ۴۰۶، ۴۳۱
+- فا‌یان ون‌یی (Fayan Wenyi 法眼文益)‏، ۷۸–۷۹، ۱۰۵، ۴۲۷، ۴۳۱
+- فا‌یوان یی‌لین (Fayuan yilin 法苑義林)
+    - نگاه کنید به دا‌شنگ فا‌یوان یی‌لین ژانگ (Dasheng fayuan yilin zhang)
+- فا‌یوان ژو‌لین (Fayuan zhulin 法苑珠林)‏، ۱۷۲، ۳۸۲
+- فا‌زانگ (Fazang 法藏)‏، ۱۶۱، ۲۰۵، ۳۹۱
+- «فا‌ژو جینگ» (Fazhu jing 法住經)
+    - نگاه کنید به «فو لین نیه‌پان جی فا‌ژو جینگ» (Fo lin niepan ji fazhu jing)
+- فی‌یین تونگ‌رونگ (Feiyin Tongrong 費隱通容)‏، ۱۱۴
+- فن (Fen 汾)‏، ۸، ۱۵۱–۱۵۲
+- فنگ‌گان (Fenggan 豊干)‏، ۳۸۹
+    - نیز نگاه کنید به هان‌شان (Hanshan) و شی‌ده (Shide)
+- فنگ‌لین (Fenglin 鳳林)‏، ۵۰، ۳۳۶–۳۳۸
+- فنگ‌شوئه یان‌ژائو (Fengxue Yanzhao 風穴延沼)‏، ۴۴، ۷۸، ۸۵، ۱۰۳، ۱۳۴، ۱۴۴، ۱۴۶، ۱۵۰–۱۵۱، ۳۱۸–۳۱۹، ۳۴۰–۳۴۱
+- فن‌یانگ شان‌ژائو (Fenyang Shanzhao 汾陽善昭)‏، ۷۸، ۸۵، ۱۰۴، ۱۱۲، ۱۴۹، ۲۳۲، ۳۸۳، ۴۲۱
+- «فن‌یانگ وو‌ده چان‌شی یو‌لو» (Fenyang Wude Chanshi yulu 汾陽無徳禪師語録)‏، ۳۸۳
+- هجده پرسشِ فن‌یانگ (Fenyang’s Eighteen Questions)‏، ۲۳۲
+- پاتریارک پنجم (Fifth Patriarch)‏، ۹۵، ۱۲۱، ۱۳۸، ۲۴۰، ۲۶۱
+- پنجاه‌ودو مرتبهٔ روشنی‌یافتگی، تیان‌تای (fifty-two stages of enlightenment, Tiantai)‏، ۱۶۸
+- عصرِ پایانیِ قانون (Final Age of the Law)‏، ۱۴۶
+- نخستین شورای بودایی (First Buddhist Council)‏، ۳۹۲
+- نخستین پاتریارک (First Patriarch)‏، ix‏، ۱۱۸، ۳۴۲
+    - نیز نگاه کنید به بودی‌دارما (پوتیدامو) (Bodhidharma / Putidamo )
+- بیان نخست (First Statement)‏، ۷، ۲۸، ۱۴۴–۱۴۵، ۱۴۹، ۱۵۱، ۲۶۴–۲۶۵
+- نخستین مؤسسهٔ ذنِ آمریکا (First Zen Institute of America)‏، x‏، xvi‏، xx–xxi‏، ۴۳۳
+- نخستین مؤسسهٔ ذنِ آمریکا در ژاپن (First Zen Institute of America in Japan)‏، xi‏، xiv‏، xxi‏، xxix‏، ۴۳۴
+- پنج گناه مهلک (five deadly sins)‏، ۱۷۷، ۱۸۷
+- پنج گناه سنگین (five grave sins)‏، ۲۷۴
+- پنج جنایت هولناک (پانچانانتاریا‌کرمانی) (five heinous crimes / pañcānantarya-karmāni)‏، ۱۲، ۳۰، ۱۸۶–۱۸۷، ۲۷۳–۲۷۵، ۲۸۰
+- پنج خاندان چانِ چینی (Five Houses of Chinese Chan)‏، vii‏، ۷۸–۷۹، ۱۰۸، ۴۰۶، ۴۱۷
+- پنج خاندان و هفت مکتب (Five Houses and Seven Schools)‏، ix‏، ۱۲۱
+- پانصد بودیساتوا (five hundred bodhisattvas)‏، ۲۷۹–۲۸۰
+- پنج گونه خوراک برای تارکان (five kinds of food for renunciants)‏، ۲۴۳
+    - نیز نگاه کنید به خوراک (food)
+- پنج کوهِ چین (Five Mountains, Chinese)‏، ۸۵
+- جنبش ادبیِ پنج کوه، ژاپن (Five Mountain literary movement, Japanese)‏، ۱۱۲
+- پنج سرشت (five natures)‏، ۳۱–۳۲، ۲۸۰–۲۸۱، ۲۸۵–۲۸۶
+- پنج دوره و هشت آموزهٔ تیان‌تای (Five Periods and Eight Teachings of Tiantai)‏، ۴۱۴
+- پنج قوه (five powers)‏، ۲۲۵، ۲۲۷
+- پنج مرتبه (Five Ranks)‏، ۱۰۴، ۱۴۳، ۱۵۱، ۳۶۹، ۳۸۳
+- پنج اندام حسی (five sense organs)‏، ۱۲۷–۱۳۰، ۳۷۳، ۳۹۴
+- پنج اسکاندا (five skandhas)‏، ۲۰، ۱۳۰، ۲۲۸–۲۲۹، ۲۵۸، ۲۸۰
+    - تراوشِ آن‌ها، ۲۰، ۲۲۸
+- پنج ریشهٔ معنوی (پانچِندریانی) (five spiritual roots / pañcendriyāni)‏، ۱۲۷
+- پنج اندام حیاتی (five vital organs)‏، ۱۲۹، ۱۷۷، ۲۶۷
+- پرتو پنج‌رنگِ تاتاگاتا (five-colored radiance of the Tathāgata)‏، ۱۳۰
+- «فو لین نیه‌پان جی فا‌ژو جینگ» (Fo lin niepan ji fazhu jing 佛臨涅槃記法住經)‏، ۲۰۷، ۳۸۳
+- «فو‌چوی بان‌نیه‌پان لوئه‌شوئو جیائو‌جیه جینگ» (Fochui banniepan lueshuo jiaojie jing 佛垂般涅槃略説教誡經)
+    - نگاه کنید به «فو‌یی‌جیائو جینگ» (Foyijiao jing)
+- «فو‌دی جینگ لون» (Fodi jing lun 佛地經論)‏، ۳۸۳
+- «فو‌دینگ زوی‌شنگ توئو‌لوئو‌نی جینگ» (Foding zuisheng tuoluoni jing 佛頂最勝陀羅尼經)
+    - نگاه کنید به «فو‌دینگ زون‌شنگ توئو‌لوئو‌نی جینگ» (Foding zunsheng tuoluoni jing)
+- «فو‌دینگ زون‌شنگ توئو‌لوئو‌نی جینگ» (Foding zunsheng tuoluoni jing 佛頂尊勝陀羅尼經)‏، ۲۰۳، ۳۸۴، ۴۳۲
+- فو‌گوئو که‌چین چان‌شی شین‌یائو (Foguo Keqin Chanshi xinyao 佛果克勤禪師心要)‏، ۱۳۶، ۳۸۴
+- «فو‌گوئو یوان‌وو چان‌شی یو‌لو» (Foguo Yuanwu Chanshi yulu 佛果圜悟禪師語録)
+    - نگاه کنید به «یوان‌وو فو‌گوئو چان‌شی یو‌لو» (Yuanwu Foguo Chanshi yulu)
+- «فو‌گوئو یوان‌وو که‌چین چان‌شی بی‌یان لو» (Foguo Yuanwu Keqin Chanshi biyan lu 佛果圜悟克勤禪師碧巖錄)
+    - نگاه کنید به «بی‌یان لو» (Biyan lu)
+- فو‌گوئو یوان‌وو ژن‌جوئه چان‌شی شین‌یائو (Foguo Yuanwu Zhenjue Chanshi xinyao 佛果圜悟眞覺禪師心要)
+    - نگاه کنید به فو‌گوئو که‌چین چان‌شی شین‌یائو (Foguo Keqin Chanshi xinyao)
+- خوراک (food)
+    - خوراکِ شادمانی در سامادی، ۲۴۳
+    - خوراکِ هشت راهِ رهایی، ۲۴۳
+    - خوراکِ شادی، ۲۴۳
+    - خوراکِ مراقبه، ۲۴۳
+    - خوراکِ یادآوری، ۲۴۳
+    - خوراکِ بازاندیشی، ۲۴۳
+    - خوراکِ سرور، ۲۴۳
+    - خوراکِ سرور در دارما، ۲۴۳
+    - خوراکِ عزم، ۲۴۳
+    - خوراکِ اندیشه، ۲۴۳
+- بردباری (کشانتی) (forbearance / kṣānti)‏، ۲۱۲
+- فو‌ری چی‌سونگ (Fori Qisong 佛日契崇)‏، ۳۷۲
+- بی‌صورتی (formlessness)‏، ۲۳، ۲۹، ۸۰، ۲۱۳، ۲۳۹، ۲۷۱
+    - سامادیِ آن، ۱۸۲
+- چهل‌وهشت عهدِ دارماکارا (forty-eight vows of Dharmākara)‏، ۴۱۸
+- «فو‌شوئو دا آن‌بان شو‌یی جینگ» (Foshuo da anban shouyi jing 佛説大安般守意經)
+    - نگاه کنید به «دا آن‌بان شو‌یی جینگ» (Da anban shouyi jing)
+- «فو‌شوئو دا‌بان نی‌یوان جینگ» (Foshuo daban niyuan jing 佛説大般泥洹經)
+    - نگاه کنید به «نیه‌پان جینگ» (Niepan jing)
+- «فو‌شوئو گوان وو‌لیانگ‌شو فو جینگ» (Foshuo guan wuliangshou fo jing 佛説觀無量壽佛經)
+    - نگاه کنید به «گوان وو‌لیانگ شو جینگ» (Guan wuliang shou jing)
+- «فو‌شوئو گوان‌فو سان‌می‌های جینگ» (Foshuo guanfo sanmeihai jing 佛説觀佛三昧海經)
+    - نگاه کنید به «گوان‌فو سان‌می‌های جینگ» (Guanfo sanmeihai jing)
+- «فو‌شوئو می‌له دا‌چنگ‌فو جینگ» (Foshuo Mile dachengfo jing 佛説彌勒大成佛經)
+    - نگاه کنید به «می‌له دا‌چنگ‌فو جینگ» (Mile dachengfo jing)
+- «فو‌شوئو می‌له شیا‌شنگ جینگ» (Foshuo Mile xiasheng jing 佛説彌勒下生經)
+    - نگاه کنید به «می‌له دا‌چنگ‌فو جینگ» (Mile dachengfo jing)
+- «فو‌شوئو شی‌یی‌میان گوان‌یین شن‌ژو جینگ» (Foshuo Shiyimian Guanyin shenzhou jing 佛説十一面觀世音神呪經)
+    - نگاه کنید به «شی‌یی‌میان گوان‌یین شن‌ژو جینگ» (Shiyimian Guanyin shenzhou jing)
+- «فو‌شوئو وو‌لیانگ‌شو جینگ» (Foshuo wuliangshou jing 佛説無量壽經)
+    - نگاه کنید به «وو‌لیانگ‌شو جینگ» (Wuliangshou jing)
+- «فو‌شوئو یانگ‌جوئه‌جی جینگ» (Foshuo Yangjueji jing 佛說鴦崛髻經)‏، ۲۷۹، ۳۸۴، ۴۲۴
+- «فو‌شوئو یانگ‌جوئه‌مو جینگ» (Foshuo Yangjuemo jing 佛說鴦崛摩經)‏، ۲۷۹، ۳۸۴
+- «فو‌شوئو ژو‌فا بن‌وو جینگ» (Foshuo zhufa benwu jing 佛説諸法本無經)
+    - نگاه کنید به «ژو‌فا وو‌شینگ جینگ» (Zhufa wuxing jing)
+- چهار مقوله (طبقه‌بندی) (Four Categories / Classifications)‏، ۱۵۰–۱۵۱
+- چهار قلمرو دارما (Four Dharma Realms)‏، ۱۵۱، ۳۶۹
+- چهار وظیفه یا سپاس‌داشت (four duties or gratitudes)‏، ۳۷۶
+- چهار عنصر (بزرگ) (four / great elements)‏، ۹، ۱۴–۱۵، ۲۳، ۱۶۳–۱۶۴، ۱۹۷، ۲۰۰–۲۰۲، ۲۲۹، ۲۴۰
+- چهار حالتِ رفتار (four forms of demeanor)‏، ۲۲۲
+- چهار پایهٔ توجه‌آگاهی (four foundations of mindfulness)‏، ۴۱۲
+- چهار میوهٔ فرزانگی (four fruits of sagehood)‏، ۱۶۸–۱۶۹
+    - نیز نگاه کنید به چهار مرتبهٔ دستیابی (four grades of attainment)
+- چهار کارکرد (four functions)‏، ۱۶۴
+- چهار مرتبهٔ دستیابی (four grades of attainment)‏، ۱۶۸–۱۶۹
+- چهار گونه خوراک برای مردم جهان (four kinds of food for people in the world)‏، ۲۴۳
+    - نیز نگاه کنید به خوراک (food)
+- چهار روشِ تعلیم (تیان‌تای) (Four Methods of Instruction / Tiantai)‏، ۳۸۷
+- چهار گونه زایش (four modes of birth)‏، ۲۳، ۲۴۱
+- چهار نیاز ضروری (four necessities)‏، ۱۹۴–۱۹۵
+- چهار موضوع تأمل (four objects of contemplation)‏، ۲۲۲، ۲۶۸، ۴۱۱–۴۱۲
+- چهار رستهٔ مؤمنان (four orders of believers)‏، ۸۱
+- چهار مرحله (four phases)‏، ۱۴، ۲۰۰–۲۰۱
+- چهار شیوهٔ عملِ بودی‌دارما (four practices of Bodhidharma)‏، ۳۸۰
+- چهار فریاد (Four Shouts)‏، ۱۳۴، ۳۰۸
+- چهار مرحلهٔ توجه‌آگاهی (four stages of mindfulness)‏، ۲۶۸–۲۶۹
+- چهار بیان (Four Statements)‏، ۱۵۰–۱۵۱
+- چهار آموزه (Four Teachings)‏، ۳۸۷، ۴۱۱، ۴۱۴
+- مکتب چهار رساله (Four Treatise school)‏، ۳۷۸
+- چهار گونه سامادی (تیان‌تای) (Four Types of samādhi / Tiantai)‏، ۳۸۷
+- چهار خرد (four wisdoms)‏، ۲۲۹، ۳۸۳
+- رابطهٔ چهارگانهٔ مهمان و میزبان (Fourfold Relation of Guest and Host)‏، ۱۳۴
+    - نیز نگاه کنید به مهمان و میزبان (guest and host)
+- پاتریارک چهارم (Fourth Patriarch)‏، ۱۰۶
+- روباه‌ها، روباه‌ارواح (foxes, fox-spirits)‏، ۱۰، ۱۸، ۲۰، ۲۱، ۲۲، ۱۷۶، ۱۷۸، ۲۱۷–۲۱۸، ۲۲۷، ۲۲۸، ۲۳۵، ۲۳۷، ۲۳۸، ۲۷۸، ۲۹۰، ۳۲۳
+- «فو‌شینگ لون» (Foxing lun 佛性論)‏، ۲۴۹، ۳۸۴–۳۸۵
+- «فو‌یی‌جیائو جینگ» (Foyijiao jing 佛遺教經)‏، ۳۸۳، ۳۸۵، ۳۸۸
+- فو‌زو لی‌دای تونگ‌زای (Fozu lidai tongzai 佛祖歴代通載)‏، ۴۰۹
+- دینا آر. فریزر (Fraser, Dana R.)‏، xi‏، xxiv‏، xxix‏، ۴۳۵
+- فو دا‌شی (Fu Dashi 傅大士)‏، ۶، ۱۳۰، ۱۴۱–۱۴۲، ۲۲۴–۲۲۵، ۳۹۸، ۴۰۷، ۴۲۰
+- «فو دا‌شی لو» (Fu Dashi lu 傅大士 錄)‏، ۱۴۲
+- «فو دا‌شی شین‌وانگ مینگ» (Fu Dashi xinwang ming 傅大士心王銘)
+    - نگاه کنید به «شین‌وانگ مینگ» (Xinwang ming)
+- فو شی (Fu Xi 傅翕)‏، ۱۴۲، ۴۰۷
+- مکتب فوکه (پوهوا) (Fuke 普化 school)‏، ۹۷، ۱۱۳
+- فو‌لی (Fuli 復禮)‏، ۱۶۱، ۴۰۹
+- کارکردِ تمامِ پیکرِ سرشتِ بودا (functioning of the total body of the buddha-nature)‏، ۲۴۵–۲۴۶
+- تاریکیِ بنیادین (آویدیا) (fundamental darkness / avidyā)‏، ۲۴۹
+- «فو‌ژو شوان‌شا زونگ‌یی دا‌شی گوانگ‌لو» (Fuzhou Xuansha Zongyi Dashi guanglu 福州玄沙宗一大師廣録)
+    - نگاه کنید به «شوان‌شا زونگ‌یی دا‌شی گوانگ‌لو» (Xuansha Zongyi Dashi guanglu)
+- وانگ چانگ‌شی، سرورِ فوژو (Fuzhu Wang Changshi 府主王常侍)
+    - نگاه کنید به وانگ چانگ‌شی (Wang Changshi)
+
+## G {.unnumbered}
+
+- گان بائو (Gan Bao 干寶)‏، ۲۰۵، ۴۱۳
+- سوترای گاندا‌ویوها (Gaṇḍa-vyūha Sutra)
+    - نگاه کنید به «هوا‌یان جینگ» (Huayan jing)
+- گان‌چوان ژی‌شیان (Ganquan Zhixian 甘泉志賢)‏، ۲۶۶
+- گائو‌آن تان‌تو دا‌یو (گائو‌آن دا‌یو) (Gao’an Tantou Dayu 高安灘頭大愚 / Gao’an Dayu 高安大愚)
+    - نگاه کنید به دا‌یو (Dayu)
+- «گائو‌سنگ ژوان» (Gaoseng zhuan 高僧傳)‏، xxxi‏، ۳۸۵، نقل‌شده در ۱۱۸، ۱۷۲
+- امپراتور گائو‌زونگ (دودمان تانگ) (Gaozong 高宗, Emperor / Tang dynasty)‏، ۴۰۹
+    - (دودمان سونگ)‏، 110
+- دروازه‌های سه راز (Gates of the Three Mysteries)‏، ۷، ۱۴۸–۱۵۰
+- گاتی (gati)‏، ۱۴۳، ۱۵۸، ۱۸۰، ۲۱۱، ۲۴۳، ۲۶۷، ۲۸۰، ۴۲۸
+    - نیز نگاه کنید به راه‌های هستی (paths of existence)
+- گائوتاما پراجنا‌روچی (چوتان بوره‌لیوژی) (Gautama Prajñāruci / Qutan Boreliuzhi 瞿曇般若流支)‏، ۴۲۸
+- گائوتاما سانگ‌هادوا (چوتان سنگ‌چیه تیپو) (Gautama Saṃghadeva / Qutan Sengqie Tipo 瞿曇僧伽提婆)‏، ۴۲۷–۴۲۸
+- گن‌بن شوئو یی‌چیه یو بو نی‌توئو‌نا (Genben shuo yiqie you bu nituona 根本說一切有部尼陀那)‏، ۱۹۴، ۳۸۵
+- گِیا (شعر) (geya / verse)‏، ۱۲۳
+- گی (کرهٔ تصفیه‌شده) (ghee / clarified butter)‏، ۱۶، ۲۰۸
+- ارواح (ghosts)‏، ۲۲، ۱۶۹، ۲۲۷، ۲۳۷–۲۳۸
+- گیدو شوشین (Gidō Shūshin 義堂周信)‏، ۸۸، ۱۱۲، ۳۹۵
+- امپراتور گو‌دایگو (Go-Daigo 後醍醐, Emperor)‏، ۱۱۳
+- گودایزان ننبوتسو (Godaizan Nenbutsu)‏، ۹۱
+- خدایان (gods)‏، ۶، ۱۹، ۲۸، ۲۹، ۳۲، ۸۹، ۱۲۷، ۱۴۲، ۱۴۳، ۱۵۸، ۱۹۲، ۱۹۸، ۲۲۵، ۲۲۷، ۲۴۱، ۲۴۳، ۲۵۱، ۲۶۴، ۲۷۰، ۲۸۵، ۲۹۲
+    - خدایانِ آسمان برهما، ۲۷۱
+    - خدایانِ ترایاستریم‌شا، ۲۹۱
+- شهبانو گوجو (Gojō 五條, Empress)‏، ۹۱
+- جوجهٔ زرین پوستهٔ لاجوردی را می‌شکافد (golden chick pecks through the lapis lazuli shell)‏، ۳۳۲
+- تاتاگاتای دانهٔ زرین (ویمالاکیرتی) (Golden Grain Tathāgata 金粟如來 / Vimalakīrti)‏، ۱۴۱
+- گاو زرین (golden ox)‏، ۴۸، ۳۳۰–۳۳۱
+- شیر زرین‌یال خمیده بر زمین (golden-haired lion crouching on the ground)‏، ۴۰، ۳۰۸
+- گونگ‌چنگ یی (Gongcheng Yi 公乘億)‏، ۷۴، ۱۰۱–۱۰۲
+- گوتاما بودا (Gotama Buddha)‏، xvii
+- گوتو زویگان (Gotō Zuigan 後藤瑞巖)‏، x‏، xx‏، xxii
+- امپراتور گو‌اودا (Go-Uda 後宇多, Emperor)‏، ۱۱۳–۱۱۴
+- درخت بزرگ بودی (great bodhi tree)‏، ۲۴۱
+- وجودِ سرشار از شفقت (Great Compassionate One)‏، ۴، ۱۲۸
+    - نیز نگاه کنید به آوالوکیتشوارا (گوان‌یین) (Avalokiteśvara / Guanyin )
+- فاجعه‌های بزرگِ چرخه‌ای (great cyclic cataclysms)‏، ۲۲۶
+- مرگِ بزرگ (Great Death)‏، ۲۴۵
+- خردِ ذاتیِ بزرگ (Great Intrinsic Wisdom)‏، ۲۵۴
+- امرِ عظیم (Great Matter)‏، ۳–۴، ۱۱۷–۱۱۸، ۱۲۵
+- «سوترای کمالِ بزرگِ خرد» (Great perfection of wisdom sutra)
+    - نگاه کنید به «بو‌ره جینگ» (Bore jing)
+- آموزگار بزرگ که (Great Teacher Ke 可大師)‏، ۱۵۶
+- راهِ بزرگ (Great Way)‏، ۵۰، ۱۵۶، ۱۷۸، ۲۰۲، ۲۲۲، ۲۶۰، ۳۳۸
+- باد بزرگ (Great Wind)‏، ۴۴، ۳۱۸–۳۲۰
+- «گو چینگ‌لیانگ ژوان» (Gu qingliang zhuan 古清凉傳)‏، ۲۰۳، ۳۸۶، ۳۸۷، ۴۰۵، ۴۲۲
+- گو زو‌یو (Gu Zuyu 顧祖禹)‏، ۳۷۹
+- «گوان جینگ» (Guan jing 觀經)
+    - نگاه کنید به «گوان وو‌لیانگ شو جینگ» (Guan wuliang shou jing)
+- گوان وودانگ (Guan Wudang 關無黨)‏، ۳۶۷
+- «گوان وو‌لیانگ شو جینگ» (Guan wuliang shou jing 觀無量壽經)‏، ۲۰۹، ۳۸۴، ۳۸۶، ۴۱۸
+- «گوان‌چانگ شیان‌شینگ جی» (Guanchang xianxing ji 宮場現形記)‏، ۲۱۹، ۳۸۶
+- گوان‌دینگ (Guanding 灌頂)‏، ۱۷۰، ۳۷۳، ۳۸۸، ۴۰۱، ۴۱۲، ۴۱۴
+- «گوان‌فو سان‌می‌های جینگ» (Guanfo sanmeihai jing 觀佛三昧海經)‏، ۲۲۶، ۳۸۴، ۳۸۶–۳۸۷
+- «گوانگ چینگ‌لیانگ ژوان» (Guang qingliang zhuan 廣清涼傳)‏، ۱۴۶، ۲۰۳، ۳۸۶، ۳۸۷، ۴۲۲
+- «گوانگ‌دنگ لو» (Guangdeng lu 廣燈錄)
+    - نگاه کنید به «تیان‌شنگ گوانگ‌دنگ لو» (Tiansheng guangdeng lu)
+- گوانگ‌دونگ تونگ‌ژی (Guangdong tongzhi 廣東通誌)‏، ۱۰۹، ۳۸۷
+- گوانگ‌تونگ فا‌شی (Guangtong Fashi 光統法師)‏، ۳۲۹
+- «گوانگ‌زان جینگ» (Guangzan jing 光讃經)
+    - نگاه کنید به «مو‌هه بو‌ره بو‌لوئو‌می جینگ» (Mohe bore boluomi jing)
+- استاد محترم گوان‌نان (Guannan, Venerable 關南長老)‏، ۲۵۳، ۳۹۲
+- «گوان‌شی‌یین پو‌سا پو‌من پین» (Guanshiyin pusa pumen pin 觀世音菩薩普門品)‏، ۱۷۰، ۳۸۱، ۳۸۸
+- گوان‌شی ژی‌شیان (Guanxi Zhixian 灌溪志閑)‏، ۷۴، ۱۰۲
+- «گوان‌شین لون»، متنِ مکتب شمالی (Guanxin lun 觀心論, Northern school text)‏، ۱۰۷، ۳۸۷، ۴۰۵
+    - متنِ تیان‌تای، ۳۸۷
+- «گوان‌شین لون یی مینگ جیان‌رو لون» (Guanxin lun yi ming jianru lun 觀心論亦名煎乳論)
+    - نگاه کنید به «گوان‌شین لون»، متنِ مکتب تیان‌تای (Guanxin lun / Tiantai text)
+- گوان‌یین (گوان‌شی‌یین) (Guanyin 觀音 / Guanshiyin 觀世音)‏، ۳۹، ۱۲۸–۱۲۹، ۱۸۵، ۲۰۳، ۳۰۶–۳۰۷، ۳۱۰، ۳۸۷، ۴۰۹–۴۱۰
+    - گوان‌یینِ یازده‌چهره، ۳۰۷
+    - گوان‌یینِ دوازده‌چهره، ۳۹، ۳۰۶–۳۰۷
+    - نیز نگاه کنید به آوالوکیتشوارا (گوان‌یین) (Avalokiteśvara / Guanyin )
+- «گوان‌یین جینگ» (Guanyin jing 觀音經)
+    - نگاه کنید به «فا‌هوا جینگ» (Fahua jing)
+- «گوان‌یین جینگ شو» (Guanyin jing shu 觀音經疏)
+    - نگاه کنید به گوان‌یین یی‌شو (Guanyin yishu)
+- گوان‌یین سی (Guanyin si 觀音寺)‏، ۷۵، ۱۰۱
+- گوان‌یین یی‌شو (Guanyin yishu 觀音義疏)‏، ۱۷۰، ۲۴۷، ۳۶۷، ۳۸۸، ۴۰۵
+- گوان‌یین یوان (Guanyin yuan 觀音院)‏، ۹۴، ۹۹
+- گو‌ده چان‌یوان (Gude chanyuan 古德禪院)‏، ۹۲
+- مهمان (guest)‏، ۱۹۰
+    - مهمان مهمان را می‌سنجد، ۲۴، ۲۴۷
+- مهمان و میزبان (guest and host)‏، ۵، ۷، ۱۲، ۲۱، ۲۳، ۳۶، ۵۱، ۵۴، ۱۳۳–۱۳۴، ۱۴۴، ۱۸۸، ۲۳۲، ۲۴۵–۲۴۶، ۲۹۷، ۳۳۹
+    - رابطهٔ چهارگانهٔ مهمان و میزبان، ۱۳۴
+    - مهمان میزبان را می‌سنجد، ۲۴، ۲۴۶
+    - میزبان مهمان را می‌سنجد، ۲۴، ۲۴۷
+- گوئی‌فنگ زونگ‌می (Guifeng Zongmi 圭峰宗密)‏، ۹۳، ۱۰۸، ۱۲۱، ۱۲۹، ۱۷۴، ۱۹۲، ۲۴۵–۲۴۶، ۲۵۲–۲۵۳، ۳۷۰–۳۷۱، ۴۰۶، ۴۲۵، ۴۲۹
+- گوئی‌شان دا‌یوان چان‌شی جینگ‌تسه (Guishan Dayuan Chanshi jingce 潙山大圓禪師警策)
+    - نگاه کنید به گوئی‌شان جینگ‌تسه (Guishan jingce)
+- گوئی‌شان جینگ‌تسه (Guishan jingce 潙山警策)‏، ۱۱۸، ۳۸۸
+- گوئی‌شان لینگ‌یو (Guishan Lingyou 潙山靈祐)‏، ۳۴، ۴۳–۴۷، ۵۱، ۶۸، ۷۱، ۹۲، ۹۴–۹۷، ۱۱۸، ۱۳۶–۱۳۷، ۱۴۱، ۱۵۹–۱۶۰، ۲۲۳، ۲۹۰–۲۹۱، ۳۱۵، ۳۱۷–۳۲۰، ۳۲۲–۳۲۵، ۳۲۷–۳۲۸، ۳۳۸–۳۳۹، ۳۸۸، ۴۲۴
+- گوئی‌سی لی‌گائو (Guisi leigao 癸巳類稿)‏، ۲۸۱، ۳۸۸
+- مکتب گوئی‌یانگِ چان (Guiyang 潙仰 school of Chan)‏، vii‏، ۷۸–۷۹، ۹۶–۹۷، ۴۰۶، ۴۱۷، ۴۲۴
+- گوئی‌زونگ سی (Guizong si 歸宗寺)‏، ۱۰۵، ۲۵۶
+- گوئی‌زونگ ژی‌چانگ (Guizong Zhichang 智常歸宗)‏، ۲۶، ۹۱، ۱۸۴، ۲۵۴، ۲۵۶
+    - نیز نگاه کنید به لو‌شان ژی‌چانگ (Lushan Zhichang)
+- گو‌جی‌یین (Gujiyin 孤寂吟)‏، ۲۵۵، ۳۸۸
+- گو‌لین چینگ‌مائو (Gulin Qingmao 古林淸茂)‏، ۱۱۴
+- گونابادرا (چیونا‌باتوئولوئو) (Guṇabhadra / Qiunabatuoluo 求那跋陀羅)‏، ۱۲۶–۱۲۷، ۲۴۲، ۲۷۸–۲۷۹، ۳۹۵–۳۹۸، ۴۰۸، ۴۲۴، ۴۲۷
+- گوناها (متعلَّقاتِ ادراک حسی) (guṇas / objects of sensory perception)‏، ۱۶۵
+- گوناوارمان (چیونابامو) (Gunavarman / Qiunabamo 求那跋摩)‏، ۴۲۶
+- گوئو نینگ‌ژی، غیرراهب (Guo Ningzhi 郭凝之, Layman)‏، ۴۱۷، ۴۲۴
+- گوئو تیان‌شی (Guo Tianxi 郭天錫)‏، ۸۷، ۸۹، ۱۱۲
+- گوئو‌چینگ سی (Guoqing si 國清寺)‏، ۳۸۹
+- گو‌یین یون‌تسونگ (Guyin Yuncong 谷隱蘊聰)‏، ۸۳، ۱۱۰، ۴۱۴
+- «گو‌زون‌سو یو‌لو» (Guzunsu yulu 古尊宿語錄)‏، xxxi‏، ۶۵، ۸۶، ۳۷۱، ۳۸۸–۳۸۹، ۴۱۱، نقل‌شده در ۸۸، ۹۱، ۱۱۳، ۱۲۷–۱۲۹، ۱۳۴، ۱۵۳–۱۵۴، ۱۵۷، ۱۶۲، ۱۶۴، ۱۷۹، ۱۹۰، ۱۹۴، ۱۹۷، ۲۱۰، ۲۱۹، ۲۳۳، ۲۴۵، ۲۵۰، ۲۶۴، ۲۷۵، ۲۷۷، ۲۸۰، ۲۸۷، ۲۹۶، ۳۰۱–۳۰۳، ۳۰۶، ۳۲۲–۳۲۳، ۳۲۹، ۳۳۶، ۳۴۱، ۳۶۶، ۳۷۵، ۳۸۰، ۳۹۰، ۳۹۲، ۳۹۵، ۴۰۲، ۴۰۴، ۴۲۷
+- «گو‌زون‌سو یو‌یائو» (Guzunsu yuyao 古尊宿語要)‏، xii‏، ۸۶، ۸۸، ۲۹۶، ۳۸۸، ۳۸۹، ۴۰۲، ۴۱۱، ۴۲۲–۴۲۳
+
+## H {.unnumbered}
+
+- های‌هوی سی (Haihui si 海會寺)‏، ۱۰۵، ۳۸۲
+- های‌یون یین‌جیان (Haiyun Yinjian 海雲印簡)‏، ۸۷، ۱۱۱
+- هاکوئین اِکاکو (Hakuin Ekaku 白隱慧鶴)‏، ۱۴۳
+- مراقبهٔ نیمی‌نشسته، نیمی‌روانِ تیان‌تای (half-sitting, half-walking Tiantai meditation)‏، ۳۸۷
+- دودمان هان (Han dynasty)‏، ۶۰، ۸۹، ۹۶
+    - هانِ شرقی، ۶۰
+    - هانِ متأخر، ۲۸۱، ۳۷۳، ۳۹۰، ۳۹۴، ۳۹۹
+- امپراتور هان وودی (Han Wudi 漢武帝, Emperor)‏، ۴۰۸
+- هان یو (Han Yu 韓愈)‏، ۲۹۷
+- هان یون‌ژونگ (Han Yunzhong 韓允忠)‏، ۱۰۳
+- هانگ‌ژو (Hangzhou 杭州)‏، ۶۸، ۸۵، ۸۷، ۹۳، ۹۵–۹۶، ۱۱۰–۱۱۱، ۱۱۳، ۳۶۶
+    - ده معبدِ آن، ۸۵
+- آکادمی هان‌لین (Hanlin Academy)‏، ۱۰۲، ۳۶۶
+- هان‌شان (Hanshan 寒山)‏، ۳۱۹، ۳۸۹، ۴۱۵
+- «هان‌شان شی» (Hanshan shi 寒山詩)‏، ۲۴۸، ۳۸۹، ۴۰۷
+- «هان‌شان شی جی» (Hanshan shi ji 寒山詩集)
+    - نگاه کنید به «هان‌شان شی» (Hanshan shi)
+- هائو یی‌شینگ (Hao Yixing 郝懿行)‏، ۲۴۹، ۴۲۸
+- هاتّو انمیو (Hattō Enmyō 法燈圓明)
+    - نگاه کنید به شین‌چی کا‌کو‌شین (Shinchi Kakushin)
+- تبارِ هاتّو (Hattō 法燈 lineage)‏، ۱۱۳
+- هه هونگ‌جینگ (He Hongjing 何弘敬)‏، ۱۰۲–۱۰۳
+- سرپرستِ تالار پایین (head of the lower hall)‏، ۳۳۴–۳۳۵
+- سرپرستِ تالار بالا (head of the upper hall)‏، ۳۳۴
+- صدرنشین (head-seat)‏، ۱۳۳
+- هبی (Hebei 河北)‏، ۴۷، ۵۲، ۵۴، ۶۳، ۶۴، ۶۹، ۷۱–۷۲، ۷۴–۷۵، ۸۴–۸۵، ۸۷، ۹۶–۹۷، ۱۰۰–۱۰۱، ۱۰۷–۱۰۸، ۱۱۰، ۱۱۷، ۱۱۹، ۱۲۸، ۳۲۷، ۳۳۳، ۳۴۲
+- «هه‌بو جین‌گوانگ‌مینگ جینگ» (Hebu jinguangming jing 合部金光明經)
+    - نگاه کنید به «جین‌گوانگ‌مینگ جینگ» (Jinguangming jing)
+- دوزخِ عذابِ بی‌وقفه (Hell of Uninterrupted Torment)‏، ۱۸۷، ۲۷۶، ۲۸۲
+    - نیز نگاه کنید به دوزخ آویچی (Avīci Hell)
+- دوزخیان (hell-dwellers)‏، ۱۴۴، ۱۵۸، ۲۳۱، ۲۴۱، ۴۲۸
+- هنان (Henan 河南)‏، ۴۷، ۵۴، ۶۶، ۶۹، ۷۵–۷۶، ۹۲–۹۳، ۹۷، ۱۰۲، ۱۰۶، ۱۰۸، ۱۲۸، ۱۳۳، ۱۵۲، ۲۵۵، ۲۹۷، ۳۲۷، ۳۲۹
+- هنان‌دائو (Henandao 河南道)‏، ۶۵
+- هنگ‌یوئه هوی‌سی (Hengyue Huisi 衡嶽慧思)‏، ۱۹۳
+- پیرِ هه‌یانگ (Heyang 河陽, Elder)‏، ۳۵، ۷۳، ۲۹۴
+- «هه‌زه دا‌شی شیان‌زونگ جی» (Heze Dashi xianzong ji 荷澤大師顯宗記)
+    - نگاه کنید به «شیان‌زونگ جی» (Xianzong ji)
+- مکتب هه‌زه (Heze 荷澤 school)‏، ۹۳، ۱۰۸، ۱۲۱، ۲۴۶، ۳۷۰–۳۷۱، ۴۲۵، ۴۲۹
+    - نیز نگاه کنید به مکتب جنوبیِ چان (Southern school of Chan)
+- هه‌زه شن‌هوی (Heze Shenhui 荷澤神會)‏، ۸۰–۸۱، ۱۰۷–۱۰۹، ۱۶۳–۱۶۴، ۲۱۵، ۲۵۲–۲۵۳، ۳۷۷، ۳۸۹، ۳۹۹–۴۰۰، ۴۰۳، ۴۰۵، ۴۱۹
+- «هه‌زه شن‌هوی چان‌شی یو‌لو» (Heze Shenhui Chanshi yulu 荷澤神會禪師語錄)‏، ۱۰۹، ۳۷۷، ۳۸۹
+- هه‌ژونگ (Hezhong 河中)‏، ۷۵–۷۶، ۱۰۲
+- هینایانا (Hinayana)‏، xvii‏، ۹۵، ۱۲۲–۱۲۳، ۱۶۸، ۱۸۷، ۲۱۲، ۲۶۹، ۲۸۳، ۲۸۶، ۳۷۰، ۳۷۸، ۳۸۵
+- موانع (آوارانا) (hindrances / āvaraṇa)‏، ۲۱۳
+    - مانعِ رهایی، ۲۱۴
+    - مانعِ نام‌ها، ۳۱، ۲۷۷
+    - مانعِ کرمهٔ گذشته، ۲۳۹، ۲۸۰
+    - از زندگی‌های پیشین، ۲۸۰
+- هوجو ساداتوکی (Hōjō Sadatoki 北條貞時)‏، ۱۱۴
+- هوجو توکیوری (Hōjō Tokiyori 北條時賴)‏، ۱۱۴
+- بقایای مقدس (شاریرا) (holy relics / śārira)‏، ۲۳۵
+- تارکِ خانه (Home-renouncer)‏، ۱۲–۱۳، ۲۱–۲۲، ۲۷، ۳۲، ۱۸۸–۱۸۹، ۱۹۴، ۱۹۸، ۲۳۵، ۲۳۸، ۲۵۱، ۲۶۱، ۲۸۴، ۳۰۸
+    - نیز نگاه کنید به شرامانا (śramaṇa)
+- هونگ‌رن (Hongren 弘忍)‏، ۷۹–۸۰، ۹۵، ۱۰۶–۱۰۷، ۱۲۱، ۱۸۱، ۳۷۲، ۳۹۸–۳۹۹
+    - نیز نگاه کنید به پاتریارک پنجم (Fifth Patriarch)
+- هونگ‌ژی ژنگ‌جوئه (Hongzhi Zhengjue 宏智正覺)‏، ۱۱۱
+- هونگ‌ژو (Hongzhou 洪州)‏، ۶۷، ۹۰–۹۱، ۹۳، ۹۵
+- مکتب هونگ‌ژوی چان (Hongzhou 洪州 school of Chan)‏، ۲۴۶، ۳۷۰–۳۷۱، ۴۲۹
+- شاه‌بلوط‌های آبیِ شاخ‌دار (horned water chestnuts)‏، ۱۷، ۲۱۰
+- میزبان (host)‏، ۵، ۷، ۱۲، ۲۱، ۲۳–۲۴، ۳۶، ۵۱، ۵۴، ۱۳۱، ۱۳۳–۱۳۴، ۱۴۱، ۱۴۴، ۱۸۸، ۲۳۲، ۲۴۵–۲۴۷، ۲۹۷، ۳۳۹
+    - میزبان میزبان را می‌سنجد، ۲۴، ۲۴۷
+- هوتّو انمیو (Hottō Enmyō 法燈圓明)
+    - نگاه کنید به شین‌چی کا‌کو‌شین (Shinchi Kakushin)
+- «هو هان شو» (Hou Han shu 後漢書)‏، ۱۰۸، ۳۸۹، ۳۹۰، ۴۰۸
+- خاندان‌ها (houses)
+    - خاندان‌های چان، ۳، ۱۲۰، ۱۲۱
+    - خاندان‌های موسیقیِ زیترِ چینی، ۱۲۱
+    - پنج خاندانِ چانِ چینی، ۷۸–۷۹، ۱۰۸، ۴۰۶، ۴۱۷
+    - پنج خاندان و هفت مکتب، ix‏، ۱۲۱
+    - چهار خاندان، ۷۸
+- هو سان‌شینگ (Hu Sanxing 胡三省)‏، ۲۴۹، ۴۳۱
+- هو شی (Hu Shi 胡適)‏، ۲۱۵، ۳۸۹، ۴۳۴
+- «هوانگ‌بو دوان‌جی چان‌شی وان‌لینگ لو» (Huangbo Duanji Chanshi wanling lu 黄蘗斷際禪師宛陵録)
+    - نگاه کنید به «وان‌لینگ لو» (Wanling lu)
+- «هوانگ‌بو دوان‌جی یو‌لو» (Huangbo Duanji yulu 黃檗斷際語錄)
+    - نگاه کنید به «هوانگ‌بو شی‌یون چان‌شی یو‌لو» (Huangbo Xiyun Chanshi yulu)
+- درخت هوانگ‌بو (Huangbo tree)‏، ۲۶، ۲۵۸
+- هوانگ‌بو شی‌یون (دوان‌جی) (Huangbo Xiyun 黃檗希運 / Duanji 斷際)‏، ix‏، xiii‏، ۳، ۶، ۳۴، ۴۰–۴۹، ۵۲، ۵۴، ۶۷–۶۹، ۷۱–۷۴، ۸۱، ۸۳، ۹۱–۹۵، ۱۰۰، ۱۰۲، ۱۱۰، ۱۲۰–۱۲۱، ۱۳۶، ۱۵۴، ۱۵۶–۱۵۷، ۱۵۹، ۱۶۴–۱۶۵، ۱۶۷–۱۶۸، ۱۷۱، ۱۷۹–۱۸۰، ۱۸۲، ۱۹۰، ۱۹۴، ۱۹۷، ۱۹۹، ۲۰۳، ۲۱۰–۲۱۱، ۲۲۰، ۲۳۰، ۲۳۶، ۲۴۱، ۲۵۳، ۲۵۶، ۲۶۷، ۲۷۲–۲۷۳، ۲۸۰، ۲۸۹–۲۹۱، ۳۱۰–۳۱۲، ۳۱۴–۳۱۸، ۳۲۰–۳۳۱، ۳۳۴، ۳۴۲، ۳۷۲، ۳۹۰، ۴۰۲، ۴۱۲، ۴۱۵–۴۱۶
+- «هوانگ‌بو شی‌یون چان‌شی یو‌لو» (Huangbo Xiyun Chanshi yulu 黃檗希運禪師語錄)‏، ۹۳، ۳۹۰
+- هوانگ‌لونگ هوی‌نان (Huanglong Huinan 黃龍慧南)‏، ۷۸، ۱۰۴–۱۰۵
+- تبارِ هوانگ‌لونگِ چانِ لین‌جی (Huanglong 黃龍 line of Linji Chan)‏، ۷۸، ۱۰۵، ۱۱۱
+- آموزهٔ هوایان (Huayan doctrine)‏، ۳۷۰–۳۷۱، ۳۹۲
+- هوا‌یان فا‌جیه گوان‌من (Huayan fajie guanmen 註華嚴法界觀門)‏، ۳۹۰، ۴۲۹
+- هوا‌یان فا‌جیه شوان‌جینگ (Huayan fajie xuanjing 華嚴法界玄鏡)‏، ۲۰۵، ۳۹۰، ۴۲۹
+- «هوا‌یان جینگ» (Huayan jing 華嚴經)‏، ۱۰۵، ۱۳۰، ۱۶۴، ۱۸۴، ۱۹۶، ۲۰۳، ۲۰۹، ۲۳۰، ۲۳۱، ۲۵۴، ۲۸۶، ۲۸۷، ۳۶۶، ۳۷۴، ۳۹۰–۳۹۱، ۴۲۰
+    - نیز نگاه کنید به «دا‌فانگ‌گوانگ فو هوا‌یان جینگ» (Dafangguang fo huayan jing) و سوترای آواتامساکا (Avataṃsaka Sutra)
+- «هوایان جینگ»، ویراستِ هشتادطوماری (Huayan jing 華嚴經, eighty-fascicle edition)‏، ۳۹۱
+- «هوا‌یان جینگ شو» (Huayan jing shu 華嚴經疏)
+    - نگاه کنید به «دا‌فانگ‌گوانگ فو هوا‌یان جینگ سوی‌شو یان‌یی چائو» (Dafangguang fo huayan jing suishu yanyi chao)
+- هوا‌یان جینگ تان‌شوان‌جی (Huayan jing tanxuanji 華嚴經探玄記)‏، ۲۴۳، ۳۹۱
+- هوا‌یان جینگ یی‌های بای‌من (Huayan jing yihai baimen 華嚴經義海百門)‏، ۱۶۱، ۲۰۵، ۳۹۱
+- مکتب هوایان (Huayan 華嚴 school)‏، ix‏، ۶۱، ۶۶، ۹۳، ۱۲۱، ۱۲۹، ۱۴۵، ۱۴۹، ۱۵۱، ۱۶۱، ۲۰۳، ۲۰۵، ۲۵۳، ۲۸۵–۲۸۶، ۳۶۷، ۳۶۹، ۳۷۰، ۳۷۱، ۳۷۴، ۳۹۰–۳۹۲، ۴۰۷، ۴۲۵، ۴۲۷، ۴۲۹
+- هوا‌یان یوان (Huayan yuan 華嚴院)‏، ۳۳۳
+- هوا‌یان ژی‌زانگ (Huayan Zhizang 華嚴智藏)‏، ۳۳۳
+- هوی‌جیائو (Huijiao 慧皎)‏، ۳۸۵
+- هوی‌جو (ژی‌جو) (Huiju 慧炬 / Zhiju 智炬)‏، ۱۱۹، ۳۶۷
+- هوی‌جوئه (Huijue 慧覺)‏، ۲۸۶، ۴۱۹
+- هوی‌که (Huike 慧可)‏، ۱۱۸، ۲۶۴–۲۶۵، ۳۲۹، ۳۷۲، ۳۹۸–۳۹۹
+    - نیز نگاه کنید به پاتریارک دوم (هوی‌که) (Second Patriarch / Huike )
+- هوی‌لین سی (Huilin si 慧林寺)‏، ۲۳۵، ۲۵۵
+- هوی‌مینگ (Huiming 慧明)‏، ۱۷۵
+- هوی‌ننگ (Huineng 慧能)‏، ix‏، ۸۰–۸۱، ۱۰۶–۱۰۹، ۱۱۹، ۱۳۸، ۱۷۵، ۱۸۱–۱۸۲، ۲۱۵، ۲۴۰–۲۴۱، ۲۶۱، ۳۶۷، ۳۹۹–۴۰۰، ۴۲۸
+- هوی‌شی شی‌مینگ (Huishi Shiming 晦室師明)‏، ۸۶، ۱۱۱، ۴۲۲
+- هوی‌ون (Huiwen 慧文)‏، ۱۹۳
+- هوی‌ونگ وو‌مینگ (Huiweng Wuming 晦翁悟明)‏، ۱۰۰، ۴۳۱
+- هوی‌شیانگ (Huixiang 慧祥)‏، ۲۰۳، ۳۸۶
+- هوی‌یان (Huiyan 慧嚴)‏، ۲۰۸، ۴۰۴
+- هوی‌یان ژی‌ژائو (Huiyan Zhizhao 晦巖智昭)‏، ۴۰۶
+- امپراتور هوی‌زونگ (Huizong 徽宗, Emperor)‏، ۱۱۰
+- هو‌نان (Hunan 湖南)‏، ۷۳، ۷۸، ۹۲، ۹۴–۹۵، ۹۷، ۱۰۰–۱۰۱، ۱۱۱، ۱۳۸، ۱۷۲
+- روحِ گرسنه (hungry ghost)‏، ۱۳، ۲۰، ۲۵، ۱۴۴، ۱۸۷، ۱۹۲، ۲۳۰، ۲۵۴
+    - نیز نگاه کنید به پرتا (روحِ گرسنه) (preta / hungry ghost)
+- هون‌لون (Hunlun 渾崙)‏، ۳۸، ۳۰۴
+- هوئو، استادِ محترم (Huo, Elder 奯上座)‏، ۷۴
+- هوئو‌آن شی‌تی (Huo’an Shiti 或庵師體)‏، ۴۲۲
+- «هوئو‌ژی ژوان» (Huozhi zhuan 貨殖傳)‏، ۲۸۳
+- هوئو‌ژو‌یین (Huozhuyin 獲珠吟)‏، ۲۵۳، ۳۹۲
+- هو‌چیو شائو‌لونگ (Huqiu Shaolong 虎丘紹隆)‏، ۱۱۱، ۴۲۵
+- لئون هورویتس (Hurvitz, Leon)‏، xxii‏، ۱۹۴، ۲۲۴، ۴۳۴
+- رود هوتو (Hutuo 滹沱 River)‏، ۵۲، ۶۹، ۱۱۷، ۳۴۲
+
+## I {.unnumbered}
+
+- ایچانتیکا (Icchantika)‏، ۱۲۴، ۳۸۱، ۴۰۴
+    - بیکوی ایچانتیکا، ۲۸۲
+- نادانی (آویدیا) (ignorance / avidyā)‏، ۳۲، ۱۷۵، ۱۸۷، ۲۴۱، ۲۴۹، ۲۵۶، ۲۶۳
+    - نادانیِ نخستین، ۲۴۱
+    - نیز نگاه کنید به آویدیا (نادانی) (avidyā / ignorance)
+- دگرگونی‌های وهمی (illusory transformations)‏، ۱۹، ۲۶، ۲۲۴، ۲۵۴–۲۵۵، ۲۵۹، ۲۷۹
+- سرشتِ نامعیّن (indeterminate nature)‏، ۲۸۰
+- هند (India)‏، vii‏، ۶۰–۶۱، ۱۲۲، ۱۳۵، ۲۰۳، ۲۰۸، ۲۱۴–۲۱۵، ۲۷۲، ۳۸۶، ۳۹۰، ۳۹۵، ۴۲۱، ۴۳۳
+    - با نام «سرزمین غربی»، ۲۸، ۱۸۰، ۲۶۴
+- بودیسم هندی (Indian Buddhism)‏، vii‏، ۱۵۱، ۱۶۸، ۱۹۴، ۳۲۰، ۳۲۶، ۴۱۷
+- استادان دیانای هندی (Indian dhyāna masters)‏، ۶۲
+- پاتریارک‌های هندی (Indian patriarchs)‏، ۱۱۸–۱۱۹، ۱۸۲، ۲۰۵، ۲۴۴، ۲۶۳، ۲۶۹، ۳۴۰، ۳۶۷، ۳۷۲، ۳۹۹، ۴۰۹، ۴۱۷، ۴۲۳، ۴۲۸، ۴۳۱، ۴۳۲
+- ایندرا (Indra)‏، ۱۹، ۲۲۶، ۲۸۲
+- ایندریا (Indriya)‏، ۱۶۵، ۳۹۴
+- گفتارهای غیررسمی، سخنرانی‌ها (informal discourses, talks)‏، ۱۳۱، ۱۵۰، ۳۷۵، ۳۸۳، ۳۹۰، ۴۰۲، ۴۲۳، ۴۲۵
+- اینگن ریوکی (Ingen Ryūki 隱元隆琦)
+    - نگاه کنید به یین‌یوان لونگ‌چی (Yinyuan Longqi)
+- ایریا یوشیتاکا (Iriya Yoshitaka 入矢義高)‏، x‏، xi–xii‏، xxi‏، xxiii–xxiv‏، xxvi‏، xxix‏، ۵۹، ۱۳۱، ۱۳۶، ۱۵۶، ۱۷۱، ۱۷۴، ۱۷۹، ۱۹۸، ۲۳۴، ۳۳۹، ۴۳۴، ۴۳۵
+- ایسان ایچینه‌ای (Issan Ichinei 一山一寧)
+    - نگاه کنید به یی‌شان یی‌نینگ (Yishan Yining)
+
+## J {.unnumbered}
+
+- خرگوشِ یشم دروازهٔ دریای آبی را می‌گشاید (Jade hare pushes open the blue sea gate)‏، ۳۳۲
+- جامبودویپا (Jambudvīpa)‏، ۲۳۴
+- ذنِ رینزای ژاپنی (Japanese Rinzai Zen)‏، x‏، ۷۸، ۸۸–۸۹، ۱۰۵، ۱۱۱، ۱۱۳–۱۱۴، ۱۴۳، ۱۵۴، ۱۶۷، ۳۳۳–۳۳۴، ۳۶۹، ۳۹۵، ۴۱۹
+- تندای ژاپنی (Japanese Tendai)‏، ۹۰–۹۱
+- جاتاکا (Jātaka)‏، ۱۲۴
+- جایاتا (شه‌یه‌دوئو) (Jayata / Sheyeduo 闍夜多)‏، ۲۶۹
+- جه‌گوان (Je-gwan 諦觀)‏، ۲۶۹، ۴۱۴
+- چی (دونگ‌چان) (Ji 齊 / of Dongchan)‏، ۲۹۶
+- جیانگ شن (Jiang Shen 蔣伸)‏، ۷۵–۷۶، ۱۰۲
+- جیانگ یی (Jiang Yi 蔣乂)‏، ۱۰۲
+- جیانگ‌نان (Jiangnan 江南)‏، ۶۷، ۱۰۵
+- جیانگ‌شی چان‌یوان (Jiangxi chanyuan 江西禪院)‏، ۷۵–۷۶
+- «جیانگ‌شی ما‌زو دائو‌یی چان‌شی یو‌لو» (Jiangxi Mazu Daoyi Chanshi yulu 江西馬祖道一禪師語錄)
+    - نگاه کنید به «ما‌زو یو‌لو» (Mazu yulu)
+- «جیان‌ژونگ جینگ‌گوئو شو‌دنگ لو» (Jianzhong Jingguo xudeng lu 建中靖國續燈録)‏، ۴۱۷، ۴۳۱
+- جیان‌زونگ (Jianzong 鑒宗)‏، ۳۱۰
+- جیا‌شان شان‌هوی (Jiashan Shanhui 夾山善會)‏، ۷۴، ۱۰۰–۱۰۱، ۱۶۷، ۳۲۴
+- «جیا‌شه جیه جینگ» (Jiashe jie jing 迦葉結經)‏، ۱۳۰، ۳۹۲
+- جیا‌شه مو‌تنگ (Jiashe Moteng 迦葉摩騰)‏، ۱۸۹، ۴۱۲
+- «جیا‌تای پو‌دنگ لو» (Jiatai pudeng lu 嘉泰普燈録)‏، ۴۱۷، ۴۳۱
+- «جی‌جیه لو» (Jijie lu 撃節録)‏، ۳۸۳
+- جی‌کا‌کو دای‌شی (Jikaku Daishi 慈覺大師)
+    - نگاه کنید به اِن‌نین (Ennin)
+- «جیکاکو دایشی شورای موکوروکو» (Jikaku Daishi shōrai mokuroku 慈覺大師將來目錄)‏، ۹۱، ۳۶۷، ۳۹۲
+- «جین شو» (Jin shu 晉書)‏، ۲۹۶، ۳۹۲
+- جینگ (Jing 静)‏، ۴۳۲
+- «جین‌گانگ جینگ» (Jingang jing 金剛經)‏، ۶۶، ۱۴۲، ۲۲۴، ۳۹۳
+- «جینگ‌ده چوان‌دنگ لو» (Jingde chuandeng lu 景德傳燈錄)‏، xxxi‏، ۶۴، ۸۹، ۳۹۳، ۴۱۴، ۴۱۷، ۴۳۱، نقل‌شده در ۹۱، ۹۳–۹۴، ۹۷، ۹۹–۱۰۲، ۱۰۹، ۱۱۸، ۱۲۰–۱۲۱، ۱۲۹–۱۳۱، ۱۳۶، ۱۳۸، ۱۴۳–۱۴۵، ۱۴۷–۱۴۸، ۱۵۰، ۱۵۳، ۱۵۵، ۱۵۹–۱۶۰، ۱۶۳–۱۶۷، ۱۷۱–۱۷۲، ۱۸۴–۱۸۶، ۱۹۲–۱۹۳، ۲۱۱، ۲۱۹–۲۲۰، ۲۳۴، ۲۳۷، ۲۳۹، ۲۴۵، ۲۴۸، ۲۵۳، ۲۵۵–۲۵۶، ۲۵۸، ۲۶۱–۲۶۲، ۲۶۴–۲۶۶، ۲۶۹، ۲۸۸–۲۸۹، ۲۹۲، ۲۹۴–۲۹۸، ۳۰۱–۳۰۲، ۳۰۵، ۳۰۷، ۳۰۹–۳۱۰، ۳۱۳–۳۱۵، ۳۱۷–۳۱۹، ۳۲۱–۳۲۳، ۳۲۶–۳۲۷، ۳۳۰–۳۳۱، ۳۳۳، ۳۳۷–۳۴۰، ۳۶۹، ۳۹۴، ۴۲۱، ۴۳۰
+- «جینگ‌هوی فا‌یان چان‌شی زونگ‌من شی‌گوئی لون» (Jinghui Fayan Chanshi zongmen shigui lun 淨慧法眼禅師宗門十規論)
+    - نگاه کنید به «زونگ‌من شی‌گوئی لون» (Zongmen shigui lun)
+- جینگ‌جوئه (Jingjue 淨覺)‏، ۱۰۵، ۱۵۴، ۳۹۸
+- جینگ‌لوان بو‌اِر (Jingluan bu’er 淨亂不二)‏، ۲۱۴
+- جینگ‌چینگ دائو‌فو (Jingqing Daofu 鏡淸道怤)‏، ۱۰۳، ۱۷۷
+- جینگ‌شان هونگ‌یان (Jingshan Hongyan 徑山鴻諲)‏، ۳۲۵
+- جینگ‌تو لون ژو (Jingtu lun zhu 淨土論註)
+    - نگاه کنید به وانگ‌شنگ لون ژو (Wangsheng lun zhu)
+- «جین‌گوانگ‌مینگ جینگ» (Jinguangming jing 金光明經)‏، ۲۰۷، ۳۹۴
+- «جین‌گوانگ‌مینگ زوی‌شنگ‌وانگ جینگ» (Jinguangming zuishengwang jing 金光明最勝王經)
+    - نگاه کنید به «جین‌گوانگ‌مینگ جینگ» (Jinguangming jing)
+- جینگ‌ژو (Jingzhou 荊州)‏، ۱۰۶، ۱۰۸، ۴۰۱
+- جینگ‌ژوان شی‌تسی (Jingzhuan shici 經傳釋詞)‏، ۱۹۱، ۳۹۴
+- جین‌لینگ (Jinling 金陵)‏، ۱۰۵، ۳۳۲–۳۳۳
+- جین‌نیو (Jinniu 金牛)‏، ۵۱، ۳۳۹
+- «جیو تانگ شو» (Jiu Tang shu 舊唐書)‏، ۷۰، ۹۴، ۱۳۳، ۱۵۲، ۳۹۴، ۴۱۳، ۴۲۰
+- «جیو وو‌دای شی» (Jiu Wudai shi 舊五代史)‏، ۷۱، ۹۸، ۳۹۴–۳۹۵، ۳۹۸، ۴۱۶
+- جی‌زانگ (Jizang 吉藏)‏، ۳۲۷، ۳۸۱
+- جی‌ژو (Jizhou 吉州)‏، ۹۷، ۱۰۶
+- نیانا (jñāna)‏، ۲۱۲، ۲۲۵، ۲۴۲، ۳۹۴
+- جیانگوپتا (شه‌ناجوئه‌دوئو) (Jñānagupta / She’najueduo 闍那崛多)‏، ۳۸۱، ۴۳۰
+- «جووا روئیشو سون رنپوشو» (Jōwa ruishu soon renpōshū 貞和類聚祖苑聯芳集)‏، ۱۱۲، ۳۹۵
+- جوئه‌آن بائو‌ژو (Jue’an Baozhou 覺岸寶洲)‏، ۴۰۹
+- جوئه‌دوئو سان‌زانگ (Jueduo Sanzang 崛多三藏)‏، ۲۱۴
+- جوئه‌فان هوی‌هونگ (Juefan Huihong 覺範慧洪)‏، ۹۴، ۳۶۹، ۴۰۹
+- «جوئه‌گوان لون» (Jueguan lun 絕觀論)‏، ۲۸۷، ۳۹۵
+- جوئه‌شین، بانوی غیرراهب (Juexin 覺心, Laywoman)‏، ۳۸۹
+- «جوهو کایسان هاتّو انمیو کوکوشی گیوجیتسو ننپو» (Juhō kaisan Hattō Enmyō Kokushi gyōjitsu nenpu 鷲峰開山法燈圓明國師行實年譜)
+    - نگاه کنید به «سال‌نگاشتِ زندگیِ کوکوشی انمیو» (Enmyō kokushi gyōjitsu nenpu)
+- شهبانو جون‌نا (Junna 淳和, Empress)‏، ۹۱
+- جورچن (Jurchen)‏، ۱۱۱، ۱۵۲
+- «جو‌شه لون» (Jushe lun 俱舍論)‏، ۲۲۵، ۲۴۱، ۳۹۵–۳۹۴
+- «جو‌شی ژوان» (Jushi zhuan 居士傳)‏، ۹۴، ۳۹۴
+
+## K {.unnumbered}
+
+- کای‌فنگ (Kaifeng, 開封)‏، ۷۶، ۸۵، ۱۱۱
+- «کای‌هه جی» (Kaihe ji 開河記)‏، ۲۹۴، ۳۹۴
+- کای‌یوان سی (Kaiyuan si 開元寺)‏، ۹۴–۹۵، ۱۰۸
+- کا‌کو‌شین (Kakushin 覺心)
+    - نگاه کنید به شین‌چی کا‌کو‌شین (Shinchi Kakushin)
+- کالایاشاس (جیانگ‌لیانگ‌یه‌شه) (Kālayaśas / Jiangliangyeshe 畺良耶舍)‏، ۳۸۶
+- کالپا (kalpa)‏، ۸، ۲۷، ۲۹، ۱۴۳، ۱۵۷، ۱۵۸، ۱۶۶، ۲۶۰، ۲۶۱، ۲۷۰، ۲۷۵، ۲۸۳، ۳۲۸
+    - کالپای آسامکهیِیا، ۱۰، ۱۹، ۲۱، ۱۷۰، ۲۲۳، ۲۳۱، ۳۲۸
+    - کالپای ویرانی، ۲۶۲
+    - کالپای کوچک، ۲۷۱
+- سنگِ کالپا (kalpa-stone)‏، ۲۲۳
+- کالیانامیترا (دوست نیک) (kalyāṇamitra / good friend)‏، ۱۷۴
+- کاماداتو (قلمرو حس) (kāmadhātu / sense realm)‏، ۱۵۸
+- کاماکورا (Kamakura)‏، xix‏، ۸۸، ۱۱۲–۱۱۴
+- امپراتور کامه‌یاما (Kameyama 龜山, Emperor)‏، ۱۱۳
+- کانادِوا (جیانا‌تیپو) (Kanadeva / Jianatipo 迦那提婆)‏، ۲۶۹
+- کاناسه‌کی هیسائو (Kanaseki Hisao 金関寿夫)‏، x‏، xi‏، xxi‏، xxix
+- کانگ منگ‌شیانگ (Kang Mengxiang 康孟詳)‏، ۱۳۰، ۴۲۹
+- کاپیلاواستو (Kapilavastu)‏، ۲۱۷
+- کرمه (karma)‏، ۱۰، ۱۲–۱۳، ۱۷–۱۸، ۲۹–۳۰، ۳۲، ۴۲، ۱۵۳–۱۵۴، ۱۷۱، ۱۷۳، ۱۸۶–۱۸۷، ۱۸۹، ۱۹۴، ۲۱۰، ۲۱۲–۲۱۳، ۲۱۶–۲۱۷، ۲۲۱، ۲۲۷، ۲۳۹، ۲۶۸، ۲۷۳، ۲۷۵، ۲۸۰، ۲۸۲، ۳۱۳، ۳۳۸، ۳۷۶–۳۷۷، ۳۹۴
+    - کرمهٔ زایش‌ومرگ، ۱۷، ۱۷۳، ۲۱۰
+    - کرمهٔ مرگ، ۱۸۹
+    - کرمهٔ دوزخ‌ساز، ۱۳، ۱۹۴
+    - کرمهٔ دوزخی، ۱۷، ۲۱۲، ۲۶۷
+    - کرمهٔ گذشته، ۱۰، ۴۲، ۱۷۱، ۲۲۷، ۲۳۹، ۲۸۰، ۳۱۳
+    - کرمهٔ ناب، ۱۷، ۲۱۲–۲۱۳
+    - کرمهٔ سامسارا، ۲۴۹
+- کنش‌های کرمه‌ساز (karma-creating activities)‏، ۱۰، ۱۷۱، ۱۷۳
+- موجوداتِ کرمه‌ساز (karma-creating beings)‏، ۱۲، ۱۸۸–۱۸۹
+- سرشتِ کرمه (karma-nature)‏، ۲۶۳
+- پیوندِ کرمه‌ای (karmic affinity)‏، ۳۱۴
+- علّیتِ کرمه‌ای (karmic causality)‏، ۴۲۸
+- آگاهیِ کرمه‌ای (karmic consciousness)‏، ۲۷، ۲۶۳
+- حجاب‌های کرمه‌ای (karmic obstructions)‏، ۳۱۳
+- «کاسان شو» (Kassan shō 夾山鈔)‏، ۱۶۷، ۳۹۴
+- کاشیاپا (Kāśyapa)‏، ۳۹۲
+    - نیز نگاه کنید به ماهاکاشیاپا (Mahākāśyapa)
+- بودا کاشیاپا (Kāśyapa Buddha)‏، ۲۹۰
+- کاشیاپا ماتانگا (Kāśyapa Mātanga)‏، ۱۸۹، ۴۱۲
+- «کاتّو گوسن» (Kattō gosen 葛藤語箋)‏، ۱۱۵، ۳۰۳، ۳۹۴
+- کایاداتو (kāyadhatū)‏، ۲۴۲
+    - نیز نگاه کنید به میدانِ پیکر (body-field)
+- کنچو‌جی (Kenchō-ji 建長寺)‏، ۸۸، ۱۱۴
+- کنین‌جی (Kennin-ji 建仁寺)‏، ۸۸، ۱۱۲–۱۱۴
+- شاه مارا (King Māra)‏، ۲۷۰
+- شاهِ غازها (King of Geese)‏، ۱۲، ۱۸۸–۱۸۹
+- «کیسّا یوجوکی» (Kissa yōjōki 喫茶養生記)‏، ۳۳۴، ۳۹۴
+- کلِشا (هیجانِ وهم‌آفرین) (kleśa / deluding passion)‏، ۱۲۶، ۲۱۲–۲۱۴، ۲۴۹
+- کوآن (koan 公案)‏، xi‏، xix‏، xxv‏، xxvii‏، ۹۹، ۱۰۲، ۱۰۴، ۱۱۰–۱۱۳، ۱۲۷، ۱۴۴، ۲۳۸، ۲۴۶، ۲۵۲، ۳۰۸، ۳۲۶، ۳۷۵، ۳۸۳، ۳۹۴، ۴۰۱، ۴۱۷، ۴۲۳، ۴۲۴، ۴۲۵، ۴۳۱
+    - مجموعه‌های آن، ۱۰۰، ۱۰۴، ۱۱۰، ۱۱۲–۱۱۳، ۱۴۶، ۳۶۷–۳۶۹، ۳۷۲، ۳۷۹، ۳۸۳، ۳۹۴–۳۹۵، ۴۰۱، ۴۰۶، ۴۱۸، ۴۲۲، ۴۲۶، ۴۲۸، ۴۳۲
+    - نیز نگاه کنید به «بی‌یان لو» (Biyan lu)‏، «فن‌یانگ وو‌ده چان‌شی یو‌لو» (Fenyang Wude Chanshi yulu)‏، وو‌من گوان (Wumen guan) و شوئه‌دو بای‌زه سونگ‌گو (Xuedou baize songgu)
+- چانِ درون‌نگری در کوآن (koan-introspecting Chan)‏، ۱۱۱
+- کوکوکو‌جی (Kōkoku-ji 興國寺)‏، ۸۸، ۱۱۳، ۴۱۹
+- «کونگ‌گو جی» (Konggu ji 空谷集)‏، ۱۱۲، ۳۹۴، ۴۲۴
+- «کونگ‌زی شیانگ توئو شیانگ‌ون شو» (Kongzi Xiang Tuo xiangwen shu 孔子項託相問書)‏، ۲۳۳
+- کونو موکای (Kōno Mukai 河野霧海)‏، xviii
+- کوشو چیدو (Kōshō Chidō 光紹智堂)‏، ۳۸۰
+- کوشو‌جی (Kōshō-ji 興聖寺)‏، ۱۱۳، ۳۸۰، ۴۱۴
+- «کوتِی رینزای روکو» (Kōtei Rinzai roku 校訂臨濟錄)‏، ۹۶، ۳۹۵
+- کشانا (لحظهٔ اندیشه) (kṣana / thought-instant)‏، ۱۵۶، ۱۶۰، ۱۶۶
+- کشانتی (بردباری) (kṣānti / forbearance)‏، ۲۱۲
+- کشیتی‌گاربا (دیزانگ) (Kśitigarbha / Dizang 地藏)‏، ۲۰۳
+    - او و کوه جیوهوا، ۲۰۳
+- کوگه (Kūge 空花)‏، xviii
+- «کوگه نیچیو کوفو ریاکوشو» (Kūge nichiyō kufū ryakushū 空華日用工夫略集)‏، ۱۱۲، ۳۹۵
+- کوی‌جی (Kuiji 窺基)
+    - نگاه کنید به تسی‌اِن دا‌شی کوی‌جی (Ci’en Dashi Kuiji)
+- کوماراجیوا (جیومولوئوشی) (Kumārajīva / Jiumoluoshi 鳩摩羅什)‏، ۱۱۸، ۱۲۴، ۱۲۷، ۱۵۹، ۱۷۷، ۱۸۶، ۱۹۱، ۱۹۵، ۲۰۲، ۲۲۲، ۲۲۴، ۲۳۱، ۲۷۱، ۳۶۷، ۳۷۳، ۳۷۸، ۳۸۱–۳۸۲، ۳۸۵، ۳۹۳، ۳۹۸، ۴۰۰–۴۰۱، ۴۰۹–۴۱۰، ۴۱۶–۴۱۷، ۴۱۹، ۴۲۷، ۴۲۹–۴۳۰
+- کوشیناگارا (Kuśinagara)‏، ۱۹، ۲۲۳
+- کو‌یای هه‌شانگ مان‌لو (Kuyai heshang manlu 枯崖和尚漫錄)‏، ۲۶۷، ۳۹۵
+- کو‌یای یوان‌وو (Kuyai Yuanwu 枯崖圓悟)‏، ۳۹۵
+
+## L {.unnumbered}
+
+- کارِ رهبانی (Labor, monastic)‏، vii‏، ۴۴، ۴۵، ۶۲، ۷۹–۸۰، ۹۰، ۱۰۷، ۳۲۰–۳۲۱، ۳۲۳–۳۲۴، ۴۳۵
+- متون انتقالِ چراغ (Lamp Records)‏، ۴۱۴، ۴۱۷، ۴۳۱–۴۳۲
+- سرزمین‌ها (lands)‏، ۱۳، ۱۶۳
+    - سرزمین‌های بودا، ۹، ۱۷، ۱۳۰، ۱۶۲–۱۶۳، ۱۹۵، ۲۱۰، ۲۴۳، ۲۴۴، ۴۱۵، ۴۱۸
+    - سرزمینِ دگرگونی‌های وابسته، ۱۹، ۲۲۲
+    - سرزمین‌های دارماسرشت، ۹، ۱۷، ۱۶۲–۱۶۳، ۲۱۰
+    - سرزمینِ رهایی، ۱۶، ۲۵، ۲۰۹، ۲۵۴
+    - سرزمینِ بی‌تمایزی، ۱۶، ۲۰۹
+    - سرزمینِ رازِ ناب، ۱۶، ۲۰۹
+    - سرزمینِ نابی، ۲۵، ۲۵۴
+    - سرزمینِ نیروهای فراطبیعی، ۲۵، ۲۵۴
+    - سرزمین‌های خویش‌سرشت، ۱۶۲
+    - سرزمینِ سه چشم، ۱۶، ۲۰۸–۲۰۹
+    - سرزمینِ وایروچانا، ۲۵، ۱۹۵، ۲۵۴
+- لانگ‌ژو (Langzhou 朗州)‏، ۶۸، ۹۲، ۱۰۰، ۳۰۱
+- سوترای لانکاواتارا (Laṅkāvatāra Sutra)‏، ۱۰۵، ۱۲۶، ۲۴۲، ۲۷۳، ۲۷۸، ۲۸۰، ۲۹۷، ۳۴۲، ۳۹۵–۳۹۸، ۴۰۶
+    - نیز نگاه کنید به «لنگ‌چیه جینگ» (Lengqie jing)
+- فانوس‌ها (lanterns)‏، ۲۱، ۱۷۷، ۲۳۴
+- لان‌شی دائو‌لونگ (Lanxi Daolong 蘭溪道隆)‏، ۸۸، ۱۱۴
+- لائو‌زی (Laozi 老子)‏، ۳۷۶
+- لاجورد (lapis lazuli)‏، ۲۷۰، ۳۳۱–۳۳۲
+- هانِ متأخر (Later Han 後漢)‏، ۱۳۰، ۲۸۱، ۳۷۳، ۳۹۰، ۳۹۵، ۳۹۹
+- لایمن پانگ (Layman Pang 龐)
+    - نگاه کنید به پانگ یون (پانگِ غیرراهب) (Pang Yun / Layman Pang )
+- تراوش، نشت (leakage, discharge, seepage)‏، ۲۰، ۲۱۲، ۲۲۸
+- تالارهای درس (دکان‌های درس) (lecture halls / lecture shops)‏، ۳۴۱
+- استادِ درس (lecture master)‏، ۴، ۳۷، ۷۲، ۱۰۱، ۱۲۲، ۱۲۴–۱۲۵، ۲۹۹–۳۰۰
+- «له‌دائو گه» (Ledao ge 樂道歌)‏، ۱۷۲، ۱۸۵–۱۸۶، ۲۲۳، ۲۸۲، ۲۹۲، ۳۹۵
+- «لنگ‌چیه آ‌با‌دوئو‌لوئو‌بائو جینگ» (Lengqie abaduoluobao jing 楞伽阿跋多羅寶經)‏، ۱۲۶، ۲۴۲، ۲۷۸، ۳۴۲، ۳۹۵–۳۹۸
+    - نیز نگاه کنید به «لنگ‌چیه جینگ» (Lengqie jing)
+- «لنگ‌چیه جینگ» (Lengqie jing 楞伽經)‏، ۳۹۵–۳۹۸
+- «لنگ‌چیه شی‌زی جی» (Lengqie shizi ji 楞伽師資記)‏، ۸۰، ۱۰۵، ۱۲۱، ۱۵۴، ۳۹۸–۳۹۹
+- له‌پو یوان‌آن (Lepu Yuan’an 樂普元安)‏، ۳۷–۳۸، ۷۳–۷۴، ۱۰۰، ۱۶۷، ۳۰۰–۳۰۱، ۳۰۴
+- لی بائو‌جیا (Li Baojia 李寶嘉)‏، ۲۱۹، ۳۸۶
+- لی بو (Li Bo 李渤)‏، ۲۵۶، ۳۳۳
+- لی دا‌شی (Li Dashi 李大師)‏، ۴۰۲
+- لی فانگ (Li Fang 李昉)‏، ۴۱۳
+- لی جینگ (Li Jing 李璟)‏، ۱۰۵
+- لی تونگ‌شوان (Li Tongxuan 李通玄)‏، ۱۶۴، ۲۰۴، ۳۰۲، ۴۲۰
+- لی یان‌شو (Li Yanshou 李延壽)‏، ۴۰۲
+- لی زون‌شو (Li Zunxu 李遵勗)‏، ۸۳، ۱۰۹–۱۱۰، ۱۲۹، ۴۱۴
+- «لیان‌دنگ هوی‌یائو» (Liandeng huiyao 聯燈會要)
+    - نگاه کنید به «زونگ‌من لیان‌دنگ هوی‌یائو» (Zongmen liandeng huiyao)
+- لیانگ بائو‌ژی (Liang Baozhi 梁寶志)
+    - نگاه کنید به بائو‌ژی (Baozhi)
+- «لیانگ گائو‌سنگ ژوان» (Liang gaoseng zhuan 梁高僧傳)
+    - نگاه کنید به «گائو‌سنگ ژوان» (Gaoseng zhuan)
+- «لیانگ تانگ جین هان ژو شو» (Liang Tang Jin Han Zhou shu 梁唐晉漢周書)
+    - نگاه کنید به «جیو وو‌دای شی» (Jiu Wudai shi)
+- امپراتور لیانگ وو‌دی (Liang Wudi 梁武帝, Emperor)‏، ۱۴۲، ۱۶۶، ۲۵۲
+- «لیانگ‌چائو فو دا‌شی سونگ جین‌گانگ جینگ» (Liangchao Fu Dashi song jin’gang jing 梁朝傅大士頌金剛經)‏، ۲۲۴، ۳۹۸
+- «لیائو‌یوان گه» (Liaoyuan ge 了元歌)‏، ۲۶۲، ۳۹۸–۳۹۹
+- «لیدای فابائو جی» (Lidai fabao ji)‏، ۸۱، ۱۰۹، ۳۳۳، ۳۹۹
+- نور (light)‏، ۱۰، ۱۳، ۲۸، ۱۳۰، ۱۶۰، ۱۷۳، ۱۷۴، ۱۹۲، ۱۹۶، ۲۴۳، ۲۶۴، ۲۶۶، ۲۷۶، ۲۸۷
+    - نورِ پیکر، ۲۴۳–۲۴۴
+    - نورِ جاودان، ۲۴۴
+    - نورِ دانش، ۲۴۳–۲۴۴
+    - نورِ ذهن، ۱۶۰
+    - نورِ بی‌تمایز، ۹، ۱۵، ۱۶۰، ۱۶۱، ۲۰۴
+    - نورِ بی‌تبعیض، ۹، ۱۶۰، ۱۶۱
+    - نورِ همه‌جاحاضر، ۱۹۶
+    - نورِ ناب، ۹، ۲۸، ۱۶۰
+    - نورِ تابان، ۲۴۴
+    - نورِ ایزدیِ شش‌پرتو، ۸، ۱۵۸، ۱۵۹
+- لینگ‌چوان یوان (Lingquan yuan 靈泉院)‏، ۱۰۲، ۱۱۰، ۳۶۸
+- لین‌جی پو‌شیا یین‌یوان (Linji poxia yinyuan 臨濟破夏因緣)‏، ۳۲۶
+- مکتب لین‌جی (Linji 臨濟 school)‏، ix‏، ۵۹، ۶۵، ۷۱–۷۲، ۷۴، ۷۷–۷۸، ۸۴–۸۵، ۸۷، ۱۰۱، ۱۱۰–۱۱۱، ۱۳۴، ۱۴۴، ۱۴۹–۱۵۰، ۱۵۳، ۳۱۸–۳۱۹، ۳۲۶، ۳۶۷، ۴۱۱، ۴۱۴، ۴۳۲
+- «لین‌جی لو» (Linji lu 臨濟錄)
+    - نگاه کنید به «سوابق لین‌جی» (Record of Linji)
+- لین‌جی یی‌شوان (Linji Yixuan 臨濟義玄)‏، vii‏، ix‏، ۵۹، ۶۴–۷۹، ۸۹، ۱۱۷، ۳۱۲–۳۱۷
+    - مرگِ او، ۵۱، ۵۲، ۵۵، ۷۷–۷۸، ۳۴۰، ۳۴۳
+    - روشنی‌یافتگیِ او، ۴۲–۴۳، ۶۷–۶۹، ۹۱، ۳۱۵–۳۱۶
+- لین‌جی یوان (Linji yuan 臨濟院)‏، ۶۹، ۷۱، ۷۴، ۸۷، ۸۹، ۱۱۷
+- چهار فریاد لین‌جی (Linji’s Four Shouts)‏، ۴۰، ۱۳۴، ۳۰۸
+- برجِ یادبودِ لین‌جی (Linji’s memorial tower)‏، ۵۲، ۷۷–۷۸، ۳۴۴
+- القابِ پس از مرگِ لین‌جی (Linji’s posthumous titles)‏، ۵۲، ۷۷–۷۸، ۳۴۴
+- لین‌چوان تسونگ‌لون (Linquan Conglun 林泉從倫)‏، ۸۷، ۸۹، ۱۱۲، ۳۹۴، ۴۲۳
+- «لین‌چوان لائو‌رن پینگ‌چانگ تو‌زی چینگ هه‌شانگ سونگ‌گو کونگ گو جی» (Linquan Laoren pingchang Touzi Qing heshang songgu kong gu ji 林泉老人評唱投子青和尚頌古空谷集)
+    - نگاه کنید به «کونگ‌گو جی» (Konggu ji)
+- شاکیای کوچک (یانگ‌شان) (Little Śākya / Yangshan 仰山小釋迦)‏، ۵۲، ۳۴۲
+- لیو بان‌نونگ (لیو فو) (Liu Bannong 劉半農 / Liu Fu 劉復)‏، ۳۷۹
+- لیو جی‌شو (Liu Jishu 劉季述)‏، ۲۴۹
+- لیو شو (Liu Xu 劉昫)‏، ۳۹۴، ۴۲۰
+- لیو یی‌چینگ (Liu Yiqing 劉義慶)‏، ۴۰۹
+- لیو ژائو (Liu Zhao 劉昭)‏، ۳۹۰
+- لیو ژی‌یوان (Liu Zhiyuan 劉知遠)‏، ۳۹۹
+- لیو ژی‌یوان ژو‌گونگ‌دیائو (Liu Zhiyuan zhugongdiao 劉知遠諸宮調)‏، ۲۶۶، ۳۹۹
+- «لیو‌شی اِر‌مو جی» (Liushi ermu ji 劉氏耳目記)‏، ۹۸
+- «لیو‌زو تان‌جینگ» (Liuzu tanjing 六僧壇經)‏، ۸۰–۸۱، ۸۶، ۳۹۹
+- پاتریارکِ زنده (living patriarch)‏، ۸، ۱۸، ۱۵۵–۱۵۶، ۲۲۰
+- لوکاکسِما (ژی‌لوجیاچن) (Lokaksema / Zhiloujiachen 支婁迦讖)‏، ۴۱۸
+- لونگ‌گوانگ (Longguang 龍光)‏، ۴۷–۴۸، ۳۳۰–۳۳۱
+- لونگ‌من (Longmen 龍門)‏، ۶۱، ۱۰۸
+- لونگ‌تان چونگ‌شین (Longtan Chongxin 龍潭崇信)‏، ۹۲، ۱۳۶، ۳۰۰
+- لونگ‌شینگ سی (Longxing si 龍興寺)‏، ۹۴–۹۵، ۱۰۸، ۴۰۳
+- لونگ‌یا جو‌دون (Longya Judun 龍牙居遁)‏، ۷۳، ۹۹–۱۰۰، ۴۱۳
+- ارباب هِ (Lord He 何公)‏، ۷۵، ۷۶
+    - نیز نگاه کنید به هه هونگ‌جینگ (He Hongjing)
+- لرد جیانگ (Lord Jiang 蔣公)‏، ۷۵–۷۶
+    - نیز نگاه کنید به جیانگ شن (Jiang Shen)
+- مکتب نیلوفر (Lotus school)‏، ۱۹۳
+- سوترای نیلوفر (Lotus Sutra)‏، ۶۲، ۱۰۳، ۱۱۸، ۱۳۲، ۱۳۵، ۱۵۹، ۱۶۹–۱۷۰، ۱۹۳، ۲۰۹، ۲۳۱، ۲۴۳، ۲۷۰–۲۷۱، ۲۸۲–۲۸۳، ۲۹۲، ۳۰۲، ۳۲۵، ۳۲۷، ۳۸۰–۳۸۱، ۳۸۵، ۳۸۸، ۴۰۰، ۴۳۵
+    - نیز نگاه کنید به «فا‌هوا جینگ» (Fahua jing)
+- جهانِ نیلوفر (Lotus World)‏، ۲۵، ۲۵۴
+- لو یینگ (Lou Ying 樓頴)‏، ۴۰۷
+- لو ژائو (Lou Zhao 樓炤)‏، ۴۰۷
+- تالار پایین (lower hall)‏، ۴۵، ۱۳۳، ۳۳۲، ۳۳۴–۳۳۵
+- کوه لو (Lu 廬, Mount)‏، ۲۵۶، ۳۷۰، ۳۷۲، ۳۷۷
+- لو گنگ (Lu Geng 陸亘)‏، ۲۹۷
+- لو چیویین (Lü Qiuyin 閭丘胤)‏، ۳۸۹
+- لو شینگ‌ژه (Lu Xingzhe 廬行者)‏، ۱۳۸
+    - نگاه کنید به هوی‌ننگ (Huineng)
+- لو شی‌شنگ (Lu Xisheng 陸希聲)‏، ۹۸
+- «لوئه‌چن مینگ‌شو لون» (Luechen mingshu lun 略陳名數論)
+    - نگاه کنید به «بای‌فا لون» (Baifa lun)
+- کلوخِ گوشتِ سرخ (lump of red flesh)‏، ۴، ۱۲۹–۱۳۰
+- لوئو گوان‌ژونگ (Luo Guanzhong 羅貫中)‏، ۴۱۱
+- لوئو‌هان گوئی‌چن (Luohan Guichen 羅漢桂琛)‏، ۱۰۵، ۲۵۳
+- لوئو‌جینگ هه‌زه شن‌هوی دا‌شی یو (Luojing Heze Shenhui Dashi yu 洛京荷澤神會大師語)‏، ۳۸۹، ۴۰۰
+- لوئو‌یانگ (Luoyang 洛陽)‏، ۶۱، ۸۱، ۱۰۶–۱۰۸، ۱۲۸، ۱۷۲، ۲۷۲، ۲۷۴، ۲۷۹، ۲۸۷، ۳۷۳
+- لو‌شان گوئی‌زونگ (Lushan Guizong 廬山歸宗)‏، ۳۱۵
+    - نیز نگاه کنید به گوئی‌زونگ ژی‌چانگ (Guizong Zhichang)
+- لو‌شان هوی‌یوان (Lushan Huiyuan 廬山慧遠)‏، ۳۷۲، ۳۷۷
+- لو‌شان ژی‌چانگ (Lushan Zhichang 廬山智常)‏، ۲۶، ۹۱، ۱۸۴، ۲۵۴، ۲۵۶
+    - نیز نگاه کنید به گوئی‌زونگ ژی‌چانگ (Guizong Zhichang)
+
+## M {.unnumbered}
+
+- ما فانگ (Ma Fang 馬防)‏، ix‏، xii‏، xxvii‏، ۵۴، ۷۷، ۸۵–۸۹، ۱۰۳
+- آموزهٔ مادیاماکا (Madhyamaka doctrine)‏، ۳۷۰–۳۷۱
+- ملکهٔ ماگادا (Magadha, Queen)‏، ۳۸۶
+- ماهابی‌جنیاجنیانابی‌بو (Mahābhijñājñānabhibhū)
+    - نگاه کنید به تاتاگاتا ماهابی‌جنیاجنیانابی‌بو (Tathāgata Mahābhijñājñānabhibhū)
+- ماهاکارونا (آوالوکیتشوارا) (Mahākaruṇa / Avalokiteśvara)‏، ۱۲۸
+- ماهاکاشیاپا (Mahakaśyapa)‏، ۱۱۸، ۱۵۴، ۱۸۲، ۲۲۱، ۳۰۹، ۳۴۰
+    - و انتقالِ دارما، ۱۱۸
+- بودیساتوا ماهاماتی (Mahāmati Bodhisattva)‏، ۱۲۶، ۲۴۲–۲۴۳، ۲۷۸
+- ماهامائودگالیایانا (Mahāmaudgalyāyana)‏، ۱۲۶
+- «ماهاپارینیبانا‌سوتا» (Mahāparinibbāna-sutta)‏، ۴۰۳
+- سوترای ماهاپارینیروانا (Mahāparinirvāṇa Sutra)‏، ۱۳۰، ۲۰۷–۲۰۸، ۲۸۶، ۳۸۳، ۴۰۰، ۴۰۳–۴۰۴
+    - نیز نگاه کنید به «نیه‌پان جینگ» (Niepan jing)
+- «ماهاپراجنا‌پارامیتا شاسترا» (Mahā-prajñā-pāramitā śāstra)‏، ۱۷۷، ۲۲۵، ۴۰۰
+    - نیز نگاه کنید به «دا‌ژی‌دو لون» (Dazhidu lun)
+- سوترای ماهاپراجنا‌پارامیتا (Mahā-prajñā-pāramitā Sutra)‏، ۱۹۱، ۱۹۳، ۲۰۱–۲۰۲، ۲۱۱، ۲۶۲، ۳۶۸، ۳۷۸
+- ماهاساتیا نیرگرانتا (Mahasatya Nirgrantha)‏، ۲۷۴، ۳۷۶
+- سوتراهای ماهاوایپولیا (جامع) (mahāvaipulya / comprehensive sutras)‏، ۳۹۰
+- سوترای ماهاوایروچانا (Mahāvairocana Sutra)‏، ۲۰۷، ۲۶۰، ۳۷۴
+- ماهاویوتپاتی (Mahāvyutpatti)‏، ۲۲۴، ۲۴۳، ۴۰۰
+- بودیسم ماهایانا (Mahayana Buddhism)‏، ۱۶۱، ۱۸۴، ۲۱۲، ۳۸۱
+- «ماهایانا شاتادارما‌پراکاشاموکا شاسترا» (Mahāyāna śatadharmā-prakāśamukha śāstra)‏، ۳۶۶
+- «ماهایانا‌کارماسیدا شاسترا» (Mahāyāna-karmasiddha śāstra)‏، ۳۷۶
+- «ماهایانا‌سامگراها‌بیاشیا» (Mahāyāna-saṃgraha-byāṣya)‏، ۴۰۸
+- مکتب ماهیشاساکا (Mahīśāsaka school)‏، ۴۱۷
+- مایتریه (می‌له) (Maitreya / Mile 彌勒)‏، ۱۳، ۱۶، ۲۷، ۱۴۲، ۱۹۵–۱۹۶، ۲۰۸، ۲۲۵، ۲۶۲، ۲۸۶، ۳۹۳، ۳۹۸، ۴۰۰، ۴۲۶
+    - سرزمینِ بودای مایتریه، ۲۴۴
+    - برجِ مایتریه، ۱۳، ۱۶، ۱۹۵، ۲۰۸
+- مایتریه (می‌له)‏، پاتریارک یوگاچارا (Maitreya / Mile 彌勒, Yogācāra patriarch)‏، ۳۹۳، ۴۲۶
+- ماکیتا تایریو (Makita Tairyō 牧田諦亮)‏، ۱۷۲، ۴۳۴
+- مردِ روزگار کهن (man of old)‏، ۹–۱۰، ۱۲، ۱۷–۱۹، ۲۳، ۲۵، ۲۹، ۳۳، ۱۶۲، ۱۷۱–۱۷۳، ۱۷۵، ۱۸۶، ۲۱۰، ۲۱۵، ۲۱۸–۲۱۹، ۲۲۴، ۲۴۴، ۲۴۸–۲۴۹، ۲۷۲، ۲۸۷، ۳۰۲
+- مردِ طریقت (man of the Way)‏، ۱۴، ۱۶، ۲۰، ۲۵، ۲۸، ۱۷۲، ۱۹۷–۱۹۸، ۲۰۶، ۲۲۷، ۲۵۰، ۲۶۴–۲۶۵
+    - نیز نگاه کنید به شخصِ طریقت (person of the Way)
+- ماناس (قوهٔ اندیشه) (manas / faculty of thought)‏، ۲۶۳
+- ماندالا (mandala)‏، ۳۹۲، ۴۰۴
+- گوهرِ مانی (mani-jewel)‏، ۱۵۹
+- مانجوشری (ونشو) (Mañjuśrī / Wenshu 文殊)‏، ۱۱، ۱۵، ۳۱، ۹۱، ۹۹، ۱۲۷، ۱۴۲، ۱۴۵–۱۴۷، ۱۷۶، ۱۸۴–۱۸۵، ۱۸۷، ۱۹۶، ۲۰۲–۲۰۴، ۲۲۱، ۲۴۶، ۲۵۵، ۲۷۲، ۲۷۶، ۲۷۹–۲۸۰، ۲۸۶، ۲۹۲، ۳۴۲، ۳۷۶، ۳۸۳، ۳۸۶، ۴۰۷، ۴۱۶
+    - او و کوه چینگ‌لیانگ، ۱۴۶، ۱۸۴، ۲۰۳، ۳۸۶
+    - او و کوه ووتای، ۱۵، ۲۲، ۹۱، ۹۹، ۱۴۵–۱۴۷، ۱۸۴–۱۸۵، ۲۰۲–۲۰۳، ۳۸۳–۳۸۴، ۳۸۶
+- مانومایاکایا (پیکرِ آفریدهٔ اندیشه) (manomāyakāya / body created through thought)‏، ۲۴۲
+- مانورهیتا (مونالوئو) (Manorhita / Monaluo 摩拏羅)‏، ۲۴۴
+- مارا (Māra)‏، ۱۲، ۱۶، ۱۲۷، ۱۸۸، ۱۹۰–۱۹۱، ۲۰۳، ۲۰۸، ۲۳۸، ۲۷۰، ۲۷۴–۲۷۵
+- مائودگالیایانا (مولیان) (Maudgalyāyana / Mulian 目連)‏، ۲۳۳
+- ما‌یو (Mayu 麻谷)‏، ۴، ۲۶، ۳۹، ۷۳، ۹۹، ۱۲۸، ۲۳۴، ۲۵۴، ۲۵۷–۲۵۸، ۳۰۶–۳۰۷
+- آیین مزدیسنی (Mazdaism)‏، ۴۰۲
+- ما‌زو دائو‌یی (Mazu Daoyi 馬祖道一)‏، ix‏، ۶۷، ۸۳، ۹۰–۹۱، ۹۳، ۹۵، ۹۷، ۹۹، ۱۰۹، ۱۱۰، ۱۲۰، ۱۳۶، ۱۵۷، ۱۷۱–۱۷۲، ۱۷۵، ۱۷۹، ۱۸۲، ۱۸۴، ۱۸۶–۱۸۷، ۲۱۱، ۲۱۹، ۲۲۰، ۲۴۵–۲۴۶، ۲۵۵، ۲۵۶، ۲۶۶، ۲۷۳، ۲۸۸، ۲۹۷، ۳۰۱، ۳۲۹، ۳۳۲، ۳۳۳، ۳۳۶، ۳۳۹، ۳۶۷، ۳۷۰–۳۷۱، ۳۷۹، ۴۰۰، ۴۰۲، ۴۰۵، ۴۱۲، ۴۳۰
+- «ما‌زو یو‌لو» (Mazu yulu 馬祖語錄)‏، ۱۷۲، ۲۵۷، ۳۹۲، ۴۰۰
+- ویلیام ام. مک‌گاورن (McGovern, William M.)‏، xvii
+- جان آر. مک‌ری (McRae, John R.)‏، xxx‏، ۵۹، ۱۱۹، ۳۸۷، ۴۳۴
+- مراقبه (meditation)‏، xvi‏، xxiv‏، ۱۰، ۲۱، ۳۸، ۴۵، ۶۶–۶۷، ۹۵، ۱۰۶، ۱۷۳–۱۷۴، ۱۷۹، ۱۹۵، ۲۱۲، ۲۱۵، ۲۲۵، ۲۳۵، ۲۴۰، ۲۴۸–۲۵۰، ۲۶۴، ۳۰۱، ۳۲۲، ۳۲۶، ۳۷۰، ۳۷۳، ۳۷۶، ۳۸۷، ۴۰۲، ۴۱۰، ۴۲۰، ۴۲۱، ۴۲۴
+    - جوهرِ مراقبهٔ بودایی، ۲۶۶
+    - پنج مراقبه، ۴۱۲
+    - خوراکِ مراقبه، ۲۴۳
+    - موانعِ مراقبه، ۲۵۰
+    - مراقبه بر قلمرو دارمای هوایان، ۳۹۰، ۴۲۹
+    - کرسیِ مراقبه، ۳۲۷
+    - تالار مراقبه، xviii‏، xxi‏، ۱۳۳، ۱۸۴، ۲۳۴، ۳۳۴
+    - سکوی مراقبه، ۲۳۱
+    - خلوتِ مراقبه، xviii
+    - روشِ مراقبه، ۲۴۸–۲۴۹
+    - اندرزِ نان‌یوئه دربارهٔ مراقبه، ۹۵
+    - مراقبهٔ نشسته، ۲۱۵
+    - مراقبهٔ سامادیِ شورانگاما، ۴۱۰
+    - ده دروازهٔ مراقبه بر شمولِ جهان‌گستر، ۳۹۰
+    - مراقبهٔ تیان‌تای، ۱۰۳، ۱۹۳، ۴۱۲
+- می‌وو نیان‌چانگ (Meiwu Nianchang 梅屋念常)‏، ۴۰۹
+- کتیبه‌های یادبود، لین‌جی (memorial inscriptions, Linji)‏، ۶۵–۶۶، ۶۹، ۷۱–۷۸، ۸۴–۸۷، ۹۱، ۹۸، ۱۰۱، ۳۱۳، ۳۴۱
+    - برای فو داشی، ۴۰۷
+    - برای گوئی‌فنگ زونگ‌می، ۹۳
+    - برای گوئی‌شان لینگ‌یو، ۹۴
+    - برای گویین یون‌تسونگ، ۱۱۰
+    - برای هوی‌ننگ، ۱۰۹
+    - کتیبهٔ برجِ یادبود برای بای‌ژانگ هوی‌های، ۱۰۹، ۳۲۱، ۳۶۶
+    - کتیبهٔ لوح برای شینگ‌هوا تسون‌جیانگ، ۷۴–۷۶، ۱۰۱، ۱۰۲
+    - کتیبهٔ لوحِ شوئه‌دون چونگ‌شیان، ۴۰۱
+    - کتیبهٔ لوح برای یانگ‌شان هویی‌جی، ۹۸
+    - کتیبهٔ گور برای بودی‌دارما، ۱۶۶
+    - کتیبهٔ گور برای موسو سوسه‌کی، ۳۹۵
+    - کتیبهٔ یادبودِ دورهٔ یوان برای لین‌جی، ۹۶
+- تکدی‌گری (mendicancy)‏، ۶۱–۶۲، ۷۹، ۴۱۶
+- منگ گونگ (Meng Gong 孟珙)‏، ۴۱۹
+- منگ هائو‌ران (Meng Haoran 孟活然)‏، ۲۹۳
+- می (Mi 米)‏، ۳۰۶–۳۰۷
+- میائو‌ده (Miaode 妙德)‏، ۱۸۴
+    - نیز نگاه کنید به مانجوشری (ونشو) (Mañjuśrī / Wenshu )
+- «میائو‌فا لیان‌هوا جینگ» (Miaofa lianhua jing 妙法蓮華經)‏، ۱۱۸، ۳۸۱، ۴۰۰
+- میائو‌جی چان‌یوان (Miaoji chanyuan 妙濟禪院)‏، ۱۰۰
+- میائو‌جیه (Miaojie 妙解)‏، ۷، ۱۴۵–۱۴۶
+    - نیز نگاه کنید به مانجوشری (ونشو) (Mañjuśrī / Wenshu )
+- میائو‌لی یوان‌چنگ گوان (Miaoli yuancheng guan 妙理圓成觀)‏، ۱۰۷، ۴۰۰
+- میائو‌شیه (Miaoxie 妙叶)‏، ۳۷۹، ۴۳۰
+- راه میانه (middle way)‏، ۱۷۰، ۲۴۷، ۴۱۱
+- می‌له (Mile 彌勒)‏، ۱۹۶، ۴۰۰–۴۰۱
+    - نیز نگاه کنید به مایتریه (می‌له) (Maitreya / Mile )
+- «می‌له دا‌چنگ‌فو جینگ» (Mile dachengfo jing 彌勒大成佛經)‏، ۲۴۴، ۳۸۴، ۴۰۰
+- ذهن (mind)‏، ۸، ۹، ۱۰، و جاهای دیگر
+    - ذهنِ بودا، ۱۱۸، ۲۰۲، ۲۲۹، ۲۵۳
+    - ذهنِ کمال‌یافته، ۱۶۸–۱۶۹
+    - ذهنِ کمال‌یافتهٔ مرتبهٔ دهم، ۱۰، ۲۹، ۱۶۶، ۱۶۸، ۱۹۸، ۲۵۱، ۲۷۰
+    - دارمای ذهن، ۱۱، ۱۸۰
+    - ذهنِ روشنی‌یافته، ۱۶۸
+    - ذهنِ روشنی‌یافتهٔ همهٔ تاتاگاتاها، ۱۷۰
+    - ذهنِ وصف‌ناپذیرِ نیروانا، ۱۱۸
+    - نورِ ذهن، ۱۶۰
+    - ذهن تهی است، ۱۰، ۱۵۳، ۱۶۵، ۱۶۶
+    - ذهن بی‌صورت است، ۹، ۱۱، ۱۶۵
+    - ذهنِ پاتریارکِ زنده، ۸، ۱۵۵
+    - ذهنِ واحد، ۹۰، ۱۶۵، ۱۸۷، ۱۹۳، ۲۰۴، ۲۳۰، ۲۴۰، ۳۴۱، ۴۰۷
+    - ذهنِ عادی، ۱۸، ۱۷۵، ۲۱۹–۲۲۰
+    - ذهنِ اصیل، ۲۷، ۱۵۷، ۱۶۶، ۲۶۲–۲۶۳، ۴۲۱
+    - نابیِ اصیلِ ذهن، ۲۰۹
+    - بیرون از ذهن دارمایی (بودایی) نیست، ۱۷، ۲۱۰–۲۱۱
+    - ذهنِ یگانه، ۲۶۹
+    - همین ذهن بوداست، ۱۵۶، ۱۶۱، ۱۷۹، ۲۱۱، ۲۲۰، ۴۲۰
+    - سه درجهٔ ذهن (ذهنِ ورود، ذهنِ استقرار، ذهنِ کمال‌یافته)‏، ۱۶۸
+- شاهِ ذهن (Mind King)‏، ۱۳۰–۱۳۱، ۴۲۰
+- دارمای ذهن (mind-dharma)‏، ۱۸۱، ۳۷۲
+- دارماهای ذهن، نام‌های ذهن (mind-dharmas, mind-names)‏، ۲۵۷
+- قوهٔ ذهن (mind-faculty)‏، ۲۶۳
+- توجه‌آگاهی (mindfulness)‏، ۱۵۶، ۲۲۲، ۲۶۸–۲۶۹، ۴۱۲
+    - ریشهٔ آن، ۱۲۷
+    - نیز نگاه کنید به چهار پایهٔ توجه‌آگاهی (four foundations of mindfulness)‏، چهار مرحلهٔ توجه‌آگاهی (four stages of mindfulness)
+- زمینِ ذهن (mind-ground)‏، ۱۱، ۲۳، ۱۸۱–۱۸۳، ۳۷۶
+    - آموزهٔ زمینِ ذهن، ۱۸۱
+- آگاهیِ محض (ذهنِ تنها) (mind-only)‏، ۲۰، ۲۲۸–۲۳۰
+- مُهرِ ذهن (mind-seal)‏، ۱۱۴
+- مینگ‌هوا (Minghua 明化)‏، ۴۹–۵۰، ۳۳۴–۳۳۵
+- مینگ‌جی ژن‌گه (Mingji zhenge 銘記箴歌)‏، ۳۹۹
+- «مینگ‌جوئه چان‌شی یو‌لو» (Mingjue Chanshi yulu 明覺禪師語錄)‏، ۱۳۹، ۲۸۹، ۳۱۷، ۴۰۱، ۴۲۲
+- مین‌یوئه (Minyue 閩越)‏، ۶۳
+- دگرگونی‌های معجزه‌آسا (miraculous transformations)‏، ۲۶، ۲۵۸
+- «میشاسای‌بو هه‌شی ووفن لو» (Misha saibu hexi Wufen lü 彌沙塞部和醯五分律)‏، ۲۳۳، ۴۰۱، ۴۱۷
+    - نیز نگاه کنید به «ووفن لو» (وینایای پنج‌بخشی) (Wufen lü / Five-part vinaya)
+- میورا ایشو (Miura Isshū 三浦一舟)‏، xi‏، xv‏، ۴۳۴
+- می‌یون یوان‌وو (Miyun Yuanwu 密雲圓悟)‏، ۱۱۴
+- مو جون‌هه (مو کون‌لون) (Mo Junhe 默 / 墨君和 / Mo Kunlun 墨崑崙)‏، ۵۲، ۷۱، ۹۸–۹۹، ۳۴۲–۳۴۳
+- «دانشنامهٔ بودایی موچیزوکی» (Mochizuki Bukkyō daijiten 望月佛教大辭典)‏، ۱۳۲، ۱۳۵، ۱۶۸، ۱۸۱، ۲۲۱، ۲۵۶، ۲۷۴، ۴۰۱
+- «مو‌هه بو‌ره بو‌لوئو‌می جینگ» (Mohe bore boluomi jing 摩訶般若波羅蜜經)‏، ۳۶۸، ۳۷۶، ۳۷۸، ۳۸۲، ۳۸۷، ۴۰۱
+    - نیز نگاه کنید به سوترای ماهاپراجنا‌پارامیتا (Mahā-prajñā-pāramitā Sutra)
+- مو‌هه ژی‌گوان (Mohe zhiguan 摩訶止觀)‏، ۱۵۹، ۴۰۱–۴۰۲، ۴۱۲
+- میشل مور (Mohr, Michel)‏، xiv‏، xxx
+- موکشالا (وولوئوچا یا ژو لوئوچا) (Mokṣala / Wuluocha 無羅叉 or Zhu Luocha 竺羅叉)‏، ۱۸۶، ۳۸۲، ۴۰۱
+- آیین‌نامهٔ رهبانی (انضباط رهبانی، قاعدهٔ رهبانی) (monastic code / m. discipline, m. rule)‏، ۹۰، ۹۵، ۱۱۵، ۳۲۰–۳۲۱، ۳۶۶–۳۶۷، ۳۷۰، ۳۸۰، ۳۹۲، ۴۰۹، ۴۱۴، ۴۱۷، ۴۲۷
+- امپراتور مونتوکو (Montoku 文德, Emperor)‏، ۹۱
+- ستارهٔ سحری (morning star)‏، ۲۶۷
+- کوه بای‌یای (Mount Baiyai 白崖)‏، ۹۲
+- کوه بای‌یون (Mount Baiyun 白雲)‏، ۳۸۲
+- کوه بای‌ژانگ (Mount Baizhang 百丈)‏، ۹۵، ۱۰۹، ۳۶۷
+- کوه چی (Mount Chi 赤)‏، ۹۰–۹۱
+- کوه داتسی (Mount Daci 大慈)‏، ۳۳۲
+- کوه دانگ‌یانگ (Mount Dangyang 當陽)‏، ۱۰۶، ۴۰۱
+- کوه دان‌شیا (Mount Danxia 丹霞)‏، ۲۵۵
+- کوه داوِی (Mount Dawei 大隗)‏، ۲۹۷
+- کوه داشیونگ (Mount Daxiong 大雄)‏، ۹۰
+- کوه ده (Mount De 德)‏، ۹۲، ۳۰۱
+- کوه دونگ (Mount Dong 東)‏، ۱۱۱
+- کوه دوفو (Mount Dufu 獨浮)‏، ۹۲
+- کوه اِمِی (Mount Emei 蛾眉)‏، ۱۸۵، ۲۰۳
+    - نیز نگاه کنید به سامانتابهادرا (Samantabhadra)
+- کوه فن‌یانگ (Mount Fenyang 汾陽)‏، ۱۰۴
+- کوه فوجی (Mount Fuji 富士)‏، xiii
+- کوه گو (Mount Gu 鼓)‏، ۲۸۹
+- کوه گوئی (Mount Gui 潙)‏، ۹۵–۹۶، ۳۱۹
+- کوه گویین (Mount Guyin 谷隱)‏، ۱۱۰
+- کوه هنگ (Mount Heng 衡)‏، ۹۵، ۱۷۲
+- کوه هی‌ئی (Mount Hiei 比叡)‏، ۹۰–۹۱، ۱۱۲–۱۱۳، ۳۹۲
+- کوه هوانگ‌بو (Mount Huangbo 黃檗)‏، ۴۶، ۵۴، ۶۷، ۶۹، ۹۳–۹۴، ۳۲۶
+- کوه هوانگ‌لونگ (Mount Huanglong 黃龍)‏، ۱۰۵
+- کوه هوانگ‌می (Mount Huangmei 黃梅)‏، ۱۰۶–۱۰۷، ۳۸۲
+- کوه جیا (Mount Jia 夾山)‏، ۱۰۲، ۱۱۰، ۳۶۸
+- کوه جین (Mount Jin 金)‏، ۱۱۰
+- کوه جینگ (Mount Jing 徑)‏، ۴۰–۴۱، ۶۸، ۹۶، ۱۱۱، ۳۱۰–۳۱۱
+- کوه جیوهوا (Mount Jiuhua 九華)‏، ۲۰۳
+    - نیز نگاه کنید به کشیتی‌گاربا (دیزانگ) (Kśitigarbha / Dizang )
+- کوه کویا (Mount Kōya 高野)‏، ۱۱۲–۱۱۳
+- کوه لِپو (Mount Lepu 樂普/洛浦/落浦)‏، ۱۰۰
+- کوه لیانگ (Mount Liang 梁)‏، ۴۱۱
+- کوه لونگ‌یا (Mount Longya 龍牙)‏، ۱۰۰–۱۰۱
+- کوه لو (Mount Lu 廬)‏، ۹۱، ۱۰۶، ۱۸۴، ۲۵۶، ۳۷۰
+- کوه لومن (Mount Lumen 鹿門)‏، ۳۳۳
+- کوه مایو (Mount Mayu 麻谷)‏، ۹۹
+- کوه نان‌چوان (Mount Nanquan 南泉)‏، ۲۹۷
+- کوه نان‌یوئه (Mount Nanyue 南嶽)‏، ۱۷۲
+- کوه پوتو (Mount Potou 破頭)‏، ۱۰۶
+- کوه پوتوئو (Mount Putuo 普陀)‏، ۱۸۵، ۲۰۳
+    - نیز نگاه کنید به آوالوکیتشوارا (گوان‌یین) (Avalokiteśvara / Guanyin )
+- کوه چینگ‌لیانگ (Mount Qingliang 清凉)‏، ۱۸۴، ۲۰۳، ۳۸۶، ۳۸۸، ۴۲۲
+    - نیز نگاه کنید به مانجوشری (ونشو) (Mañjuśrī / Wenshu )
+- کوه سان‌جوئه (Mount Sanjue 三角)‏، ۳۰۱
+- کوه شی‌من (Mount Shimen 石門)‏، ۹۵
+- کوه شو (Mount Shou 首)‏، ۱۰۳، ۴۱۱
+- کوه سیمیان (Mount Simian 四面)‏، ۳۸۲
+- کوه سونگ (Mount Song 嵩)‏، ۱۷۲، ۲۸۸، ۲۹۷، ۴۲۰
+- کوه سومرو (Mount Sumeru)‏، ۳۵، ۲۱۳، ۲۲۶، ۲۵۲، ۲۹۱
+- کوه تایپینگ (Mount Taiping 太平)‏، ۳۸۲
+- کوه تیان‌مو (Mount Tianmu 天目)‏، ۹۶
+- کوه تیان‌تای (Mount Tiantai 天台)‏، ۹۰، ۹۳، ۳۱۹، ۳۸۹
+- کوه تیان‌تونگ (Mount Tiantong 天童)‏، ۱۱۳
+- کوه ووتای (Mount Wutai 五臺)‏، ۱۵، ۷۲، ۹۱، ۹۹، ۱۴۵–۱۴۷، ۱۸۴–۱۸۵، ۲۰۲–۲۰۳، ۳۸۳، ۳۸۶، ۳۹۲، ۴۰۴
+- کوه شینگ (Mount Xing 杏)‏، ۱۰۰
+- کوه شیونگ‌اِر (Mount Xiong’er 熊耳)‏، ۳۲۹
+- کوه شوئه‌فنگ (Mount Xuefeng 雪峰)‏، ۱۱۰
+- کوه یانگ‌چی (Mount Yangqi 楊岐)‏، ۱۰۴
+- کوه یائو (Mount Yao 藥)‏، ۳۳۷
+- کوه یون‌گای (Mount Yungai 雲蓋)‏، ۱۰۵
+- کوه یون‌جو (Mount Yunju 雲居)‏، ۱۱۱
+- کوه جونگ‌نان (Mount Zhongnan 終南)‏، ۳۰۹
+- راهب کوهستان (mountain monk)‏، xxvi‏، ۳، ۱۱، ۱۱۷–۱۱۸، ۱۸۱
+- مو‌زی (Mozi 墨子)‏، ۱۹۱
+- موان شان‌چینگ (Muan Shanqing 睦庵善卿)‏، ۸۴، ۱۱۰، ۴۳۲
+- موان شینگ‌تائو (Muan Xingtao 木菴性瑫)‏، ۱۱۵
+- شاخهٔ درمنه (mugwort, branch of)‏، ۶، ۶۸، ۱۳۶–۱۳۷
+- «مو‌هو گه» (Muhu ge 牧護歌)‏، ۲۹۲، ۴۰۲، ۴۱۳
+- موجاکو دوچو (Mujaku Dōchū 無著道忠)‏، ۸۹، ۹۶، ۹۸، ۱۱۵، ۱۱۹، ۱۳۲، ۱۳۶، ۱۳۹، ۱۴۰، ۱۴۶، ۱۴۷، ۱۵۴، ۱۵۷، ۱۶۱، ۱۶۴، ۱۸۳، ۱۹۱، ۲۴۷، ۲۵۱، ۲۵۲، ۲۶۷، ۲۷۷، ۲۸۳، ۳۰۳، ۳۰۶، ۳۲۰، ۳۳۲، ۳۳۳، ۳۹۴–۳۹۵، ۴۰۶، ۴۲۷
+- موجاکو ریوعن (Mujaku Ryōen 無著良緣)‏، ۸۸، ۱۱۴
+- موکو (Mukou 木口)‏، ۱۰۰، ۱۳۸
+- «مولامادیاماکا شاسترا» (Mūlamadhyamaka śāstra)‏، ۳۷۸
+- مکتب مولاسارواستیوادین (Mūlasarvāstivādin school)‏، ۱۹۴، ۳۸۵–۳۸۶
+- مومونکان (Mumonkan)
+    - نگاه کنید به وو‌من گوان (Wumen guan)
+- مورانو سنچو (Murano Senchū 村野宣忠)‏، ۲۷۱، ۳۸۱، ۴۳۵
+- موسو سوسه‌کی (Musō Soseki 夢窓疎石)‏، ۱۱۲، ۳۹۵
+- مو‌تا (Muta 木塔)‏، ۳۵، ۷۳، ۲۹۴
+- موژو دائومینگ (دائوزونگ) (Muzhou Daoming 睦州道明 / Daozong 道蹤)‏، ۹۴–۹۵، ۱۱۹، ۱۲۷، ۳۳۸، ۴۰۲
+- «مو‌ژو یو‌لو» (Muzhou yulu 睦州語錄)‏، ۹۵، ۱۱۹، ۱۲۷، ۴۰۲
+- میوآن یوسای (ایسای) (Myōan Yōsai / Eisai 明庵榮西)‏، ۱۰۵، ۱۱۳، ۳۳۳، ۳۹۴
+- میوشو (Myōshū 妙秀)‏، ۸۸، ۱۱۴
+- میوزن (Myōzen 明全)‏، ۱۱۳
+- اصلِ اسرارآمیز (mysterious principle)‏، ۱۱، ۱۵، ۲۳، ۲۷، ۱۸۳–۱۸۴، ۲۰۶، ۲۴۴، ۲۶۰
+
+## N {.unnumbered}
+
+- ناگارجونا (لونگ‌شو) (Nāgārjuna / Longshu 龍樹)‏، ۱۷۷، ۲۲۵، ۲۹۷، ۳۶۶، ۳۷۸
+- ناکامورا هاجیمه (Nakamura Hajime 中村元)‏، ۳۲۱، ۴۳۵
+- نام‌ها (names)‏، ۹، ۱۰، ۱۱، ۱۴، ۱۵، ۲۳، ۲۷، ۳۰، ۳۱، ۱۲۶، ۱۶۲، ۱۶۳، ۱۶۴، ۱۶۸، ۱۷۳، ۱۷۴، ۱۷۵، ۱۸۰، ۱۸۳، ۱۹۷، ۲۰۲، ۲۴۴، ۲۵۷، ۲۶۰، ۲۷۳، ۲۷۷، ۲۸۷
+    - نام‌های تهی، ۱۶، ۱۹، ۲۵، ۲۸، ۱۷۴، ۲۰۲، ۲۰۸، ۲۲۱، ۲۳۸، ۲۵۴، ۲۶۴
+    - نامِ بندِ ستایش، ۲۳، ۲۳۹
+    - نام‌های ممنوعه، ۳۴۱
+    - نام‌های ناواقعی، ۱۹، ۲۲۴
+    - نام‌های بی‌ارزش، ۱۹، ۱۷۴، ۲۲۲
+- «نان شی» (Nan shi 南史)‏، ۱۷۲، ۴۰۲
+- «نان‌بن نیه‌پان جینگ شو» (Nanben niepan jing shu 南本涅槃經疏)
+    - نگاه کنید به «دا بان‌نیه‌پان جینگ شو» (Da banniepan jing shu)
+- «نان‌تسون چوئو‌گنگ لو» (Nancun chuogeng lu 南村輟耕録)
+    - نگاه کنید به «چوئو‌گنگ لو» (Chuogeng lu)
+- نان‌هوا (Nanhua 南華)‏، ۵۱، ۶۵، ۹۷، ۳۴۱
+- نان‌چوان پو‌یوان (Nanquan Puyuan 南泉普願)‏، ۳۶، ۹۳، ۹۵، ۹۹، ۱۰۱، ۱۲۱، ۱۲۷، ۱۶۲، ۱۷۶، ۲۱۰–۲۱۱، ۲۲۰، ۲۳۷، ۲۴۸، ۲۵۶–۲۵۷، ۲۶۰، ۲۶۲، ۲۷۵، ۲۷۷، ۲۹۶، ۲۹۷–۲۹۸، ۳۱۳–۳۱۴، ۳۳۱، ۳۷۱، ۳۸۹، ۴۰۲، ۴۰۸
+- «نان‌چوان پو‌یوان چان‌شی یو‌یائو» (Nanquan Puyuan Chanshi yuyao 南泉普願禪師語要)‏، ۲۶۰، ۲۷۵، ۳۷۱، ۴۰۲–۴۰۳
+- نان‌چوان یوان (Nanquan yuan 南泉院)‏، ۲۹۷
+- «نان‌چوان یو‌یائو» (Nanquan yuyao 南泉語要)‏، ۲۹۶، ۴۰۲–۴۰۳
+    - نیز نگاه کنید به «نان‌چوان پو‌یوان چان‌شی یو‌یائو» (Nanquan Puyuan Chanshi yuyao)
+- نانشین‌کن (Nanshinken 南針軒)‏، xviii
+- نان‌یانگ هه‌شانگ دون‌جیائو جیه‌توئو چان‌من ژی‌لیائو‌شینگ تان‌یو (Nanyang heshang dunjiao jietuo chanmen zhiliaoxing tanyu 南陽和上頓教解脱禪門直了性壇語)‏، ۸۰، ۱۰۸–۱۰۹، ۴۰۳، ۴۰۸
+- «نان‌یانگ هه‌شانگ ون‌دا زا‌ژنگ یی» (Nanyang heshang wenda zazheng yi 南陽和尙問答雜徵義)‏، ۱۰۸، ۳۸۹، ۴۰۳، ۴۰۸
+- نان‌یانگ هوی‌ژونگ (Nanyang Huizhong 南陽慧忠)‏، ۹۲، ۹۷، ۲۶۳
+- نان‌یانگ ژونگ هه‌شانگ یان‌جیائو (Nanyang Zhong heshang yanjiao 南陽忠和尙言敎)‏، ۱۰۹، ۴۰۳
+- «نان‌یوان چان‌شی یو‌یائو» (Nanyuan Chanshi yuyao 南院禪師語要)‏، ۲۸۹، ۴۰۳
+- نان‌یوان هوی‌یونگ (Nanyuan Huiyong 南院慧顒)‏، ۷۸، ۱۰۳، ۱۳۴، ۱۴۴، ۱۵۰، ۳۱۸–۳۱۹، ۳۴۰–۳۴۱، ۴۰۳
+- نان‌یوئه هوای‌رانگ (Nanyue Huairang 南嶽懷讓)‏، ix‏، ۷۳، ۹۵، ۱۰۰، ۱۰۸، ۱۳۶، ۱۸۲، ۲۸۷–۲۸۸، ۲۹۷، ۳۳۱، ۳۷۰، ۳۸۹، ۴۱۲، ۴۱۴، ۴۳۲
+- نان‌یوئه مینگ‌زان (Nanyue Mingzan 南嶽明瓚)‏، ۱۷۲، ۱۸۵–۱۸۶، ۲۲۳، ۲۸۲، ۲۹۲، ۳۹۵
+- نان‌یوئه چی‌جی (Nanyue Qiji 南嶽齊己)‏، ۱۰۰، ۴۱۳
+- نان‌یوئه شی‌تو هه‌شانگ تسان‌تونگ چی (Nanyue Shitou heshang cantong qi 南嶽石頭和尚參同契)
+    - نگاه کنید به تسان‌تونگ چی (Cantong qi)
+- نانزن‌جی (Nanzen-ji 南禪寺)‏، xviii‏، ۱۱۲، ۱۱۴
+- نان‌زونگ هه‌زه چان‌شی ون‌دا زا‌چنگ (Nanzong Heze Chanshi wenda zacheng 南宗荷沢禪師問答雜徴)‏، ۴۰۳
+- نان‌زونگ تیان‌ژن (Nanzong Tianzhen 南宗天眞)‏، ۸۳
+- نارا (Nara 奈良)‏، ۹۰، ۱۱۲
+- نارندرایاشاس (نالیان‌یه‌شه) (Narendrayaśas / Nalianyeshe 那連耶舍)‏، ۳۷۴
+- نوکنفوسیوس‌گرایی (Neo-Confucianism)‏، ۴۰۷، ۴۲۴، ۴۲۹
+- «نیچی‌ئیکی سودو شوسو دوگن زنجی شینگی» (Nichi’iki Sōdō shoso Dōgen zenji shingi 日域曹洞初祖道元禪師淸規)
+    - نگاه کنید به «ای‌هی شینگی» (Eihei shingi)
+- مکتب نیچیرن (Nichiren 日蓮 school)‏، ۳۸۱، ۴۳۵
+- «نیه‌پان جینگ» (Niepan jing 涅槃經)‏، ۳۷۳، ۴۰۰، ۴۰۲–۴۰۴
+    - نیز نگاه کنید به سوترای نیروانا (Nirvana Sutra)
+- «نیه‌پان وو‌مینگ لون» (Niepan wuming lun 涅槃無名論)‏، ۴۲۷
+- «نیهونکوکو جووا گونن نیتو گوهو موکوروکو» (Nihonkoku jōwa gonen nittō guhō mokuroku 日本國承和五年入唐求法目錄)‏، ۹۱، ۳۹۲، ۴۰۴–۴۰۵
+- نیروانا (nirvana)‏، xvii‏، xxv‏، ۱۰، ۱۴، ۱۶، ۱۹، ۲۱، ۲۶، ۵۱، ۶۲، ۹۵، ۱۵۴، ۱۵۹، ۱۶۲، ۱۶۶، ۱۶۹–۱۷۰، ۱۹۱–۱۹۲، ۱۹۴، ۱۹۶، ۲۰۶–۲۰۸، ۲۱۲، ۲۲۲، ۲۳۴، ۲۵۹، ۲۷۵، ۲۷۸، ۲۸۰، ۲۸۲، ۲۸۵، ۳۲۹، ۳۴۰، ۳۷۳، ۳۸۱، ۳۸۳، ۳۸۵، ۴۱۵، ۴۲۷
+    - ذهنِ وصف‌ناپذیرِ آن، ۱۱۸
+- مکتب نیروانا (Nirvana school)‏، ۴۰۴
+- سوترای نیروانا (Nirvana Sutra)‏، ۱۲۴، ۱۳۰، ۱۵۹، ۱۷۴، ۲۰۸، ۲۱۱، ۲۲۱، ۲۲۹، ۲۳۳، ۲۴۹–۲۵۰، ۲۶۸، ۲۷۵، ۲۸۲، ۲۸۶، ۳۱۴، ۳۷۳، ۴۰۳–۴۰۴
+    - سوترای نیروانای شمالی، ۱۳۰، ۱۵۹، ۲۱۱، ۲۲۱، ۲۷۵، ۲۸۲
+    - سوترای نیروانای جنوبی، ۲۰۸، ۲۳۳، ۲۸۶، ۴۰۴
+    - نیز نگاه کنید به «نیه‌پان جینگ» (Niepan jing)
+- نیشیدا کیتارو (Nishida Kitarō 西田幾多郎)‏، vii
+- نیشی‌مورا اِشین (Nishimura Eshin 西村恵信)‏، xiv‏، xxx
+- «نیتو گوهو جون‌رِی کوکی» (Nittō guhō junrei kōki 入唐求法巡禮行記)‏، ۶۴، ۹۱، ۴۰۴
+- «نیتو شینگو شوگیو موکوروکو» (Nittō shingu shōgyō mokuroku 入唐新求聖敎目錄)‏، ۹۱، ۳۹۲، ۴۰۴
+- نیو‌تو فا‌رونگ (Niutou Farong 牛頭法融)‏، ۱۷۱، ۱۸۵، ۲۳۹، ۲۸۷، ۳۹۵، ۴۰۵، ۴۲۰
+- مکتب نیوتوی چان (Niutou 牛頭 school of Chan)‏، ۹۶، ۱۷۱، ۱۸۵، ۱۹۲، ۲۳۹، ۲۴۶، ۳۹۵، ۴۲۰، ۴۲۹
+- «نیو‌تو‌شان چو‌زو فا‌رونگ چان‌شی شین مینگ» (Niutoushan chuzu Farong Chanshi xin ming 牛頭山初祖法融禪師心銘)
+    - نگاه کنید به «شین مینگ» (Xin ming)
+- بی‌زایش (no-birth)‏، ۱۴، ۱۹۶، ۲۴۲، ۲۶۹
+- بی‌ذهنی (no-mind)‏، ۲۰، ۱۳۸، ۱۷۳، ۱۷۹–۱۸۰، ۲۲۷، ۲۳۱، ۳۷۲، ۳۹۹
+- بی‌تمایز (nondifferentiating)‏، ۹، ۱۵، ۱۶۰، ۱۶۱، ۲۰۴
+- بی‌تبعیض (nondiscriminating)‏، ۹، ۱۶۰، ۱۶۱
+- عدم‌دوگانگی (nonduality)‏، ۱۴۲، ۱۹۶، ۲۱۳، ۲۷۲، ۴۱۶
+    - عدم‌دوگانگیِ روشنی‌یافتگی، ۴۰۹
+    - عدم‌دوگانگیِ حقیقت، ۴۲۱
+    - عدم‌دوگانگیِ سکونِ مطلق، ۱۹۱
+- نونگ‌ژو‌یین (Nongzhuyin 弄珠吟)‏، ۲۵۸، ۴۰۵
+    - نیز نگاه کنید به وان‌ژو‌یین (Wanzhuyin)
+- بی‌نشت (آناسراوا) (nonleakage / anāsrava)‏، ۲۱۲، ۲۷۵
+- ناجویندگی (nonseeking)‏، ۱۵۹
+- نا‌طریقت (non-Way)‏، ۱۸۷
+- سوترای نیروانای شمالی (Northern Nirvana Sutra)‏، ۱۳۰، ۱۵۹، ۲۱۱، ۲۲۱، ۲۷۵، ۲۸۲
+- مکتب شمالیِ چان (Northern school of Chan)‏، ۸۰، ۱۰۷–۱۰۸، ۱۲۱، ۱۷۲، ۲۱۵، ۳۴۴، ۳۷۰–۳۷۲، ۳۷۴، ۳۷۷، ۳۸۷، ۳۹۵–۳۹۸، ۴۰۵، ۴۳۴
+- کاری برای کردن نیست (nothing to do)‏، ۸، ۱۱–۱۳، ۱۷، ۲۰، ۲۲، ۲۸–۳۱، ۱۵۸–۱۵۹، ۱۷۸–۱۷۹، ۱۸۵، ۱۹۱، ۱۹۳، ۱۹۷، ۲۱۰، ۲۱۲، ۲۱۸، ۲۲۳، ۲۳۸، ۲۶۶، ۲۷۰، ۲۷۶، ۲۸۱
+- بی‌فکری (no-thought)‏، ۱۵۸، ۲۲۲، ۴۱۹
+- پروردنِ جنینِ مقدس (nourish the sacred fetus)‏، ۱۷۲
+- والتر نوویک (Nowick, Walter)‏، xv‏، xxii
+
+## Ō {.unnumbered}
+
+- اوباکو‌سان (Ōbaku-san 黃檗山)‏، ۱۱۵
+- جهان عینی (objective world)‏، ۱۵۱، ۱۶۱، ۲۲۲، ۲۶۳
+- متعلَّقات (objects)
+    - متعلَّقاتِ شناخت، ۲۰۹
+    - اشیای بیرونی، ۲۲۲
+    - چهار موضوعِ تأمل، ۳۷۳
+    - متعلَّقاتِ ذهن، ۲۰۹
+    - متعلَّقاتِ ادراک حسی، ۱۶۵، ۲۲۹
+    - متعلَّقاتِ شش ریشه، ۲۲۲
+- اقیانوسِ رهایی (ocean of emancipation)‏، ۱۲، ۱۸۶–۱۸۷
+- اودا سسو (Oda Sessō 小田雪窓)‏، xx
+- اوگدِی (Ögedei)‏، ۴۲۴
+- اوکیموتو کاتسومی (Okimoto Katsumi 沖本克己)‏، xiv‏، xxx
+- یامای پیر (یان‌لائو) (Old Yama / Yanlao 閻老)‏، ۱۰، ۱۷۶–۱۷۷
+- صد دارما، آموزهٔ یوگاچارا (one hundred dharmas, Yogācāra doctrine of)‏، ۳۶۶
+- ذهنِ واحد (One Mind)‏، ۹۰، ۱۶۵، ۱۸۷، ۱۹۳، ۲۰۴، ۲۳۰، ۲۴۰، ۳۴۱، ۴۰۷
+- یک پرتوِ ناب (one pure radiance)‏، ۱۰، ۱۶۵–۱۶۶
+- تک‌مرکب (One Vehicle)‏، ۳۷۶، ۴۰۷–۴۰۸
+    - تک‌مرکبِ کامل و بی‌درنگ، ۱۹۳
+- ردای یک‌تکه (one-piece gown)‏، ۴۱، ۳۱۱–۳۱۲
+- ذهنِ عادی همان طریقت است (ordinary mind is the Way)‏، ۱۸، ۱۷۵، ۲۱۹–۲۲۰
+- تشرّف، گواهی‌نامه‌های تشرّف (ordination; o. certificates)‏، ۱۰۸، ۱۱۸
+    - سکوی تشرّف، ۹۰، ۱۰۱
+- روشنی‌یافتگیِ اصیل (original enlightenment)‏، ۱۷۴–۱۷۵
+- چهرهٔ اصیل (original face)‏، ۲۲۳، ۳۰۷
+- ذهنِ اصیل (original mind)‏، ۲۷، ۱۵۷، ۱۶۶، ۲۶۲–۲۶۳، ۴۲۱
+- نامِ اصیل (original name)‏، ۱۰۳، ۳۹۴
+- سرشتِ اصیل (original nature)‏، ۱۸۵، ۲۱۱، ۲۱۵، ۲۲۳، ۲۹۲، ۳۳۷
+- نابیِ اصیلِ ذهن (original purity of the mind)‏، ۲۰۹
+- عهدِ اصیل (original vow)‏، ۲۱۲–۲۱۳، ۲۴۳
+- آریادوا (تی‌پو) (Óryadeva / Tipo 提婆)‏، ۳۶۶، ۳۷۸
+- اوتا تاتسوئو (Ōta Tatsuo 太田辰夫)‏، ۱۵۵، ۱۵۷، ۱۷۸، ۴۳۵
+- نیروی دیگر (Other Power)‏، ۴۱۵
+- جریانِ بیرون‌ریزِ کلِشاها (هیجانات) (outflow of the kleśas / passions)‏، ۲۱۲، ۲۲۵، ۲۷۴
+- یاغیان (outlaws)‏، ۱۵، ۱۳۲، ۲۰۶–۲۰۷
+- «یاغیانِ مرداب» (شویی‌هو جوان) (Outlaws of the marsh / Shuihu zhuan 水滸傳)‏، ۱۳۸، ۲۹۴، ۴۱۱
+- او‌یانگ شیو (Ouyang Xiu 歐陽脩)‏، ۳۹۴–۳۹۵، ۴۲۰
+- مکتب آکس‌هد (سرِ گاو) (Oxhead school)‏، ۹۶، ۲۳۹، ۳۷۰–۳۷۱، ۳۹۵
+    - نیز نگاه کنید به مکتب نیوتوی چان (Niutou school of Chan)
+
+## P {.unnumbered}
+
+- «ماهاپارینیبانا‌سوتای پالی» (Pali Mahāparinibbāna-sutta)‏، ۴۰۳
+- «ماجیما نیکایای پالی» (Pali Majjhima Nikāya)‏، ۴۲۸
+- سوترای پانچاویمشاتیساهاسریکا‌پراجنا‌پارامیتا (Pañcaviṃśatisāhasrikāprajñāpāramitā Sutra)‏، ۱۸۶، ۳۶۸، ۳۸۲، ۴۰۱
+- «پانگ جو‌شی یو‌لو» (Pang Jushi yulu 龐居士語錄)‏، xxi‏، xxiii‏، ۱۳۳، ۱۴۱، ۴۰۵
+- پانگ یون (پانگِ غیرراهب) (Pang Yun 龐蘊 / Layman Pang 龐居士)‏، ۱۴۱، ۲۰۷، ۲۲۸، ۲۵۵، ۴۰۵
+- پان‌شان بائو‌جی (Panshan Baoji 盤山寶積)‏، ۹۷، ۲۵۲
+- پاراماَرتا (ژن‌دی) (Paramārtha / Zhendi 眞諦)‏، ۲۶۳، ۳۷۷، ۳۸۵، ۳۹۳، ۳۹۵، ۴۰۸، ۴۲۶
+- پارامیتاها (pāramitās)‏، ۱۷، ۲۸–۲۹، ۱۷۹، ۲۱۰–۲۱۲، ۲۶۷، ۲۷۰، ۲۷۲، ۳۶۸، ۳۷۸
+    - شش پارامیتا، ۱۷، ۲۸، ۱۷۹، ۲۰۲، ۲۱۰–۲۱۲، ۲۶۷، ۲۷۰، ۳۷۸
+    - ده پارامیتا، ۲۹، ۲۱۱–۲۱۲، ۲۷۲
+- پارامیتی (بان‌تسی‌می‌دی) (Pāramiti / Bancimidi 般刺蜜帝)‏، ۳۲۸، ۴۱۰
+- پارینیروانا (parinirvāṇa)‏، ۳۷۴، ۴۰۴، ۴۲۹
+- بازیِ دست‌به‌دست کردنِ کلمه (passing-the-word game)‏، ۲۷، ۲۶۱
+- هیجانات (passions)‏، ۲۰، ۳۰، ۱۹۶، ۲۱۲، ۲۳۱، ۲۴۹، ۲۷۴، ۲۷۶، ۲۸۲، ۳۱۵
+    - هیجانات آزارنده، ۱۲۶
+    - هیجانات آلاینده (آسراوا)‏، ۱۷، ۱۹۰، ۲۱۲–۲۱۴، ۲۲۵
+    - هیجانات وهم‌آفرین، ۲۱۹، ۲۳۹
+    - جریانِ هیجان، ۲۱۲
+    - هیجانات دنیوی، ۲۲۹
+- راه‌های هستی (paths of existence)‏، ۱۱، ۲۳، ۱۴۳، ۱۵۸، ۱۸۰، ۲۳۱، ۲۴۱، ۲۴۲، ۲۵۳، ۴۲۸
+    - پنج راهِ هستی، ۱۱، ۱۸۰
+    - شش راهِ هستی، ۲۳، ۱۴۳، ۱۵۸، ۱۸۰، ۲۴۱، ۲۴۲، ۲۵۳
+    - نیز نگاه کنید به گاتی (gati)
+- راه‌های ذهن (paths of mind)‏، ۲۳۸
+- چانِ پاتریارک (Patriarch Chan)‏، ۱۰۷، ۴۳۱
+- مکتب پاتریارکی (patriarchal school)‏، ۲۴، ۲۴۸، ۴۳۱
+- پاتریارک‌بودا (patriarch-buddha)‏، ۸–۹، ۱۸، ۱۵۵–۱۵۶، ۱۶۰، ۱۶۳، ۲۲۰
+- پاتریارک‌ها (patriarchs)‏، ۱۰، ۱۳، ۱۵، ۱۷، ۱۹، ۲۲، ۲۳، ۲۸، ۳۱، ۳۲، ۳۸، ۱۲۵، ۱۴۱، ۱۵۶–۱۵۷، ۱۵۹، ۱۶۸، ۱۷۴، ۱۹۲، ۲۰۲، ۲۰۵، ۲۱۲، ۲۱۴–۲۱۶، ۲۲۰–۲۲۲، ۲۲۳، ۲۳۶، ۲۳۹، ۲۸۱، ۲۸۵، ۳۰۱، ۳۲۶، ۳۷۰
+    - سدهای پاتریارک‌ها، ۲۳۸
+    - پاتریارک‌های چینی، ۷۹، ۱۱۸–۱۱۹، ۱۶۵، ۱۸۱، ۳۶۷، ۴۱۷
+    - پاتریارک‌های مکتب فاشیانگ، ۱۶۲، ۳۷۷، ۳۸۱
+    - پاتریارک‌های مکتب فوکه، ۹۷
+    - پاتریارک‌های مکتب هه‌زه، ۹۳، ۱۰۸، ۱۲۱، ۲۵۳، ۳۹۸، ۴۲۵
+    - پاتریارک‌های مکتب هوایان، ۹۳، ۱۲۱، ۱۶۱، ۲۰۴، ۲۰۵، ۲۳۶، ۲۵۳، ۳۷۴، ۳۹۰، ۳۹۱، ۴۰۷، ۴۲۵، ۴۲۹
+    - پاتریارک‌های هندی، ۱۱۸–۱۱۹، ۱۸۲، ۲۰۵، ۲۴۴، ۲۶۳، ۲۶۹، ۳۴۰، ۳۶۷، ۳۷۲، ۳۹۹، ۴۱۷، ۴۲۳، ۴۲۸، ۴۳۱، ۴۳۲
+    - پاتریارک‌های تندای ژاپن، ۹۰، ۳۹۲، ۴۰۴
+    - پاتریارک‌های مکتب لین‌جی، ۷۸، ۱۰۱، ۱۳۴، ۱۴۴، ۱۴۹، ۳۱۸، ۴۱۱
+    - پاتریارک‌های زنده، ۸، ۱۸، ۱۵۵–۱۵۶، ۲۲۰
+    - پاتریارک‌های مکتب نیوتو، ۱۷۱، ۱۸۵، ۱۹۲، ۴۲۰
+    - پاتریارک‌های مکتب شمالی، ۱۷۲، ۳۷۴، ۳۸۷
+    - پاتریارک‌های سرزمین پاک، ۱۹۲، ۴۱۵
+    - پاتریارک‌های سه دوره و ده جهت، ۱۱، ۱۸۰
+    - پاتریارک‌های یوگاچارا، ۳۹۳، ۴۲۶
+    - پاتریارک‌های مکتب یون‌من، ۳۷۲
+- آمدنِ پاتریارک از غرب (Patriarch’s coming from the West)‏، ۲۸، ۳۹–۴۰، ۱۰۰، ۱۷۷، ۲۵۸، ۲۹۸، ۳۰۵–۳۰۶، ۳۰۹–۳۱۰
+- پی شیو (Pei Xiu 裴休)‏، ۶۷، ۹۳–۹۴، ۲۴۶، ۳۷۲، ۴۰۶، ۴۱۶، ۴۲۹
+- مجموعهٔ پلیو (Pelliot Collection)‏، ۲۴۸، ۳۷۹، ۴۳۴
+- پنگ جی‌چینگ، غیرراهب (Peng Jiqing 彭際清, Layman)‏، ۳۹۴
+- پنگ‌لای، کوه اسطوره‌ای (Penglai 蓬來, mythical mountain)‏، ۳۳۲
+- کمالِ خرد (perfection of wisdom)
+    - نگاه کنید به پراجنا‌پارامیتا (prājñā pāramitā)
+- سوترای کمالِ خرد (Perfection of Wisdom Sutra)‏، ۸۰، ۱۰۶، ۱۲۱، ۱۵۵، ۱۶۷، ۱۸۶، ۳۶۸، ۳۷۶، ۳۷۸، ۳۸۲، ۳۹۳، ۴۰۱، ۴۱۶
+- شخصِ طریقت (person of the Way)‏، ۲۹، ۱۵۹، ۲۷۰
+    - نیز نگاه کنید به مردِ طریقت (man of the Way)
+- شهر خیالی (phantom city)‏، ۲۷۱
+- ققنوس زرین (phoenix, golden)‏، ۴۸، ۳۳۱–۳۳۲
+- زیارت (pilgrimage)‏، ۲۲، ۳۹–۴۰، ۴۷، ۵۲، ۶۶، ۷۲، ۷۴–۷۶، ۷۹، ۹۳، ۹۵، ۹۷، ۹۹–۱۰۱، ۱۰۵، ۱۱۱، ۱۱۳، ۱۱۵، ۱۲۷، ۱۴۵–۱۴۶، ۱۸۵، ۱۹۴، ۲۰۳، ۲۳۹، ۲۵۳، ۲۸۶، ۳۰۵، ۳۱۰، ۳۱۳، ۳۱۹، ۳۳۰، ۳۴۲، ۳۸۶، ۴۰۴، ۴۲۱
+- ستون (pillar)‏، ۲۱، ۳۶، ۲۳۴، ۲۹۸
+    - ستون بیرونی، ۲۳۴، ۲۹۸
+- پیندولا (بین‌تولو) (Piṇḍola / Bintoulu 賓頭盧)‏، ۱۸۴
+- کاج‌ها (pines)‏، ۱۳، ۴۳، ۴۸، ۵۴–۵۵، ۱۲۰، ۳۱۷، ۳۳۲
+- پینگ، استادِ محترم (Ping 平, Venerable)‏، ۴۸، ۳۳۰–۳۳۱
+- گودال (pit)‏، ۲۱، ۲۴، ۲۳۲، ۲۴۷
+    - گودال سیاهِ بی‌انتها، ۲۵، ۲۴۸–۲۵۰
+    - گودال ژرف، ۱۳۸–۱۳۹، ۲۷۶
+    - گودالِ دیوِ شهوت، ۱۷۶
+    - گودالِ رهایی، ۲۵۰
+- سکو (platform)‏، ۸۱
+    - سکوی مراقبه (سکوی نشستن)‏، ۲۱، ۴۵، ۲۳۱، ۳۲۲
+    - سکوی تشرّف (سکوی احکام)‏، ۹۰، ۱۰۱، ۱۰۸، ۴۰۳
+- سوترای سکوی پاتریارک ششم (Platform Sutra of the Sixth Patriarch)‏، xxiii‏، ۸۰، ۱۰۸–۱۰۹، ۱۷۵، ۱۸۱، ۱۹۵، ۲۱۹، ۲۲۲، ۲۴۰، ۲۸۵–۲۸۶، ۲۸۸، ۳۹۹، ۴۰۵، ۴۳۵–۴۳۶
+    - نیز نگاه کنید به «لیو‌زو تان‌جینگ» (Liuzu tanjing)
+- «پو شیانگ لون» (Po xiang lun 破相論)‏، ۴۲۰
+    - نگاه کنید به «گوان‌شین لون»، متنِ مکتب شمالی (Guanxin lun / Northern school text)
+- پوتالا (لهاسا) (Potala / Lhasa)‏، ۴۱۶
+- نیروها (powers)‏، ۶۳، ۲۳۳، ۴۱۰
+    - نیروهای وابسته، ۲۰، ۲۲۷
+    - نیروهای جادویی، ۲۰۹، ۲۲۷
+    - نیروهای معجزه‌آسا، ۱۴۱، ۴۱۶
+    - نیروهای پاداشی، ۲۰، ۲۲۷
+    - شش نیروی فراطبیعی، ۱۹–۲۰، ۲۲۵، ۲۲۷
+    - نیروهای روحی، ۲۲۷
+    - نیروهای معنوی، ۱۹۲، ۲۵۸
+    - نیروهای فراطبیعی، ۱۳۱، ۲۴۳، ۲۷۹، ۲۸۰، ۳۴۲، ۳۸۶، ۴۰۹
+- نامِ بندِ ستایش (praise-bondage, names of)‏، ۲۳، ۲۳۹
+- پراجنا (prājñā)‏، ۷۹، ۱۶۳–۱۶۴، ۱۷۰، ۱۷۵، ۱۸۱–۱۸۲، ۲۱۲، ۲۱۹، ۲۴۷، ۲۵۴، ۲۵۸، ۳۷۸، ۳۹۳، ۴۱۹، ۴۲۷
+    - چشم پراجنا، ۲۰۹
+    - انتقالِ دارمای پراجنا، ۱۰۸
+    - نورِ پراجنا، ۲۷۲، ۴۰۶
+    - خردِ پراجنا، ۱۸۴
+    - ریشهٔ پراجنا، ۱۲۷
+    - دریای پراجنا، ۱۶۴
+- پراجنا‌پارامیتا (prājñā pāramitā)‏، ۲۰۲، ۲۱۳، ۳۶۸، ۳۷۴، ۳۹۳، ۴۳۰
+    - سوتراهای پراجنا‌پارامیتا (کمالِ خرد)‏، ۳۶۸، ۴۰۱
+    - نگاه کنید به «بو‌ره جینگ» (Bore jing)
+- سوترای پراجنا‌پارامیتا‌هریدایا (Prajñā-pāramitā-hṛdaya Sutra)‏، ۳۶۸
+- پرانیدهانا (praniḍhāna)
+    - نگاه کنید به شش پارامیتا (کمال) (six pāramitās / perfections)
+- پراتیکابودا (pratyekabuddha)‏، ۱۰، ۱۲۲–۱۲۳، ۱۶۶، ۱۷۰، ۱۷۴، ۱۸۱، ۲۶۹، ۲۷۴، ۲۸۰، ۳۷۶، ۳۸۱، ۴۱۱
+- احکام (وینایا) (precepts / vinaya)‏، ۱۰۱، ۱۴۶، ۱۶۹، ۱۸۱، ۱۸۹، ۱۹۳–۱۹۵، ۲۱۱، ۲۳۵، ۲۴۰، ۲۶۷، ۲۶۹، ۳۴۱، ۳۷۷، ۳۸۲، ۳۹۹، ۴۰۳، ۴۱۰، ۴۳۰
+    - احکام بودیساتوای ماهایانا، ۹۱، ۱۸۱، ۳۸۲
+    - احکام مولاسارواستیوادین، ۳۸۶
+- پرتا (روحِ گرسنه) (preta / hungry ghost)‏، ۱۴۴، ۴۲۸
+- نادانیِ نخستین (primal ignorance)‏، ۲۴۱
+- سرچشمهٔ نخستینِ همهٔ بوداها (primal source of all the buddhas)‏، ۹، ۱۶۳–۱۶۴
+- اصل (principle)‏، ۱۸، ۲۹، ۷۲، ۱۲۴، ۱۴۹، ۱۵۰، ۱۸۶–۱۸۷، ۱۸۹، ۲۰۳–۲۰۴، ۲۱۵، ۲۱۸، ۲۵۲، ۲۵۶، ۲۶۸، ۳۴۱، ۳۸۰، ۴۰۹، ۴۲۹
+    - اصل ژرف، ۲۲۰
+    - اصلِ تجزیه‌ناپذیرِ بوتاتاتاتا، ۱۶۲–۱۶۳
+    - اصل بنیادین، ۳، ۵، ۳۹، ۴۲، ۱۱۹–۱۲۰، ۱۳۲، ۱۳۵–۱۳۶، ۲۲۳، ۳۰۶، ۳۱۲، ۳۱۵
+    - اصل کامل و بی‌درنگِ نیلوفر، ۱۹۳
+    - اصل شگرف، ۲۲۲
+    - اصل اسرارآمیز، ۱۱، ۱۵، ۲۳، ۲۷، ۱۸۳–۱۸۴، ۲۰۶، ۲۴۴، ۲۶۰
+    - قلمروِ اصل، ۱۹۶
+- پو‌هوا (Puhua 普化)‏، ۳۵–۳۶، ۴۱، ۴۶، ۵۲، ۷۱–۷۲، ۹۷، ۱۵۱، ۲۹۱–۲۹۶، ۳۱۱–۳۱۲، ۳۲۵، ۳۴۲
+- پو‌جی (Puji 普寂)‏، ۱۷۲، ۲۱۵
+- «پو‌من پین شو» (Pumen pin shu 普門品疏)‏، ۱۷۰، ۳۸۱، ۳۸۸، ۴۰۵
+    - نیز نگاه کنید به گوان‌یین یی‌شو (Guanyin yishu)
+- پونیاتارا (فوروئودوئولوئو) (Puṇyatara / Furuoduoluo 弗若多羅)‏، ۴۰۹
+- پونیایاشاس (فونایه‌شه) (Punyayaśas / Funayeshe 富那夜奢)‏، ۲۰۵
+- «پو‌چوان جی» (Puquan ji 瀑泉集)‏، ۳۱۷، ۴۰۱
+- آگاهیِ ناب (آروپاداتو) (pure consciousness / arūpadhātu)‏، ۱۵۸
+- سرزمین پاک (Pure Land)‏، ۱۳، ۱۹۲–۱۹۳، ۱۹۶، ۲۰۹، ۳۸۶، ۴۰۹، ۴۱۵، ۴۱۸
+    - سرزمین پاکِ سعادتِ آمیتابها، ۳۸۶، ۴۱۸
+    - سوتراهای سرزمین پاک، ۳۸۶–۳۸۷، ۴۱۵، ۴۱۸
+    - آموزه‌های سرزمین پاک، ۹۱
+- نورِ ناب (pure light)‏، ۹، ۲۸، ۱۶۰، ۲۶۴
+- رازِ ناب (pure mystery)
+    - سرزمینِ رازِ ناب، ۱۶، ۲۰۹
+    - حالتِ رازِ ناب، ۱۶، ۲۰۶
+- پورنا (فولونا) (Pūrṇa / Fulouna 富樓那)‏، ۲۴۳
+- «پو‌سا دی‌چی جینگ» (Pusa dichi jing 菩薩地持經)‏، ۴۲۶
+- «پو‌سا شان‌جیه جینگ» (Pusa shanjie jing 菩薩善戒經)‏، ۴۲۶
+- «پو‌سا ژو‌سوئو پین» (Pusa zhusuo pin 菩薩住所品)‏، ۲۰۳
+- «پو‌تی‌دا‌مو نان‌زونگ دینگ شی‌فی لون» (Putidamo nanzong ding shifei lun 菩提達磨南宗定是非論)‏، ۱۰۹، ۴۰۵
+- پو‌تی‌لیو‌ژی سان‌زانگ (Putiliuzhi Sanzang 菩提流支三藏)
+    - نگاه کنید به بودی‌روچی (پوتی‌لیوژی) (Bodhiruci / Putiliuzhi )
+- پو‌تونگ چان‌یوان (Putong chanyuan 普通禪院)‏، ۱۰۴
+- پو‌شیان (Puxian 普賢)‏، ۱۸۴، ۲۰۳
+    - نیز نگاه کنید به سامانتابهادرا (Samantabhadra)
+- «پو‌شیان پو‌سا شینگ پین» (Puxian pusa xing pin 普賢菩薩行品)‏، ۲۸۶
+- پو‌شیانگ جیانگ گونگ (Puxiang Jiang Gong 蒲相蔣公)‏، ۱۰۲
+- پو‌ژائو (Puzhao 普照)‏، ۳۶۷
+- پو‌ژو (Puzhou 蒲州)‏، ۷۶، ۹۹، ۱۰۲، ۳۳۲
+
+## Q {.unnumbered}
+
+- چیان هونگ‌شو، شاه وویوئه (Qian Hongshu 錢弘俶, King of Wuyue)‏، ۴۱۴، ۴۳۱
+- چیان‌چینگ چو‌نان (Qianqing Chu’nan 千頃楚南)‏، ۹۴
+- چی‌فنگ (Qifeng 齊峰)‏، ۱۴۱
+- «چین جی» (Qin ji 琴集)‏، ۱۲۱
+- «چین شی» (Qin shi 琴史)‏، ۱۲۱، ۴۰۵
+- چینگ‌لائو (Qinglao 慶老)‏، ۳۷۰
+- چینگ‌لیانگ چنگ‌گوان (Qingliang Chengguan 清凉澄觀)‏، ۲۰۴–۲۰۵، ۲۳۶، ۳۹۰، ۴۰۷، ۴۲۹
+- «چینگ‌لیانگ‌شان ژوان» (Qingliangshan zhuan 清凉山傳)
+    - نگاه کنید به «گو چینگ‌لیانگ ژوان» (Gu qingliang zhuan)
+- چینگ‌پینگ (Qingping 清平)‏، ۱۴۵
+- تبارِ چینگ‌یوان (Qingyuan lineage)‏، ۷۳، ۹۹–۱۰۰، ۱۳۸
+- چینگ‌یوان شینگ‌سی (Qingyuan Xingsi 靑原行思)‏، ۱۰۸، ۳۳۱، ۴۱۴، ۴۳۲
+- چینگ‌ژوئو ژنگ‌چنگ (Qingzhuo Zhengcheng 淸拙正澄)‏، ۱۱۴
+- «چی‌شین لون» (Qixin lun 起信論)
+    - نگاه کنید به «دا‌شنگ چی‌شین لون» (Dasheng qixin lun)
+- چی‌ژو (Qizhou 蘄州)‏، ۱۰۶، ۱۲۱
+- چو رو‌جی (Qu Ruji 瞿汝稷)‏، ۴۲۸
+- «چوان‌فا پو‌تی‌شین ون» (Quanfa putixin wen 勸發菩提心文)‏، ۹۳، ۴۰۶
+- چوان‌تانگ‌ون (Quantangwen 全唐文)‏، xxxi‏، ۴۰۶، نقل‌شده در ۹۴، ۹۸، ۱۰۲، ۱۰۹
+- چوان‌ژو (Quanzhou 泉州)‏، ۱۰۴، ۴۳۲
+- ملکه‌مادرِ غرب (Queen Mother of the West)‏، ۳۰۴
+- ملکهٔ ماگادا (Queen of Magadha)‏، ۳۸۶
+- ملکه شریمالا (Queen Śrīmālā)
+    - نگاه کنید به ملکه شریمالا (Śrīmālā, Queen)
+
+## R {.unnumbered}
+
+- راهولا، پسر گوتاما (Rāhula, son of Gautama)‏، ۲۸۲
+- راهولاتا (Rāhulata)‏، ۲۶۹
+- راجاگریها (محل نخستین شورای بودایی) (Rājagṛha / site of First Buddhist Council)‏، ۸۱، ۳۹۲
+- راکشَسَه‌ها (rakṣasas)‏، ۲۸۶
+- رانکِی دوریو (Rankei Dōryū)
+    - نگاه کنید به لان‌شی دائو‌لونگ (Lanxi Daolong)
+- قلمرو (realm)
+    - قلمرو آسوراها، ۳۲، ۲۸۴
+    - قلمرو جانوران، ۲۵، ۲۵۴
+    - قلمرو دارما، نگاه کنید به قلمرو دارما (dharma realm)
+    - قلمرو صورت، ۲۳، ۲۳۹
+    - قلمرو بی‌صورتی، ۲۳، ۲۳۹
+    - قلمرو ارواح گرسنه، ۲۵، ۲۵۴
+    - قلمرو رحمِ نیلوفر، ۱۴، ۱۹۶
+    - قلمرو ماده، ۱۵۸
+    - قلمرو عدم‌دوگانگی، ۱۹۶
+    - قلمرو نا‌صورت، ۲۳۹
+    - قلمرو اصل، ۱۹۶
+    - قلمرو صورتِ ناب، ۱۵۸
+    - قلمرو نسبیت، ۲۴۱
+    - قلمرو اسکاندها، ۲۲۹
+    - قلمرو چنان‌بودگی، ۱۴۱
+    - سه قلمرو، نگاه کنید به سه قلمرو (three realms)
+    - قلمرو غبارهای بی‌ارزش، ۱۵، ۲۰۵
+- «سوابق لین‌جی» (Record of Linji)‏، i‏، iii‏، vii–xv‏، xxii–xxx‏، ۵۹، ۷۹، ۸۲–۸۹، ۳۹۵
+- «شرح سفرها» (Record of Pilgrimages)‏، ۴۲، ۵۲، ۶۵، ۶۷–۶۹، ۷۱، ۷۷، ۸۶، ۹۱، ۹۶، ۱۰۱، ۱۳۳، ۲۹۱، ۳۱۲–۳۱۳، ۳۴۱–۳۴۲، ۳۵۹
+- ادوین رایشاور (Reischauer, Edwin)‏، ۶۴، ۹۱، ۹۹، ۲۰۳، ۲۹۰، ۴۳۵
+- رن‌جیان (Renjian 仁儉)‏، ۳۹۹
+- تارکِ خانه (renouncer of home)‏، ۱۲–۱۳، ۲۱–۲۲، ۲۷، ۳۲، ۱۸۸–۱۸۹، ۱۹۴، ۱۹۸، ۲۳۵، ۲۳۸، ۲۵۱، ۲۶۱، ۲۸۴، ۳۷۶
+    - نیز نگاه کنید به شرامانا (śramaṇa)
+- رن‌تیان یان‌مو (Rentian yanmu 人天眼目)‏، xxxi‏، ۸۹، ۴۰۶، نقل‌شده در ۱۴۴، ۱۴۵، ۱۴۷–۱۵۰، ۲۳۲، ۲۴۶
+- ترک (renunciation)
+    - ترکِ بزرگ، متوسط و کوچک، ۲۳۶
+    - ترکِ سه دوره، ۲۳۷
+- امپراتور رن‌زونگ (Renzong 仁宗, Emperor)‏، ۸۳
+- رینسن‌جی (Rinsen-ji 臨川寺)‏، ۱۱۲
+- «رینزای اشو زنجی گوروکو شو» (Rinzai Eshō zenji goroku shō 臨濟慧照禪師語錄鈔)
+    - نگاه کنید به «بان‌نان شو» (Bannan shō)
+- «رینزای اشو زنجی گوروکو سویاکو» (Rinzai Eshō zenji goroku soyaku 臨濟慧照禪師語錄疏瀹)‏، ۸۹، ۹۸، ۱۳۶، ۱۴۷، ۱۵۴، ۴۰۶
+- «رینزای روکو بان‌نان شو» (Rinzai roku Bannan shō 臨濟錄萬安鈔)
+    - نگاه کنید به «بان‌نان شو» (Bannan shō)
+- «رینزای روکو کاسان شو» (Rinzai roku Kassan shō 臨濟錄夾山鈔)‏، ۳۹۴
+- ردا (robe)‏، ۱۴، ۲۶–۲۷، ۵۲، ۵۴، ۷۷، ۹۴، ۱۳۸، ۱۶۲، ۱۷۲، ۱۹۴، ۱۹۹–۲۰۰، ۲۵۹، ۲۶۰، ۲۷۰، ۲۸۴، ۳۰۹، ۳۴۲–۳۴۳
+    - ردای بی‌زایشی، ۲۶، ۲۵۹
+    - ردای بودی، ۲۶، ۲۵۹
+    - ردای روشنایی، ۱۶، ۲۰۹
+    - ردای بودا، ۲۶، ۲۵۹
+    - ردای کنفوسیوسی، ۲۵۵
+    - ردای نیروانا، ۲۶، ۲۵۹
+    - ردای بی‌تمایزی، ۱۶، ۲۰۹
+    - ردای پاتریارک، ۲۶، ۲۵۹
+    - ردای ارغوانی، ۱۱۱
+    - ردا و کاسه، ۱۰۷
+    - ردای نابی، ۱۶، ۲۶، ۲۰۹، ۲۵۹
+- صندلیِ نشیمن‌طنابی (rope-bottomed chair)‏، ۳۹، ۴۴، ۱۷۷، ۳۰۶–۳۰۷، ۳۰۹، ۳۱۸
+- ریشه (root)‏، ۱۴، ۲۵، ۱۷۹، ۱۹۸، ۲۵۱، ۲۵۲، ۲۵۷
+    - ریشهٔ دارما، ۱۲۳
+    - ریشهٔ شاهِ دارما، ۲۹۸
+    - ریشهٔ کوشش، ۱۲۷
+    - ریشهٔ ایمان، ۴، ۱۲۶–۱۲۷
+    - پنج ریشهٔ معنوی، ۱۲۷
+    - ریشهٔ نیکی، ۱۷۷، ۲۵۰، ۲۸۲
+    - ریشهٔ آگاهیِ انسانی، ۳۹۵
+    - ریشهٔ نیلوفر، ۱۹، ۲۲۶
+    - ریشهٔ توجه‌آگاهی، ۱۲۷
+    - ریشهٔ پراجنا، ۱۲۷
+    - ریشهٔ سامادی، ۱۲۷
+    - شش ریشه، ۲۲۲
+- «رو فا‌جیه پین» (Ru fajie pin 入法界品)‏، ۱۹۵–۱۹۶، ۲۸۶، ۳۹۱، ۴۲۰
+- «رو لنگ‌چیه جینگ» (Ru Lengqie jing 入楞伽經)‏، ۲۷۳، ۲۸۰، ۳۹۸، ۴۰۶
+    - نیز نگاه کنید به «لنگ‌چیه جینگ» (Lengqie jing)
+- «رو‌لای ژوانگ‌یان ژی‌هوی گوانگ‌مینگ رو یی‌چیه فو‌جینگ‌جیه جینگ» (Rulai zhuangyan zhihui guangming ru yiqie fojingjie jing 如來莊嚴智慧光明入一切佛境界經)‏، ۲۷۲، ۴۲۸
+- قواعد (rules)
+    - قواعدِ دارما، ۲۰۴
+    - قواعدِ مکتب ماهیشاساکا، ۴۱۷
+    - قواعدِ رهبانی، ۶۲، ۸۰، ۹۰، ۱۱۵، ۲۶۸، ۳۲۶–۳۲۷، ۳۶۶، ۳۷۰، ۳۸۰، ۳۹۲، ۴۰۹، ۴۲۷
+    - قواعدِ فصلِ تابستان، ۴۶، ۳۲۷
+    - قواعدِ تراوادا، ۱۹۴
+- رو‌نینگ‌فو (Runingfu 汝寧府)‏، ۱۵۲
+- روپا (صورت) (rūpa / form)‏، ۲۰۹
+- روپاداتو (قلمرو صورتِ ناب) (rūpadhātu / realm of pure form)‏، ۱۵۸
+- رو‌ژو (Ruzhou 汝州)‏، ۷۸، ۱۰۳، ۳۱۸
+- ریوسن‌آن (Ryōsen-an 龍泉庵)‏، x–xii‏، xiv‏، xx–xxi‏، xxiii‏، xxvii‏، xxix
+- ریوگه‌این (Ryūge-in 龍華院)‏، ۱۱۵
+- ریوتاکو‌جی (Ryūtaku-ji 龍澤寺)‏، xiii
+
+## Ś {.unnumbered}
+
+- شابدا (صوت) (śabda / sound)‏، ۲۰۹
+- شاد ویشَیا (śaḍ viśayā)
+    - نگاه کنید به شش غبار (six dusts)
+- شادابیجنیا (ṣaḍabhijñāḥ)
+    - نگاه کنید به شش نیروی فراطبیعی (six supernatural powers)
+- سوترای سادارما‌پونداریکا (Saddharma-puṇḍarīka Sutra)
+    - نگاه کنید به سوترای نیلوفر (Lotus Sutra)
+- سوترای سادارما‌سمریتی‌اوپاستانا (Saddharma-smṛty-upasthāna Sutra)‏، ۴۲۸
+- سایچو (Saichō 最澄)‏، ۹۰، ۴۰۵
+- سایزن‌جی (Saizen-ji 西禪寺)‏، ۱۱۴
+- شاکیامونی (شاکیا) (Śākyamuni / Śākya)‏، xxv‏، ۴، ۸، ۳۱، ۶۲، ۸۱، ۹۵، ۱۱۸–۱۱۹، ۱۲۶–۱۲۷، ۱۳۱، ۱۳۵، ۱۴۱، ۱۵۹، ۱۵۸–۱۶۱، ۱۶۵، ۱۸۲، ۱۸۴، ۱۹۶، ۲۳۱، ۲۴۰، ۲۴۳، ۲۶۷، ۲۷۱، ۲۷۹، ۳۶۵، ۳۶۷، ۳۶۹، ۳۷۲، ۳۷۴، ۳۸۴، ۳۸۶–۳۸۷، ۴۰۰، ۴۰۹، ۴۱۴، ۴۱۶، ۴۲۸، ۴۳۱–۴۳۲
+    - نیز نگاه کنید به شاکیای کوچک (یانگ‌شان) (Little Śākya / Yangshan)
+- درختان سالا (śāla trees)‏، ۱۹، ۱۴۲، ۲۲۳
+- سامادی (samādhi)‏، ۱۷، ۲۳، ۱۷۰، ۱۷۵، ۱۷۹، ۱۸۲، ۲۱۴–۲۱۵، ۲۱۹، ۲۴۲، ۲۴۳، ۲۴۷
+    - ۳۸۶–۳۸۷، ۳۹۶، ۴۱۰
+    - سامادیِ آوالوکیتشوارا، ۱۵، ۲۰۴
+    - سامادیِ چانِ بی‌صورتی، ۱۸۲
+    - سامادیِ الماس، ۱۶۹
+    - سامادیِ فرونشاندنِ اصل، ۱۶۲
+    - سامادیِ فرونشاندنِ دلالت، ۱۶۲
+    - سامادیِ بازیِ شادمانهٔ شیر، ۲۰۱
+    - سامادیِ یک‌عمل، ۱۲۱
+    - سامادیِ بازی، ۲۹۷
+    - سامادیِ زایشِ پاداش‌دهنده، ۱۹۲
+    - ریشهٔ سامادی، ۱۲۷
+    - نیروی سامادیِ آفریدنِ پیکرها با اندیشه، ۲۴۳
+    - سامادیِ شورانگاما، ۴۱۰
+    - چهار گونه سامادیِ تیان‌تای، ۳۸۷
+- اقیانوسِ سامادیِ تأمل بر بودا (Samādhi-0cean of Contemplating Buddha)‏، ۳۸۷
+- سامانتابهادرا (Samantabhadra)‏، ۱۱، ۱۵، ۱۷۶، ۱۸۴–۱۸۵، ۲۰۳–۲۰۴، ۲۴۶، ۲۸۶، ۴۰۷
+    - پیکرِ ذاتِ او، ۴۰۷
+    - و کوه اِمِی، ۱۸۵، ۲۰۳
+- سامانتاموکا (فصلی از سوترای نیلوفر) (Samantamukha / chapter of Lotus Sutra)‏، ۳۸۱
+- شاماتا (śamatha)‏، ۴۰۱، ۴۲۰–۴۲۱
+- سامبوگاکایا (saṃbhogakāya)‏، ۱۶، ۱۴۹، ۱۶۰–۱۶۱، ۱۶۶–۱۶۷، ۲۱۰، ۲۲۲
+- بودای سامبوگاکایا (saṃbhogakāya buddha)‏، ۹–۱۰، ۱۶، ۱۶۰، ۱۶۶–۱۶۷، ۲۰۹
+- سانگاوارمان (کانگ سنگ‌کای) (Saṃghavarman / Kang Sengkai 康僧鎧)‏، ۴۱۸
+- سامسارا (samsara)‏، ۲۱، ۱۱۰، ۱۵۳، ۱۵۸، ۱۹۰–۱۹۱، ۲۱۹، ۲۲۸، ۲۳۱، ۲۴۹، ۳۶۸، ۳۹۵، ۴۱۱
+- سامسکریتا (مشروط) (saṃskṛta / conditioned)‏، ۲۱۲–۲۱۳
+- سامیاک‌سامبودی (روشنی‌یافتگیِ کامل) (samyaksaṃbodhi / perfect enlightenment)‏، ۱۷۱
+- سامیوکتا آگاما (Saṃyukta Āgama)‏، ۱۲۷، ۳۶۵، ۴۲۷
+- سامیوتا نیکایا (Saṃyutta Nikāya)‏، ۲۶۸، ۴۰۷، ۴۲۷
+    - نیز نگاه کنید به «زا آ‌هان جینگ» (Za ahan jing)
+- سان شنگ یوان‌رونگ گوان‌من (San sheng yuanrong guanmen 三聖圓融觀門)‏، ۲۰۴، ۴۰۷
+- سان‌فنگ (Sanfeng 三峯)‏، ۴۸، ۳۳۰
+- سانگا (sangha)‏، ۳۰، ۱۷۷، ۱۸۷، ۱۹۲، ۲۷۵–۲۷۶، ۲۷۹، ۲۸۲–۲۸۳، ۳۰۹، ۳۸۴
+- سانگاوارمان (سنگ‌چیه‌پوئولوئو) (Sanghavarman / Sengqiepoluo 僧伽婆羅)‏، ۴۰۶
+- سان‌گوئو ژی (Sanguo zhi 三國志)‏، ۳۸۹–۳۹۰، ۴۰۸
+- مکتب سان‌لون (سه رساله) (Sanlun 三論 / Three Treatise school)‏، ix‏، ۲۹۷، ۳۸۱، ۴۲۷
+- سان‌پینگ یی‌ژونگ (Sanping Yizhong 三平義忠)‏، ۲۵۷
+- سان‌شنگ هوی‌ران (Sansheng Huiran 三聖慧然)‏، ۳، ۵۱–۵۲، ۷۳–۷۴، ۷۷، ۸۲، ۸۴، ۱۰۰–۱۰۱، ۱۱۷، ۲۹۶، ۳۳۵، ۳۴۰–۳۴۱، ۳۴۳
+- سان‌شنگ یوان (Sansheng yuan 三聖院)‏، ۱۰۰
+- «سان‌یین جی» (Sanyin ji 三隠集)
+    - نگاه کنید به «هان‌شان شی» (Hanshan shi)
+- سان‌زانگ فا‌شو (Sanzang fashu 三藏法數)‏، ۲۴۳، ۴۰۷
+- سان‌زن (sanzen 參禪)‏، xix–xx‏، xxii‏، ۸۸
+- سوترای سپتاشاتیکا‌پراجنا‌پارامیتا (Saptaśatikā-prajñā-pāramitā Sutra)‏، ۱۲۱
+- شاری‌پوترا (Śāriputra)‏، ۲۰۹، ۲۱۷، ۲۴۴، ۴۰۰
+- شاریرا (بقایای مقدس) (śārira / holy relics)‏، ۲۳۵
+- سوترای ساروابودا‌ویشایاواتارا‌جنیانالوکالامکارا (Sarvabuddha-viṣayāvatāra-jñānā-lokālaṃkāra Sutra)‏، ۲۷۲، ۴۰۶
+- سارواداَرماپراوریتی‌نیردِشا (Sarvadharmapravṛtti-nirdeśa)‏، ۱۲۷، ۴۳۰
+- سارواستیوادا (Sarvāstivāda)‏، ۱۹۴، ۳۸۶، ۳۹۵، ۴۰۹
+    - آبهیدارمای سارواستیوادا، ۳۹۴
+- روث فولر ساساکی (Sasaki, Ruth Fuller)‏، iii‏، v‏، x‏، xiii–xxix
+- ساساکی شیگتسو (Sasaki Shigetsu 佐々木指月)‏، x‏، xviii
+    - نیز نگاه کنید به سوکِی‌آن (Sōkei-an)
+- ساتوری (satori 悟り)‏، xvii‏، ۲۵۶
+- دریا (sea)‏، ۵۰، ۲۸۶، ۲۹۱، ۳۳۱، ۳۳۷
+    - دریای زایش‌ومرگ، ۱۲، ۲۰، ۱۸۸–۱۸۹، ۲۳۱، ۲۶۱
+    - دریای نفس در شکمت، ۲۶، ۲۵۹
+    - دریای هیجانات آلاینده، ۲۱۴
+    - دریای سرشتِ دارما، ۲۵۸
+    - دریای بزرگ، ۳۵
+    - دریای بزرگ مردارها را نگه نمی‌دارد، ۳۳، ۲۸۶
+    - دریای بزرگِ رهایی، ۱۸۷
+    - دریای پراجنا، ۱۶۴
+    - دریای سامسارا، ۲۴۹
+    - دریای تناسخ، ۱۸۱
+- مُهر (seal)‏، ۱۴۵
+    - مُهر دارما، ۵۲، ۳۴۲
+    - مُهر تأیید، xix‏، ۱۳، ۵۲، ۱۱۴، ۱۳۰، ۱۴۵، ۱۹۴–۱۹۵، ۳۴۲
+- پاتریارک دوم (هوی‌که) (Second Patriarch / Huike 慧可)‏، ۲۸، ۲۶۴–۲۶۵
+- بیان دوم (Second Statement)‏، ۷، ۲۸، ۱۴۵، ۱۴۷–۱۴۸، ۱۵۱، ۲۰۳، ۲۲۹، ۲۶۴–۲۶۵
+- امپراتور سی‌وا (Seiwa 淸和, Emperor)‏، ۹۱
+- سرشتِ خویش (self-nature)‏، ۱۹، ۲۵، ۱۰۳، ۱۶۵، ۲۱۰، ۲۱۳، ۲۲۱، ۲۵۰، ۲۷۲، ۲۸۵، ۳۱۹، ۴۲۳، ۴۳۰
+    - سرشتِ خویشِ همهٔ دارماها، ۲۱۳
+    - تهی‌بودگیِ جهان‌شمولِ آن، ۲۱۰
+- خودشناسی (سواسیدانتا) (self-realization / svasiddhānta)‏، ۳۹۸
+- «سنگ‌بائو ژوان» (Sengbao zhuan 僧寶傳)‏، xxxi‏، ۳۴۰، ۳۶۹–۳۷۰، ۴۰۷
+    - نیز نگاه کنید به «چان‌لین سنگ‌بائو ژوان» (Chanlin sengbao zhuan)
+- سنگ‌تسان (Sengcan 僧粲)‏، ۱۰۶، ۱۵۴، ۱۸۰، ۱۸۴، ۲۶۵، ۲۷۳، ۳۷۰، ۳۷۲، ۳۹۸–۳۹۹، ۴۲۱، ۴۲۸
+- سنگ‌جیو (Sengjiu 僧就)‏، ۳۷۴
+- «سنگ‌شی لوئه» (Sengshi lue 僧史略)‏، ۱۲۸–۱۲۹، ۳۷۸، ۴۰۷
+    - نیز نگاه کنید به «دا‌سونگ سنگ‌شی لوئه» (Dasong sengshi lue)
+- سنگ‌تینگ شو‌زه (زه زانگ‌ژو) (Sengting Shouze 僧挺守賾 / Ze Zangzhu 賾藏主)‏، ۸۶، ۱۱۱، ۳۸۹
+- سنگ‌یو (Sengyou 僧祐)‏، ۳۷۳
+- سنگ‌ژائو (Sengzhao 僧肇)‏، ۱۱۸، ۱۷۸، ۱۸۶–۱۸۷، ۲۲۲، ۲۵۲، ۳۶۷، ۳۶۹، ۴۲۷، ۴۲۹
+- اندام‌های حسی (sense organs)‏، ۱۲۷–۱۳۰، ۱۵۹، ۱۶۵، ۳۷۳، ۳۹۴
+- میدان‌های حس (sense-fields)‏، ۳۱، ۲۷۶–۲۷۷
+- موجودات ذی‌شعور (sentient beings)‏، ۱۲–۱۳، ۲۷، ۱۱۸، ۱۲۳–۱۲۴، ۱۴۷، ۱۵۶، ۱۶۴، ۱۷۴–۱۷۵، ۱۸۰–۱۸۲، ۱۸۹، ۱۹۱–۱۹۲، ۲۱۰، ۲۱۲–۲۱۳، ۲۲۱، ۲۲۹–۲۳۰، ۲۴۱، ۲۴۳، ۲۶۳، ۲۶۷، ۲۷۴، ۲۷۸، ۲۸۰، ۳۰۷، ۳۱۴، ۳۶۸، ۳۷۶، ۳۸۱–۳۸۲، ۴۰۴، ۴۱۶، ۴۳۰
+    - و سرشتِ بودا، ۱۲۴
+    - با آگاهیِ کرمه‌ایِ بی‌حد، ۲۷، ۲۶۳
+- هفت بودای پیشین (Seven Buddhas of the Past)‏، ۳۷۰، ۳۷۴، ۳۹۴، ۴۱۷، ۴۲۸، ۴۳۱–۴۳۲
+- هفت مکتب (Seven Schools)
+    - نگاه کنید به پنج خاندان و هفت مکتب (Five Houses and Seven Schools)
+- پاتریارک هفتم (Seventh Patriarch)‏، ۱۰۸، ۲۵۳، ۳۹۸
+    - نیز نگاه کنید به شن‌هوی تان‌یو (Shenhui tanyu)
+- شاکو سوئِن (Shaku Sōen 釋宗演)‏، xix‏، ۹۶
+- شاکو سوکاتسو (Shaku Sōkatsu 釋宗活)‏، x‏، xix–xx
+- شان‌تسای تونگ‌زی (Shancai Tongzi 善財童子)
+    - نگاه کنید به سودانا (شان‌تسای تونگ‌زی) (Sudhana / Shancai Tongzi )
+- شان‌دائو (Shandao 善道)‏، ۱۰۰، ۱۳۸، ۳۸۶
+- شان‌دونگ (Shandong 山東)‏، ۶۴–۶۵، ۹۰، ۹۲، ۹۹، ۱۰۳، ۱۲۸، ۳۴۱
+- «شانگ‌تسای یو‌لو» (Shangcai yulu 上蔡語錄)‏، ۱۰۹، ۴۰۷
+- شانگ‌تانگ دوی‌جی (Shangtang duiji 上堂對機)‏، ۴۰۲
+- شان‌هوی دا‌شی (Shanhui Dashi 善慧大士)
+    - نگاه کنید به فو دا‌شی (Fu Dashi)
+- «شان‌هوی دا‌شی لو» (Shanhui Dashi lu 善慧大士錄)‏، ۱۴۲، ۳۸۵، ۴۰۷
+- شان‌شان (Shanshan 杉山)‏، ۱۷۶
+- شان‌شی (Shanxi 山西)‏، ۹۳، ۹۹، ۱۰۲، ۱۰۴، ۱۱۲، ۱۵۲، ۱۸۴، ۲۰۳، ۳۸۶
+- شائو یائو‌فو (شائو یونگ) (Shao Yaofu 邵堯夫 / Shao Yong 邵雍)‏، ۳۰۲، ۳۱۵
+- شائو‌لین سی (Shaolin si 少林寺)‏، ۲۶۴، ۴۱۹
+- شائو‌شی لیو‌من (Shaoshi liumen 少室六門)‏، ۴۱۹–۴۲۰
+- شائو‌ژو (Shaozhou 韶州)‏، ۸۰–۸۱، ۹۷، ۱۰۸–۱۰۹
+- «شه دا‌شنگ لون شی» (She dasheng lun shi 攝大乘論釋)‏، ۲۴۹، ۴۰۸
+- شن تائو (Shen Tao 沈濤)‏، ۳۶۹
+- «شنگ‌مان جینگ» (Shengman jing 勝鬘經)‏، ۲۴۹، ۳۸۵، ۴۰۸
+- شنگ‌ین (Sheng-yen)‏، ۴۲۰–۴۲۱، ۴۳۵
+- شن‌هوی تان‌یو (Shenhui tanyu 神會壇語)‏، ۸۱، ۴۰۳، ۴۰۸
+    - نیز نگاه کنید به نان‌یانگ هه‌شانگ دون‌جیائو جیه‌توئو چان‌من ژی‌لیائو‌شینگ تان‌یو (Nanyang heshang dunjiao jietuo chanmen zhiliaoxing tanyu)
+- «شن‌هوی یو‌لو» (Shenhui yulu 神會語録)‏، ۴۰۳، ۴۰۸
+    - نیز نگاه کنید به «نان‌یانگ هه‌شانگ ون‌دا زا‌ژنگ یی» (Nanyang heshang wenda zazheng yi)
+- «شن‌لی چان‌شی یو‌لو» (Shenli Chanshi yulu 神力禪師語錄)‏، ۲۷۷، ۴۰۸
+- شن‌شینگ (Shenxing 神行)‏، ۱۰۹، ۳۶۶
+- شن‌شیو (Shenxiu 神秀)‏، ۸۰، ۱۰۶–۱۰۸، ۱۲۱، ۲۱۴–۲۱۵، ۲۴۰، ۳۴۴، ۳۷۲، ۳۷۴، ۳۷۷، ۳۸۷، ۳۹۵–۳۹۸، ۴۰۰
+- امپراتور شی جینگ‌تانگ (Shi Jingtang 石敬瑭, Emperor)‏، ۳۹۴
+- شی نای‌آن (Shi Nai’an 施耐庵)‏، ۴۱۱
+- شی‌ده (Shide 拾得)‏، ۳۸۹
+    - نیز نگاه کنید به فنگ‌گان (Fenggan) و هان‌شان (Hanshan)
+- «شی‌اِر‌من لون» (Shiermen lun 十二門論)‏، ۳۷۸
+- شی‌گونگ هوی‌زانگ (Shigong Huizang 石鞏慧藏)‏، ۲۶، ۲۵۴–۲۵۹
+- شی‌گونگ شین (Shigong Xin 石鞏新)‏، ۳۳۶
+- شی‌جی (Shiji 史記)‏، ۱۲۱، ۲۴۸، ۲۸۳، ۳۸۹، ۴۰۸، ۴۱۵، ۴۲۶
+- «شی‌جیان چی‌گو لوئه» (Shijian qigu lue 釋鑑稽古略)
+    - نگاه کنید به «شی‌شی چی‌گو لوئه» (Shishi qigu lue)
+- شی‌جیا‌ژوانگ (Shijiazhuang 石家莊)‏، ۹۶، ۱۲۸
+- «شی‌من بیان‌هوئو لون» (Shimen bianhuo lun 十門辯惑論)‏، ۱۶۱، ۴۰۹
+- شی‌من ون‌زی چان (Shimen wenzi chan 石門文字禪)‏، ۹۴، ۴۰۹
+- شین‌چی کا‌کو‌شین (Shinchi Kakushin 心地覺心)‏، ۸۸، ۹۷، ۱۱۲–۱۱۳، ۳۸۰، ۴۱۹
+- شینگون (Shingon 眞言)‏، ۹۱، ۱۱۳، ۱۳۵، ۳۹۲
+- «شی‌شی چی‌گو لوئه» (Shishi qigu lue 釋氏稽古略)‏، ۹۵، ۴۰۸–۴۰۹
+- شی‌شی شان‌دائو (شی‌شی شینگ‌ژه) (Shishi Shandao 石室善道 / Shishi Xingzhe 石室行者)‏، ۱۰۰، ۱۳۸
+- شی‌شوانگ چو‌یوان (Shishuang Chuyuan 石霜楚圓)‏، ۷۸، ۸۵، ۱۰۴–۱۰۵، ۱۱۰، ۳۸۳
+- شی‌شوئو شین‌یو (Shishuo xinyu 世說新語)‏، ۲۹۲، ۴۰۹
+- «شی‌سی‌که سونگ» (Shisike song 十四科頌)‏، ۲۱۴، ۳۶۷، ۴۰۹
+- «شی‌سونگ لو» (Shisong lü 十誦律)‏، ۲۷۴، ۴۰۹
+- «شی‌تو هه‌شانگ کائو‌آن گه» (Shitou heshang caoan ge 石頭和尚草庵歌)
+    - نگاه کنید به «کائو‌آن گه» (Caoan ge)
+- شی‌تو شی‌چیان (Shitou Xiqian 石頭希遷)‏، ۱۲۵، ۱۴۱، ۲۱۹، ۲۵۵، ۲۶۶، ۲۹۸، ۳۳۰، ۳۶۹
+- «شی‌یی‌میان گوان‌یین شن‌ژو جینگ» (Shiyimian Guanyin shenzhou jing 十一面觀音神呪經)‏، ۳۰۷، ۳۸۴، ۴۰۹–۴۱۰
+- شی‌زی شوئه‌مای چوان (Shizi xuemai chuan 師資血脈傳)
+    - نگاه کنید به «لیدای فابائو جی» (Lidai fabao ji)
+- «شوبوگنزو» (Shōbōgenzō 正法眼藏)‏، ۱۱۳، ۱۴۰، ۴۱۰
+- شوکون (Shōkun 聖薫)‏، ۳۸۰
+- شاهدخت شو‌آن (Shouan 壽安, Princess)‏، ۷۰
+- شو‌جیان (Shoujian 守堅)‏، ۴۲۶
+- «شو‌لنگ‌یان‌یان جینگ» (Shouleng’yanyan jing 首楞嚴經)‏، ۱۶۵، ۳۷۳، ۴۱۰، ۴۱۳
+- شو‌اون‌آن (Shōun-an 祥雲庵)‏، ۸۸، ۱۱۴
+- «شو‌شان نیان هه‌شانگ یو‌لو» (Shoushan Nian Heshang yulu 首山念和尚語錄)‏، ۱۳۴، ۴۱۱
+    - نیز نگاه کنید به «شو‌شان شنگ‌نیان یو‌لو» (Shoushan Shengnian yulu)
+- شو‌شان شنگ‌نیان (Shoushan Shengnian 首山省念)‏، ۷۸، ۸۵، ۱۰۳–۱۰۴، ۱۱۰، ۱۳۴، ۳۷۱
+- «شو‌شان شنگ‌نیان یو‌لو» (Shoushan Shengnian yulu 首山省念語錄)‏، ۳۱۹، ۴۱۱
+- «شو‌شان یو‌لو» (Shoushan yulu 首山語錄)‏، ۱۳۴، ۲۸۹، ۴۱۱
+    - نیز نگاه کنید به «شو‌شان شنگ‌نیان یو‌لو» (Shoushan Shengnian yulu)
+- «شوی‌هو ژوان» (Shuihu zhuan 水滸傳)‏، ۱۳۸، ۲۹۴، ۴۱۱
+- شون‌ژن (Shunzhen 順貞)‏، ۳۸۴
+- «شوریو شینگی» (Shuryō shingi 衆寮淸規)‏، ۳۸۰
+- «سی جیائو یی» (Si jiao yi 四教義)‏، ۱۶۹، ۲۶۹، ۴۱۱–۴۱۲، ۴۱۴
+- سی نیان‌چو (Si nianchu 四念處)‏، ۲۲۲، ۴۱۱–۴۱۲
+- «سی‌فن لو» (Sifen lü 四分律)‏، ۴۱۷
+- «سی‌جیا یو‌لو» (Sijia yulu 四家語錄)‏، xxxi‏، ۸۳، ۸۷، ۱۱۰، ۴۰۰، ۴۱۲، نقل‌شده در ۱۶۲، ۳۰۷، ۳۳۶، ۳۶۶
+- سی‌کونگ‌شان بن‌جینگ (Sikongshan Benjing 司空山本淨)‏، ۱۱۸، ۲۱۸
+- شیکشاناندا (شی‌چانان‌توئو) (Śikṣānanda / Shicha’nantuo 實叉難陀, 652–710)‏، ۱۳۰، ۱۹۵، ۳۷۴، ۳۷۷، ۳۹۱، ۳۹۸
+- شیلا (احکام اخلاقی) (śīla / moral precepts)‏، ۲۱۱
+- شیلابهادرا (Sīlabhadra 尸羅抜陀提)‏، ۳۷۱
+- مراقبهٔ روشن‌گریِ خاموش (silent-illumination meditation)‏، ۱۱۱
+- سی‌ما بیائو (Sima Biao 司馬彪)‏، ۳۹۰
+- سی‌ما گوانگ (Sima Guang 司馬光)‏، ۴۱۴، ۴۳۰
+- سی‌ما چیان (Sima Qian 司馬遷)‏، ۳۸۹، ۴۰۸
+- بودیساتوا سیمهاماتی (Simhaṃati Bodhisattva)‏، ۲۱۳
+- ذهنِ یگانه (Single Mind)‏، ۲۶۹
+- «سی‌شی‌اِر ژانگ جینگ» (Sishi’er zhang jing 四十二章經)‏، ۱۸۸، ۳۸۸، ۴۱۲
+- پارچهٔ نشستن (sitting cloth)‏، ۳۹، ۳۰۵
+- سکوی نشستن (sitting platform)‏، ۴۵، ۳۲۲
+- شش نوبتِ نیایشِ روزانه (six daily times of worship)‏، ۲۹، ۲۶۸–۲۷۰
+- شش غبار (six dusts)‏، ۱۶، ۲۰۸–۲۰۹
+- شش گاتی (six gati)‏، ۲۱۱
+    - نیز نگاه کنید به گاتی (gati)
+- شش متعلَّقِ شناخت (six objects of cognition)
+    - نگاه کنید به شش غبار (six dusts)
+- شش متعلَّقِ ادراک حسی (گونا) (six objects of sensory perception / guṇas)‏، ۱۶۵
+- شش پارامیتا (کمال) (six pāramitās / perfections)‏، ۱۷، ۲۸، ۱۷۹، ۲۰۲، ۲۱۰–۲۱۲، ۲۶۷، ۲۷۰، ۳۷۸
+- شش راهِ هستی (six paths of existence)
+    - نگاه کنید به گاتی (gati) و راه‌های هستی (paths of existence)
+- شش اندام حسی (ایندریا، مولا) (six sense organs / indriya, mūla)‏، ۱۵۹، ۱۶۵
+- شش نیروی فراطبیعی (six supernatural powers)
+    - نگاه کنید به نیروها (powers)
+- شانزده تأمل برای زایش در سرزمین پاک (sixteen contemplations for rebirth in the Pure Land)‏، ۳۸۷
+- پاتریارک ششم (Sixth Patriarch)‏، ix‏، xxiii‏، ۸۰–۸۱، ۹۷، ۱۰۷، ۱۰۹، ۱۱۸، ۱۳۶، ۱۳۸–۱۳۹، ۱۴۹، ۱۵۴، ۱۶۳، ۱۷۵، ۱۸۱–۱۸۲، ۱۹۵، ۲۰۰، ۲۱۴–۲۱۵، ۲۱۸–۲۱۹، ۲۲۲–۲۲۳، ۲۲۹، ۲۴۰، ۲۸۵–۲۸۸، ۳۳۸، ۳۹۳، ۳۹۸–۴۰۰، ۴۰۳، ۴۰۵، ۴۲۱–۴۲۲، ۴۲۸، ۴۳۳، ۴۳۵–۴۳۶
+    - نیز نگاه کنید به هوی‌ننگ (Huineng)
+- اسکاندها (skandas)‏، ۲۷۶
+- وسایلِ ماهرانه (skillful means)
+    - نگاه کنید به وسایل مصلحت‌آمیز (وسایل ماهرانه) (expedient means / skillful means) و اوپایا (upāya)
+- گری اسنایدر (Snyder, Gary)‏، xi‏، xv‏، xxi–xxii‏، xxix
+- سوکِی‌آن (Sōkei-an 曹谿庵)‏، x‏، xiv‏، xviii–xxii‏، xxix
+- «سونگ گائو‌سنگ ژوان» (Song gaoseng zhuan 宋高僧傳)‏، xxxi‏، ۶۴–۶۵، ۶۹، ۷۳، ۷۸، ۸۱، ۳۸۵، ۴۱۲، نقل‌شده در ۹۷، ۱۲۸، ۱۴۵–۱۴۶، ۲۵۵–۲۵۶، ۳۳۳، ۳۳۷، ۳۷۸، ۳۸۳
+- سونگ جیانگ (Song Jiang 宋江)‏، ۴۱۱
+- سرود روشنگری (Song of Enlightenment)‏، ۱۱۸، ۱۵۹، ۲۰۰، ۲۱۷، ۲۴۲، ۲۷۷، ۲۸۲، ۴۱۳، ۴۲۸
+    - نیز نگاه کنید به «ژنگ‌دائو گه» (Zhengdao ge)
+- سونگ چی (Song Qi 宋祁)‏، ۳۹۴، ۴۲۰
+- دبلیو. ای. سوتهیل (Soothill, W. E.)‏، ۲۷۱، ۳۸۱، ۴۳۵
+- مکتب سوتو (Sōtō 曹洞 school)‏، ۸۹، ۹۹، ۱۱۴، ۱۳۷، ۱۴۰، ۳۶۷، ۳۶۹، ۴۱۰
+- «سو‌شن جی» (Soushen ji 搜神記)‏، ۲۰۵، ۴۱۳
+- سوترای نیروانای جنوبی (Southern Nirvana Sutra)‏، ۲۰۸، ۲۳۳، ۲۸۶، ۴۰۴
+    - نیز نگاه کنید به «دا بان‌نیه‌پان جینگ» (متنِ هوی‌یان و هوی‌گوان) (the Da banniepan jing / Huiyan and Huiguan text)
+- مکتب جنوبیِ چان (Southern 南 school of Chan)‏، ۸۰، ۱۰۷–۱۰۸، ۲۱۵، ۲۵۲، ۳۷۹، ۳۸۹، ۴۰۳، ۴۰۵، ۴۱۹
+- سونگِ جنوبی (Southern Song)‏، ۸۵، ۹۶، ۲۹۴
+- ام. سوآمیه (Soymié, M.)‏، ۲۳۳، ۴۳۵
+- شرامانا (śramaṇa)‏، ۱۲۷، ۱۸۸–۱۸۹، ۲۵۷، ۲۷۹
+- شراواکا (śrāvaka)‏، ۱۲۲–۱۲۳، ۲۱۴، ۲۵۰، ۲۷۴، ۲۸۰، ۳۷۶، ۳۸۱، ۴۱۱
+- شراوَستی (Śrāvastī)‏، ۱۷۵، ۲۶۶
+- ملکه شریمالا (Śrīmālā, Queen)‏، ۲۴۹، ۳۸۵، ۴۰۸
+- سوترای شریمالادِوی‌سیمهانادا (Śrīmālādevĩ-simhanāda Sutra)‏، ۴۰۸
+- ایزابل استرلینگ (Stirling, Isabel)‏، xv‏، xxx‏، ۴۳۵
+- آگاهیِ مخزن (آلایا‌ویجنیانا) (storehouse-consciousness / ālaya-vijñāna)‏، ۲۶۳، ۳۷۱، ۳۹۵، ۴۱۰، ۴۲۶
+- سو دونگ‌پو (Su Dongpo 蘇東坡)‏، ۲۴۲
+- شوبهاکاراسیمها (شان‌ووی) (Śubhākarasiṃha / Shanwuwei 善無畏)‏، ۳۷۴
+- سوبهوتی (Subhūti)‏، ۱۹۲، ۱۹۵، ۲۲۴–۲۲۵، ۳۹۳
+- ذهنِ ذهنی (ذهنِ فاعلِ شناسا) (subjective mind)‏، ۱۹، ۲۱، ۲۲۲–۲۲۳، ۲۳۴
+- چنان‌بودگی (suchness)‏، ۱۳، ۱۴۱، ۱۴۹، ۱۶۲، ۱۸۶، ۱۹۲–۱۹۳، ۲۲۹، ۲۴۹، ۲۷۶، ۳۶۹
+    - نیز نگاه کنید به بوتاتاتاتا (bhūtatathatā)‏، تاتاتا (tathatā) و واقعیتِ تجزیه‌ناپذیر (بوتاتاتاتا) (undivided reality / bhūtatathatā)
+- بیکوی سودارشانا (شان‌شیان بی‌چیو) (Sudarśana bhikku / Shanxian biqiu 善現比丘)‏، ۲۰۹
+- روشنی‌یافتگیِ ناگهانی (sudden enlightenment)‏، ۸۰، ۱۰۷، ۲۱۵، ۲۴۹، ۳۷۷، ۴۰۰، ۴۱۹، ۴۲۵، ۴۳۱
+- بودیساتوا شودادیموکتی (Śuddhādhimukti, Bodhisattva)‏، ۲۱۳
+- سودانا (شان‌تسای تونگ‌زی) (Sudhana / Shancai Tongzi 善財童子)‏، ۳۲، ۱۹۶، ۲۰۹، ۲۸۵–۲۸۶، ۳۹۱
+- دودمان سویی (Sui 隋 dynasty)‏، ix‏، ۶۱، ۱۷۸، ۳۱۵، ۳۷۱–۳۷۲، ۳۹۴، ۴۲۳
+- سوی‌چو‌تانگ شو‌مو (Suichutang shumu 遂初堂書目)‏، ۴۱۲
+- سوترای سوکهاواتی‌ویوها (Sukhāvatī-vyūha Sutra)‏، ۴۱۸
+- سون جوئه (Sun Jue 孫覺)‏، ۴۲۲–۴۲۳
+- سون ووکونگ (میمون) (Sun Wukong 孫悟空 / Monkey)‏، ۴۲۱
+- بیکوی سوناکشاترا (بیکوی ایچانتیکا) (Sunakṣātra bhikku / icchantika bhikku)‏، ۳۲، ۲۸۲
+- دانشِ فراطبیعی (آشراواکشایا‌جنیانا) (supernatural knowledge / āśravaksaya-jñāna)‏، ۲۲۵
+- نیروهای فراطبیعی (supernatural powers)‏، ۲۰، ۳۵، ۲۰۲، ۲۲۸، ۲۹۱
+    - نیروهای فراطبیعیِ بودیساتوا، ۴۰۹
+    - کارکردِ شگرفِ آن‌ها، ۳۵، ۲۹۱
+- دانشِ برین (پارینیشپانا) (supreme knowledge / pariniṣpanna)‏، ۳۹۸
+- سامادیِ شورانگاما (Śūraṅgama samādhi)‏، ۴۱۰
+- سوترای شورانگاما (Śūraṅgama Sutra)‏، ۱۶۵، ۱۷۵، ۲۸۲، ۳۲۸، ۳۳۸، ۴۱۰، ۴۱۳
+- سوترای روشنگری کامل (Sutra of Perfect Enlightenment)‏، ۱۲۱، ۱۷۰، ۱۹۱، ۲۱۴، ۲۴۰، ۲۴۵، ۲۵۳، ۲۷۷، ۲۸۰، ۲۸۷، ۲۹۱، ۴۱۳، ۴۲۵
+    - نیز نگاه کنید به «یوان‌جوئه جینگ» (Yuanjue jing)
+- سوترای سووارنا‌پرابهاسا (Suvarṇa-prabhāsa Sutra)‏، ۳۹۴
+- سو‌شی (Suxi 蘇溪)‏، ۲۹۲، ۴۰۲
+- «سو‌شی هه‌شانگ مو‌هو گه» (Suxi heshang muhu ge 蘇溪和尚牧護歌)
+    - نگاه کنید به «مو‌هو گه» (Muhu ge)
+- امپراتور سو‌زونگ (Suzong 肅宗, Emperor)‏، ۱۰۸، ۲۶۳
+- بئاتریس لین سوزوکی (Suzuki, Beatrice Lane)‏، xvii
+- سوزوکی تیتارو (دی. تی. سوزوکی) (Suzuki Teitarō / D. T. Suzuki 鈴木貞太郎)‏، viii‏، xvii–xviii‏، ۴۳۵
+- شمشیرِ خرد (sword of wisdom)‏، ۱۸، ۲۱۹، ۲۷۹–۲۸۰، ۳۰۲
+
+## T {.unnumbered}
+
+- تای‌گونگ جیا‌جیائو (Taigong jiajiao 太公家教)‏، ۳۲۸، ۴۱۳
+- تای‌میتسو (Taimitsu 台密)‏، ۹۱
+    - نیز نگاه کنید به بودیسمِ نهان (esoteric Buddhism)
+- تای‌پینگ گوانگ‌جی (Taiping guangji 太平廣記)‏، ۹۸، ۴۱۳
+- تای‌پینگ‌شینگ‌گوئو چان‌یوان (Taipingxingguo chanyuan 太平興國禪院)‏، ۱۱۰
+- «تایشو شینشو دایزوکیو» (Taishō shinshū daizōkyō 大正新修大藏經)‏، xii‏، xxxi‏، ۱۹۰، ۱۹۸، ۲۶۷، ۲۸۳ ۳۶۷، ۳۹۵، ۴۱۳
+- تای‌یوان (Taiyuan 太原)‏، ۱۰۴، ۱۹۷
+- استاد تای‌یوان فو، پیر (Taiyuan Fu, 太原孚, Elder)‏، ۱۴۵
+- تای‌زی یوان (Taizi yuan 太子院)‏، ۱۰۴
+- امپراتور تای‌زونگ (Taizong 太宗, Emperor)‏، ۱۰۶، ۳۹۳، ۴۱۲
+- تاکاکوسو جونجیرو (Takakusu Junjirō 高楠順次郎)‏، ۴۱۳
+- درختان تالا (tāla trees)‏، ۲۷۹
+- «تانگ گائو‌سنگ ژوان» (Tang gaoseng zhuan 唐高僧傳)
+    - نگاه کنید به «شو گائو‌سنگ ژوان» (Xu gaoseng zhuan)
+- «تانگ شو» (Tang shu 唐書)
+    - نگاه کنید به «جیو تانگ شو» (Jiu Tang shu)
+- تان‌گوئو (Tanguo 曇果)‏، ۱۳۰، ۴۲۹
+- تان‌لین (Tanlin 曇林)‏، ۱۰۵
+- تان‌لوان (Tanluan 曇鸞)‏، ۱۹۲، ۴۱۵
+- تان‌چیان (Tanqian 曇遷)‏، ۱۱۸
+- تان‌تو دا‌یو (Tantou Dayu 灘頭大愚)
+    - نگاه کنید به دا‌یو (Dayu)
+- تان‌شوان‌جی (Tanxuanji 探玄記)
+    - نگاه کنید به هوا‌یان جینگ تان‌شوان‌جی (Huayan jing tanxuanji)
+- تان‌ژو (Tanzhou 潭州)‏، ۶۸، ۹۵، ۹۷، ۱۰۴–۱۰۵، ۱۳۸، ۳۰۱، ۳۱۹
+- «تان‌ژو لونگ‌یا‌شان دون چان‌شی سونگ» (Tanzhou Longyashan Dun Chanshi song 潭州龍牙山遁禪師頌)‏، ۱۰۰، ۴۱۳
+- تائو زونگ‌یی (Tao Zongyi 陶宗儀)‏، ۳۷۲
+- آیین دائو (Taoism)‏، ۶۳، ۸۲، ۱۰۶، ۱۰۸، ۱۳۰، ۱۳۷، ۱۴۸–۱۴۹، ۱۵۴، ۱۷۱، ۱۷۶، ۲۰۹، ۲۳۰، ۲۶۴، ۳۰۴، ۳۳۲، ۳۷۶، ۴۰۶، ۴۰۹، ۴۱۲، ۴۳۰
+- تاتاگاتا (Tathāgata)‏، ۱۹، ۱۲۶–۱۲۷، ۱۳۰، ۱۴۱، ۱۶۹، ۱۷۰–۱۷۱، ۱۸۱، ۱۹۰، ۲۰۸، ۲۱۴، ۲۲۱، ۲۲۴، ۲۲۵، ۲۷۶
+    - نشانه‌های بدنیِ او، ۱۹، ۲۲۴
+    - تاتاگاتا ماهابی‌جنیاجنیانابی‌بو، ۲۷۱
+    - سرشتِ تاتاگاتا، ۲۸۰
+    - زهدانِ او، ۱۵۹، ۲۴۹
+- تاتاگاتاگاربا (tathāgatagarbha)‏، ۲۴۹، ۳۳۸، ۳۶۷، ۳۷۰–۳۷۱، ۳۹۵، ۴۰۸، ۴۱۰، ۴۳۰
+- تاتاتا (tathatā)‏، ۱۲۷، ۳۶۹
+    - نیز نگاه کنید به چنان‌بودگی (suchness)
+- چای (tea)‏، ۴۸–۴۹، ۱۸۵، ۳۳۱، ۳۳۳–۳۳۴، ۳۹۴
+    - فواید آن، ۳۹۴
+- ده منزلگاه، ده کنش، ده هدف، ده مرتبه (ten abodes, ten actions, ten goals, ten stages)
+    - نگاه کنید به پنجاه‌ودو مرتبهٔ روشنی‌یافتگی، تیان‌تای (fifty-two stages of enlightenment, Tiantai)
+- ده دروازهٔ مراقبه بر شمولِ جهان‌گستر (ten gates of meditation on universal inclusion)‏، ۳۹۰
+- ده روشِ تأمل، تیان‌تای (Ten Methods of Contemplation, Tiantai)‏، ۳۸۷، ۴۱۱، ۴۱۴
+- ده دروازهٔ رازآمیز، هوایان (ten mystic gates, Huayan)‏، ۳۹۰
+- ده تصویرِ گاوچرانی (Ten Oxherding Pictures)‏، ۳۰۳
+- ده پارامیتا (ten pāramitās)‏، ۲۹، ۲۱۱–۲۱۲، ۲۷۲
+- ده آموزهٔ ژرف، هوایان (Ten Profound Doctrines, Huayan)‏، ۱۴۹
+- ده مرتبهٔ عملِ بودیساتوا (ten stages of bodhisattva practice)‏، ۱۶۸–۱۶۹، ۳۹۴
+- ده دولتِ دورهٔ پنج دودمان (Ten States of the Five Dynasty period)‏، ۶۳
+- مکتب تندای، ژاپن (Tendai 天台 school, Japanese)‏، ۶۴، ۹۰–۹۱، ۹۹، ۱۱۴، ۱۶۹، ۳۶۷، ۳۹۲، ۴۰۳–۴۰۵
+    - شیوه‌های مراقبهٔ تندای، ۹۰
+    - سکوی تشرّفِ تندای، ۹۰
+    - زاسوی تندای، ۹۱
+    - نیز نگاه کنید به تای‌میتسو (Taimitsu) و مکتب تیان‌تای (Tiantai school)
+- تنگ‌تنگ (Tengteng 騰騰)‏، ۲۶۲، ۳۹۹
+- «تنگ‌تنگ هه‌شانگ لیائو‌یوان گه» (Tengteng Heshang Liaoyuan ge 騰騰和尚了元歌)
+    - نگاه کنید به «لیائو‌یوان گه» (Liaoyuan ge)
+- «تنزو کیوکون» (Tenzō kyōkun 典座敎訓)‏، ۸۸، ۳۸۰، ۴۱۴
+- مارِ پوزه‌لاک‌پشتی (terrapin-nosed snake)‏، ۲۹۳
+- تِرا (پیر) (thera / elder)‏، ۱۰۲
+- بودیسم تراوادا (Theravada Buddhism)‏، xvi–xvii‏، ۲۳۵، ۴۱۷
+- پاتریارک سوم (Third Patriarch)‏، ۱۰۶، ۱۵۴، ۱۸۰، ۲۷۳، ۳۷۰، ۴۲۱
+- کرسیِ سوم (third seat)‏، ۴۹، ۳۳۳–۳۳۴
+- بیان سوم (Third Statement)‏، ۷، ۲۸، ۱۴۸، ۲۶۴–۲۶۵
+- سی‌ودو نشانهٔ فرخندهٔ بدنیِ بودا (thirty-two auspicious bodily marks of a buddha)‏، ۱۹، ۲۲۴، ۲۴۳، ۲۶۷، ۳۸۷
+- پیکرِ آفریدهٔ اندیشه (thought-created body)‏، ۲۴۲–۲۴۳
+- لحظهٔ اندیشه (کشانا) (thought-instant, thought-moment / kṣana)‏، ۱۴، ۱۵۶، ۱۹۰، ۲۰۰، ۴۰۲
+- هزار چشمِ وجودِ سرشار از شفقت (thousand eyes of the Great Compassionate One)‏، ۴، ۱۲۸، ۲۲۶
+- سه پیکر (three bodies)
+    - نگاه کنید به پیکرِ سه‌گانه (سه پیکر) (threefold body / three bodies) و تریکایا (trikāya)
+- سه دسته شاگرد (three categories of student)‏، ۲۵، ۲۵۱
+- سه درجهٔ ذهن (ذهنِ ورود، ذهنِ استقرار، ذهنِ کمال‌یافته) (three degrees of mind / entering mind, abiding mind, completed mind)‏، ۱۶۸
+- سه اساس (حالت) (Three Essential / States)‏، ۷، ۱۴۴–۱۴۵، ۱۴۸–۱۵۰
+- سه چشم (three eyes)‏، ۲۰۹
+    - چشم دارما، چشم دانش و چشم پراجنا، ۲۰۹
+- سه بنیاد (Three Fundamentals)‏، ۵۴
+    - نیز نگاه کنید به سه اساس (حالت) (Three Essential / States)
+- سه دوزخ (three hells)‏، ۲۰، ۲۲۸، ۲۳۰–۲۳۱
+- سه وجودِ مقدس (مانجوشری، سامانتابهادرا و آوالوکیتشوارا، یا بودا وایروچانا، مانجوشری و سامانتابهادرا) (three holy ones / Mañjuśrī, Samantabhadra, and Avalokiteśvara; Vairocana Buddha, Mañjuśrī, and Samantabhadra)‏، ۲۰۴، ۴۰۷
+- سه کرمه (three karmas)‏، ۱۸، ۲۱۸
+- دورهٔ سه پادشاهی (Three Kingdoms era)‏، ۶۰، ۱۵۷
+- سه کوه (Three Mountains)‏، ۴۹، ۳۳۲–۳۳۳
+- سه کوه اسطوره‌ای (three mythical mountains)‏، ۳۳۲
+- سه قلمرو (three realms)‏، ۸، ۹، ۱۳، ۱۴، ۱۶، ۲۰، ۲۳، ۲۷، ۹۰، ۱۵۸–۱۵۹، ۱۶۳، ۱۷۵، ۱۸۱، ۱۹۲، ۱۹۷، ۲۰۲، ۲۰۷، ۲۰۸، ۲۲۸–۲۳۰، ۲۳۸–۲۴۰، ۲۴۲، ۲۴۹، ۲۵۳، ۲۶۰، ۲۸۳، ۳۴۱
+    - نیز نگاه کنید به تریلوکا (triloka)
+- سه بیان (Three Statements)‏، ۱۳۴، ۱۴۴–۱۴۵، ۱۴۸–۱۴۹، ۲۶۵
+- سه دژ (three strongholds)‏، ۶۳
+- سه سوترای بوداها و نیاکان (Three Sutras of the Buddhas and Ancestors)‏، ۳۸۸
+- سه حقیقت (تهی‌بودگی، هستیِ قراردادی و راه میانه) (three truths / emptiness, consensual existence, and the Middle Way)‏، ۴۱۱
+- سه مرکب (Three Vehicles)‏، ۴، ۱۹، ۳۱–۳۲، ۳۷، ۱۲۲، ۲۲۲، ۲۸۰–۲۸۱، ۲۸۳، ۲۸۵–۲۸۶، ۲۹۹–۳۰۰، ۳۷۶، ۳۸۰–۳۸۱، ۴۱۱
+- پیکرِ سه‌گانه (سه پیکر) (threefold body / three bodies)‏، ۹، ۱۹، ۱۶۰–۱۶۲، ۱۶۸، ۲۱۰، ۲۲۲، ۴۰۹
+- وابستگیِ سه‌گانه (threefold dependency)‏، ۹، ۱۶۲، ۲۰۹
+- تیان‌نینگ وان‌شو سی (Tianning Wanshou si 天寧萬壽寺)‏، ۱۱۱، ۳۶۹
+- «تیان‌پین میائو‌فا لیان‌هوا جینگ» (Tianpin miaofa lianhua jing 添品妙法蓮華經)‏، ۳۸۱
+- «تیان‌شنگ گوانگ‌دنگ لو» (Tiansheng guangdeng lu 天聖廣燈錄)‏، xxxi‏، ۶۴، ۷۴، ۸۲–۸۴، ۳۸۶، ۴۱۴، ۴۱۷، ۴۳۱، نقل‌شده در ۱۰۰، ۱۰۲، ۱۱۰، ۱۲۸، ۱۲۹، ۱۳۴، ۱۴۴، ۱۴۷، ۱۴۸، ۱۵۰، ۱۵۳، ۱۹۰، ۲۰۶، ۲۴۵، ۲۵۷، ۲۶۴، ۲۸۰، ۳۰۵، ۳۰۶، ۳۳۶، ۳۴۰
+- مکتب تیان‌تای (Tiantai 天台 school)‏، ix‏، ۶۱–۶۲، ۱۱۴، ۱۵۹، ۱۶۹–۱۶۹، ۱۹۳، ۲۲۲، ۲۵۰، ۲۶۹، ۲۸۰، ۲۸۵–۲۸۶، ۳۷۰، ۳۷۲-۳۷۳، ۳۸۱، ۳۸۷، ۴۰۱–۴۰۲، ۴۱۱–۴۱۲، ۴۱۴، ۴۲۱، ۴۳۱
+    - تیان‌تایِ دودمان مینگ، ۴۳۰
+    - چهار آموزهٔ تیان‌تای، ۲۶۹، ۴۱۲، ۴۱۴
+    - مراقبهٔ تیان‌تای، ۱۰۳، ۲۴۸، ۴۲۱
+    - نیز نگاه کنید به مکتب تندای، ژاپن (Tendai school, Japanese)
+- «تیان‌تای سی جیائو یی» (Tiantai si jiao yi 天台四教儀)‏، ۲۶۹، ۴۱۴
+- تیان‌یی یی‌هوای (Tianyi Yihuai 天衣義懷)‏، ۱۲۷
+- تبت (Tibet)‏، ۶۳
+- «تی‌پو‌دا‌دوئو پین» (Tipodaduo pin 提婆達多品)‏، ۲۰۹، ۲۷۰
+- تودای‌جی (Tōdai-ji 東大寺)‏، ۹۰، ۱۱۲
+- کتیبه‌های گور (tomb inscriptions)
+    - نگاه کنید به کتیبه‌های یادبود، لین‌جی (memorial inscriptions, Linji)
+- تومیتسو (Tōmitsu 東密)‏، ۹۱
+- تونگ‌جیان جی‌شی بن‌مو (Tongjian jishi benmo 通鑑紀事本末)‏، ۷۰، ۹۸، ۱۵۲، ۲۴۹، ۴۱۴، ۴۳۰
+- تونگ‌منگ ژی‌گوان (Tongmeng zhiguan 童蒙止觀)
+    - نگاه کنید به «شیو‌شی ژی‌گوان زوئو‌چان فا‌یائو» (Xiuxi zhiguan zuochan fayao)
+- «تونگ‌سو بیان» (Tongsu bian 通俗編)‏، ۱۱۸، ۲۸۳، ۲۹۶، ۳۱۵، ۴۱۵
+- دارما‌کالبدِ تام همچون جوهرِ ذاتی (total dharma-body as essential substance)‏، ۱۶۴
+- «تو‌جیا ژه‌فو‌می جینگ» (Toujia zhefumi jing 偸迦遮復彌經)
+    - نگاه کنید به «شیو‌شینگ دائو‌دی جینگ» (Xiuxing daodi jing)
+- تو‌زی یی‌چینگ (Touzi Yiqing 投子義青)‏، ۳۰۳، ۳۰۵–۳۰۶، ۳۹۴
+- تویو ایچو (Tōyō Eichō 東陽英朝)‏، ۳۲۰
+- انتقالِ ثواب (transference of merit)‏، ۴۱۵
+- انتقالِ ذهن به ذهن (transmission of mind by mind)‏، ۶۲، ۷۹
+- ابیاتِ انتقال (transmission verses)‏، ۷۷، ۱۸۱–۱۸۲، ۲۰۵، ۲۴۴–۲۴۵، ۳۶۷
+- تری رالپاچن، شاه تبت (Tri Ralpachen, Tibetan king)‏، ۴۰۰
+- تریلوکا (triloka)‏، ۱۵۸، ۴۲۸
+    - نیز نگاه کنید به سه قلمرو (three realms)
+- تری‌پیتاکا (Tripiṭaka)‏، ۱۷، ۶۱، ۸۶، ۸۹–۹۰، ۱۰۶، ۲۱۶، ۲۸۵، ۳۷۳، ۳۷۵، ۳۸۷، ۴۰۷، ۴۱۱، ۴۱۳، ۴۲۱، ۴۲۶، ۴۳۱
+- تریانا (triyāna)‏، ۱۲۲، ۳۸۱
+    - نیز نگاه کنید به سه مرکب (Three Vehicles)
+- چشم دارمای حقیقی (True Dharma Eye)‏، ۵۱، ۱۱۸، ۲۵۶، ۳۴۰
+- بینشِ حقیقی (true insight)‏، ۸، ۱۱–۱۴، ۳۱، ۱۵۳، ۱۷۸، ۱۹۴–۱۹۵، ۱۹۷، ۲۸۱
+- انسانِ حقیقیِ طریقت (true man of the Way)‏، ۲۸، ۲۶۴
+    - نیز نگاه کنید به مردِ طریقت (man of the Way)
+- ذهنِ حقیقی (true mind)‏، ۱۸۶، ۲۲۹، ۳۷۱
+- سرشتِ حقیقی (true nature)‏، ۱۵۶، ۲۱۸، ۳۹۰
+    - سرشتِ حقیقیِ ذهن، ۴۰۲، ۴۱۰
+- اصلِ حقیقی (True Principle)‏، ۱۸۹
+- شاگرد حقیقی (true student)‏، ۲۴، ۲۴۶
+    - شاگرد حقیقیِ طریقت، ۱۳، ۲۰، ۱۹۴–۱۹۵، ۲۲۸
+- مرکبِ حقیقی (true vehicle)‏، ۲۶۵
+    - «یگانه مرکبِ حقیقی» (ایکایانا)‏، ۳۸۰–۳۸۱
+- طریقتِ حقیقی (true Way)‏، ۱۷، ۲۷، ۲۱۵–۲۱۶، ۲۶۳–۲۶۴
+- آسمان توشیتا (Tsuṣita Heaven)‏، ۴۲۶
+- کلمهٔ تحول‌بخش (عبارتِ تحول‌بخش) (turning word / turning phrase)‏، ۳۴، ۲۸۹–۲۹۰
+- دوازده بخشِ آموزه‌ها (متون مقدس) (twelve divisions of the teachings / scriptures)‏، ۴، ۱۴، ۱۹، ۳۲، ۳۷، ۱۲۲–۱۲۴، ۱۶۹، ۱۹۷، ۲۰۸، ۲۲۲–۲۲۳، ۲۵۸، ۲۸۲، ۲۹۹–۳۰۰، ۳۷۸
+- گوان‌یینِ دوازده‌چهره (Twelve-faced Guanyin)‏، ۳۹، ۳۰۶–۳۰۷
+    - نیز نگاه کنید به گوان‌یین (گوان‌شی‌یین) (Guanyin / Guanshiyin )
+- گفتارهای دوازده‌شاخهٔ بودا، آموزهٔ دوازده‌شاخهٔ بودا (twelve-limbed buddha-discourses, twelve-limbed buddha-teaching)‏، ۱۲۳
+- بیست‌وهشتمین پاتریارک هندی (twenty-eighth Indian patriarch)
+    - نگاه کنید به بودی‌دارما (پوتیدامو) (Bodhidharma / Putidamo )
+- بیست‌وپنج وسیلهٔ مصلحت‌آمیزِ تأمل (Twenty-five Expedient Means of Contemplation)‏، ۴۱۴
+- بیست‌وچهار تاریخِ چین (Twenty-four Histories of China)‏، ۳۹۳–۳۹۴، ۴۲۰
+- دو ورود (اصل و عمل) (two entrances / principle and practice)‏، ۳۸۰
+- دو مرکب (شراواکاها و پراتیکابوداها) (two vehicles / śrāvakas and pratyekabuddhas)‏، ۲۱۱
+
+## U {.unnumbered}
+
+- اودانا (دَم) (Udāna / breath)‏، ۱۲۳، ۲۵۹–۲۶۰
+- درخت اودومبارا (udumbara tree)‏، ۳۲، ۲۸۴
+- طریقتِ غایی دشوار نیست (ultimate Way is without difficulty)‏، ۱۸۰
+- نامشروط (آسامسکریتا) (unconditioned / asaṃskṛta)‏، ۱۶۰، ۲۱۲–۲۱۳، ۲۲۸، ۳۶۶
+- آشوبِ تمایزنیافته (undifferentiated chaos)‏، ۳۰۴
+- واقعیتِ تجزیه‌ناپذیر (بوتاتاتاتا) (undivided reality / bhūtatathatā)‏، ۱۶۴
+- پیوستگیِ رسوخِ کامل (uninterruptedness of complete penetration)‏، ۲۷۴
+- اوپالی (Upāli)‏، ۳۹۲
+- اوپامانا، پسر گوتاما (Upamana, Gautama’s son)‏، ۲۸۲
+- اوپایا (upāya)‏، ۱۴۷، ۲۱۲، ۳۶۸
+    - نیز نگاه کنید به وسایلِ ماهرانه (skillful means)
+- تالار بالا (upper hall)‏، ۱۳۳، ۳۳۵
+
+## V {.unnumbered}
+
+- وایدِهی، ملکهٔ ماگادا (Vaidehī, Queen of Magadha)‏، ۳۸۶
+- وایپولیا (گسترده) (vaipulya / broad)‏، ۱۲۴
+    - متون وایپولیا، ۲۰۸، ۳۹۰
+- بودا وایروچانا (Vairocana Buddha)‏، ۱۳، ۲۵، ۱۶۰–۱۶۱، ۱۸۱، ۱۸۵، ۱۹۵–۱۹۶، ۲۰۴، ۲۵۴، ۲۸۶، ۴۰۷
+    - برجِ وایروچانا، ۱۹۶، ۲۸۶
+- وایشالی (Vaiśālī)‏، ۱۴۱، ۱۷۷، ۱۹۶
+- سوترای واجراچِدیکا‌پراجنا‌پارامیتا (Vajracchedika-prajñā-pāramitā Sutra)‏، ۳۶۸، ۳۹۳
+    - نیز نگاه کنید به «جین‌گانگ جینگ» (Jingang jing)
+- وارشا (فصلِ تمرین) (varṣa / training season)‏، ۳۲۶
+- واسوباندو (شی‌چین یا تیان‌چین) (Vasubandhu / Shiqin 世親 or Tianqin 天親)‏، ۱۶۷، ۲۲۵، ۲۵۰، ۲۹۹، ۳۶۶، ۳۷۱، ۳۷۶، ۳۸۵، ۳۹۳، ۳۹۵، ۴۰۸، ۴۱۵، ۴۳۴
+- ودانا (احساس) (vedana / sensation)‏، ۲۶۸
+- «ویدیاماتراسیدی‌تریداشا شاسترا» (Vidyāmātrasiddhi-tridasa śāstra)‏، ۳۷۱
+- ویجنیانا (آگاهی) (vijñāna / consciousness)‏، ۱۶۵
+- «ویجنیپتی‌ماتراتا سیدی» (Vijñaptimātratā siddhi)‏، ۲۲۹، ۳۷۱
+- ویمالاچیترا (شاه آسوراها) (Vimalacitra / king of the asuras)‏، ۲۲۶
+- ویمالاکیرتی (ویمو‌جیه) (Vimalakīrti / Weimojie 維摩詰)‏، ۶، ۱۲۶، ۱۳۱، ۱۴۱–۱۴۲، ۱۸۷، ۱۹۶، ۲۲۱، ۲۷۲، ۲۷۴، ۲۹۲، ۴۱۶
+- سوترای ویمالاکیرتی (Vimalakīrti Sutra)‏، ۱۲۶، ۱۳۱، ۱۴۱، ۱۸۷، ۱۹۶، ۲۱۲–۲۱۳، ۲۱۷، ۲۱۹، ۲۲۲، ۲۳۱، ۲۴۴، ۲۷۲، ۲۷۵، ۲۸۵، ۲۹۱–۲۹۲، ۳۱۴، ۴۰۸، ۴۱۶، ۴۲۹
+- سوترای ویمالاکیرتی‌نیردِشا (Vimalakīrti-nirdeśa Sutra)
+    - نگاه کنید به سوترای ویمالاکیرتی (Vimalakīrti Sutra) و «وی‌مو جینگ» (Weimo jing)
+- ویموکشاپراجنارشی (پی‌موژی‌شیان) (Vimoksaprajñāṛṣi / Pimuzhixian 毘目智仙)‏، ۳۷۷
+- وینایا (vinaya)‏، ۲۱، ۵۲، ۶۱، ۶۶، ۹۴–۹۵، ۹۷، ۱۱۴، ۱۹۴، ۲۱۷، ۲۳۵، ۲۷۴، ۲۹۷، ۳۳۲، ۳۴۱، ۳۷۳، ۳۸۲، ۳۸۵–۳۸۶، ۳۹۲، ۴۰۹، ۴۱۱، ۴۱۷، ۴۲۲
+    - وینایای چهاربخشی و پنج‌بخشی، ۴۱۷
+    - مکتب وینایا، ۱۱۴، ۳۸۲
+- ویپاشیانا (vipaśyanā)‏، ۴۰۲، ۴۲۰–۴۲۱
+- فضیلت (virtue)‏، ۳۷۵، ۳۷۶
+    - فضیلتِ ثواب‌آورِ فراگیر، ۱۵۴
+    - فضیلتِ بودایِ وایروچانا، ۴۰۷
+    - فضیلتِ شگرف، ۱۸۴
+    - فضیلتِ ثواب‌آور، ۱۶۳، ۱۸۷
+    - فضیلتِ ثواب‌آورِ فراطبیعی، ۲۴۴
+    - ده فضیلت، ۱۷۴
+- ویریا (کوشش و اخلاص) (vīrya / zeal and devotion)‏، ۲۱۲
+- قلهٔ کرکس (Vulture Peak)‏، ۱۱۸
+
+## W {.unnumbered}
+
+- واکایاما (Wakayama 和歌山)‏، ۸۸، ۱۱۳
+- وانگ چانگ‌شی (Wang Changshi 王常侍)‏، ۷۰، ۷۵، ۱۱۷، ۱۲۸
+- وانگ چنگ‌زونگ (Wang Chengzong 王承宗)‏، ۹۷، ۱۵۲
+- وانگ چونگ‌مین (Wang Chongmin 王重民)‏، ۳۷۹
+- وانگ فان‌ژی شی‌جی (Wang Fanzhi shiji 王梵志詩集)‏، ۲۴۸، ۴۱۵
+- وانگ جینگ‌چو (Wang Jingchu 王敬初)‏، ۹۷
+- وانگ ری‌شیو (Wang Rixiu 王日休)‏، ۴۱۸
+- وانگ رونگ (Wang Rong 王鎔)‏، ۷۱–۷۲، ۹۸–۹۹
+- وانگ شائو‌دینگ (Wang Shaoding 王紹鼎)‏، ۷۰
+- وانگ شائو‌یی (Wang Shaoyi 王紹懿)‏، ۷۰، ۹۸
+- وانگ سوی (Wang Sui 王隨)‏، ۳۷۱–۳۷۲، ۴۲۳
+- وانگ تینگ‌تسو (Wang Tingcou 王庭湊)‏، ۷۰
+- وانگ وی (Wang Wei 王維)‏، ۱۰۸
+- وانگ شی‌ژی (Wang Xizhi 王羲之)‏، ۲۵۶
+- وانگ یین‌ژی (Wang Yinzhi 王引之)‏، ۱۹۱، ۳۹۴
+- وانگ یوان‌کوی (Wang Yuankui 王元逵)‏، ۷۰
+- وانگ‌شنگ لون ژو (Wangsheng lun zhu 往生論註)‏، ۱۹۲، ۳۹۴، ۴۱۵، ۴۱۸
+- وان‌جی شینگ‌می (Wanji Xingmi 頑極行彌)‏، ۱۱۴
+- «وان‌لینگ لو» (Wanling lu 宛陵錄)‏، xxxi‏، ۹۳، ۳۷۲، ۳۹۰، ۴۱۵، نقل‌شده در ۱۵۶، ۱۷۹–۱۸۰، ۱۹۷، ۱۹۹، ۲۱۱، ۲۲۱، ۲۶۷، ۲۷۳، ۲۸۰
+- وان‌سونگ شینگ‌شیو (Wansong Xingxiu 萬松行秀)‏، ۱۱۲
+- وان‌ژو‌یین (Wanzhuyin 翫珠吟)‏، ۲۵۸، ۳۷۶، ۴۰۵، ۴۱۶
+- دورهٔ دولت‌های متخاصم (Warring States period)‏، ۶۹، ۹۶
+- برتون واتسون (Watson, Burton)‏، xi‏، xxi–xxii‏، xxv‏، xxix‏، ۱۳۰، ۲۷۱، ۲۸۴، ۳۸۱
+- آلن واتس (Watts, Alan)‏، xvii‏، xx
+- وی گای‌ژو (Wei Gaizhu 惟蓋竺)‏، ۴۰۱
+- وی جو (Wei Ju 韋璩)‏، ۸۱، ۱۰۷، ۱۰۹
+- وی‌فو (Weifu 魏府)‏، ۷۵–۷۶
+- «وی‌مو جینگ» (Weimo jing 維摩經)‏، ۴۱۵–۴۱۶
+    - نیز نگاه کنید به سوترای ویمالاکیرتی‌نیردِشا (Vimalakīrti-nirdeśa Sutra) و سوترای ویمالاکیرتی (Vimalakīrti Sutra)
+- «وی‌مو‌جیه سوئو‌شوئو جینگ» (Weimojie suoshuo jing 維摩詰所說經)‏، ۱۲۶، ۴۱۶
+- «وی‌شی لون» (Weishi lun 唯識論)
+    - نگاه کنید به «چنگ وی‌شی لون» (Cheng weishi lun)
+- «وی‌شی سان‌شی لون سونگ» (Weishi sanshi lun song 唯識三十論頌)
+    - نگاه کنید به «چنگ وی‌شی لون» (Cheng weishi lun)
+- وی‌ژو گو چان دا‌ده جیانگ گونگ تا‌بی (Weizhou gu chan dade Jiang gong tabei 魏州故禪大德奬公塔碑)‏، ۱۰۲
+- وی‌ژو (Weizhou 魏州)‏، ۶۳، ۱۰۲–۱۰۳
+- «ون‌شو شوئو بو‌ره جینگ» (Wenshu shuo bore jing 文殊說般若經)‏، ۱۲۱
+- ون‌شی (Wenxi 文喜)‏، ۱۴۶
+- امپراتور ون‌زونگ (Wenzong 文宗, Emperor)‏، ۷۰
+- آسمان غربی (Western Heaven)‏، ۴۹، ۳۳۴–۳۳۵
+- شاهِ چرخ (wheel-king)
+    - نگاه کنید به چاکراوارتین (شاهِ چرخ، فرمانروای جهانی) (cakravartin / wheel-king, universal monarch)
+- مگس‌پران (whisk)‏، ۵، ۳۴، ۳۹، ۱۳۵–۱۳۶، ۱۷۷، ۲۳۳، ۲۹۱، ۳۰۵، ۳۲۷
+    - مگس‌پرانِ سفیدِ موی یاک، ۱۳۵
+- گاو سفید (white ox)‏، ۳۸، ۳۰۲–۳۰۳
+- کودک چینیِ سپیدمو (white-haired Chinese child)‏، ۷، ۱۵۱
+- روباه‌ارواحِ وحشی و اجنهٔ طبیعت (wild fox-spirits and nature-goblins)‏، ۲۱، ۲۲۸
+- خرد (wisdom)‏، ۹، ۲۱، ۱۳۷، ۱۴۹، ۱۶۰–۱۶۱، ۱۶۶، ۱۸۷، ۲۱۲–۲۱۴، ۲۲۰، ۲۲۷، ۲۲۹، ۲۴۲–۲۴۳، ۲۶۳، ۳۱۳، ۳۹۴
+    - خردِ بودا، ۳۰۳
+    - چهار خرد، ۲۲۹، ۳۷۶، ۳۸۳
+    - خردِ ذاتیِ بزرگ، ۲۵۴
+    - خردِ بنیادین و تمایزنیافتهٔ مانجوشری، ۱۴۷
+    - خردِ شگرف، ۱۶۹
+    - خردِ مهرآمیز، ۳۰۳
+    - در توجه‌آگاهی، ۲۶۸
+    - خردِ بی‌تمایزی، ۳۰۳
+    - خردِ کامل، ۴۹، ۳۳۲
+    - خردِ پراجنا، ۱۸۴
+    - خردِ یادآوری، ۲۴۹
+    - خردِ درست، ۲۶۳
+    - خردِ برتر، ۲۹
+    - شمشیرِ خرد، ۱۸، ۲۱۹، ۲۷۹–۲۸۰، ۳۰۲
+    - خردِ متعالی، ۱۲۳، ۱۷۴
+    - گنجینهٔ همهٔ خردها، ۲۱۴
+    - خردِ تمایزنیافته، ۱۴۷
+    - خردِ زاده از رهایی، ۱۵۴
+    - خرد‌کارکردِ مانجوشری، ۴۰۷
+- عروسک‌های چوبی (wooden puppets)‏، ۷، ۱۴۸
+- گرامیِ جهان (World-Honored One)‏، ۱۰۳، ۱۲۷، ۱۳۰، ۱۵۴، ۱۸۶، ۲۲۴، ۲۳۶، ۲۸۰، ۲۸۷
+- آرتور رایت (Wright, Arthur)‏، ۸۹، ۴۳۶
+- دیل رایت (Wright, Dale)‏، ۵۹، ۴۳۶
+- وو چنگ‌اِن (Wu Cheng’en 吳承恩)‏، ۴۲۱
+- وو یوان‌جی (Wu Yuanji 吳元濟)‏، ۱۵۲
+- امپراتور وو (دودمان جین) (Wu 武, Emperor / of Jin)‏، ۲۴۹، ۲۹۶
+    - شهبانو، ۱۰۶
+    - نیز نگاه کنید به امپراتور لیانگ وو‌دی (Liang Wudi , Emperor)
+- «وو‌بای دی‌زی شو‌جی پین» (Wubai dizi shouji pin 五百弟子受記品)‏، ۲۸۳
+- وو‌بان (Wuban 吳坂)‏، ۳۲۹
+- «وو‌بو‌چیان لون» (Wubuqian lun 物不遷論)‏، ۲۲۹، ۴۲۷
+- «وو‌دنگ هوی‌یوان» (Wudeng huiyuan 五燈會元)‏، xxxi‏، ۶۴، ۴۱۶–۴۱۷، نقل‌شده در ۱۰۲، ۱۴۶، ۲۱۹، ۲۶۴، ۳۰۶، ۳۱۳، ۳۳۶
+- «ووفن لو» (وینایای پنج‌بخشی) (Wufen lü 五分律 / Five-part vinaya)‏، ۲۱۷، ۲۳۳، ۴۰۱، ۴۱۷
+- وو‌فنگ پو‌شیو (Wufeng Puxiu 五峯普秀)‏، ۸۷، ۸۹، ۱۱۲
+- ووگو، غیرراهب (Wugou 無垢, Layman)
+    - نگاه کنید به ژانگ جیو‌چنگ (Zhang Jiucheng)
+- «وو‌جیا یو‌لو» (Wujia yulu 五家語錄)‏، ۸۷، ۹۸، ۴۱۷، ۴۲۴
+- «وو‌جیا ژنگ‌زونگ زان» (Wujia zhengzong zan 五家正宗贊)‏، xxxii‏، ۴۱۷–۴۱۸، نقل‌شده در ۹۴، ۳۱۰
+- وو‌لیانگ‌شو گونگ‌یانگ یی‌گوئی (Wuliangshou gongyang yigui 無量壽供養儀軌)
+    - نگاه کنید به «فو لین نیه‌پان جی فا‌ژو جینگ» (Fo lin niepan ji fazhu jing)
+- «وو‌لیانگ‌شو جینگ» (Wuliangshou jing 無量壽經)‏، ۲۴۴، ۳۸۴، ۳۸۶، ۴۱۵، ۴۱۸
+- وو‌لیانگ‌شو جینگ یو‌پو‌تی‌شه یوان‌شنگ جی ژو (Wuliangshou jing youpotishe yuansheng ji zhu 無量壽經優婆提舍願生偈註)
+    - نگاه کنید به «وانگ‌شنگ لون ژو وو‌لیانگ‌شو رو‌لای هوی» (Wangsheng lun zhu Wuliangshou rulai hui)
+- وو‌من گوان (Wumen guan 無門關)‏، xxxi‏، ۸۹، ۱۱۳، ۳۷۱، ۴۱۸–۴۱۹، نقل‌شده در ۱۰۴، ۱۱۸، ۲۳۸، ۲۷۱، ۲۹۰، ۳۲۳
+- وو‌من هوی‌کای (Wumen Huikai 無門慧開)‏، ۱۱۳، ۳۸۰، ۴۱۹
+- وو‌مینگ هوی‌شینگ (Wuming Huixing 無明慧性)‏، ۱۱۴
+- وو‌شیه لینگ‌مو (Wuxie Lingmo 五洩靈默)‏، ۳۳۰، ۴۰۲
+- «وو‌شینگ لون» (Wuxing lun 悟性論)‏، ۱۵۳، ۱۷۵، ۱۸۹، ۲۳۹، ۴۱۹
+- مکتب ووشینگ (پنج سرشت) (Wuxing 五性 / Five-Nature school)
+    - نگاه کنید به مکتب فاشیانگِ بودیسم (Faxiang school of Buddhism)
+- «وو‌ژونگ لو» (Wuzhong lu 五宗録)
+    - نگاه کنید به «وو‌جیا یو‌لو» (Wujia yulu)
+- وو‌ژو (Wuzhu 無住)‏، ۳۳۳، ۳۹۹
+- وو‌ژون شی‌فان (Wuzhun Shifan 無凖師範)‏، ۹۶، ۱۱۳–۱۱۴
+- وو‌ژوئو (Wuzhuo 無著)‏، ۷، ۱۴۵–۱۴۷، ۲۰۳، ۴۰۸، ۴۲۶
+- امپراتور وو‌زونگ (Wuzong 武宗, Emperor)‏، ۶۳–۶۴، ۶۸، ۹۱، ۹۳–۹۴، ۱۰۲، ۳۳۲
+    - نیز نگاه کنید به سرکوبِ آیین بودا (suppression of Buddhism)
+- وو‌زو فا‌یان (Wuzu Fayan 五祖法演)‏، ۱۱۰، ۳۰۲، ۳۷۰، ۳۸۲، ۴۱۹
+- «وو‌زو فا‌یان چان‌شی یو‌لو» (Wuzu Fayan Chanshi yulu 五祖法演禪師語錄)‏، ۳۸۲، ۴۱۹
+
+## X {.unnumbered}
+
+- لرد هه، تای‌وی و ژونگ‌شولینگِ پیشین (Xian Taiwei Zhong[shu]ling He Gong 先太尉中[書]令何公)
+    - نگاه کنید به ارباب هِ (Lord He)
+    - نیز نگاه کنید به هه هونگ‌جینگ (He Hongjing)
+- شیانگ توئو (Xiang Tuo 項託)‏، ۲۳۳
+- شیانگ‌تیان (Xiangtian 象田)‏، ۴۹، ۳۳۴–۳۳۵
+- شیانگ‌یان سی (Xiangyan si 香嚴寺)‏، ۹۲
+- شیانگ‌یان ژی‌شیان (Xiangyan Zhixian 香嚴智閑)‏، ۶۶، ۹۲، ۱۰۱
+- شیانگ‌یانگ (شهرستان) (Xiangyang xian 襄陽 / 縣)‏، ۱۰۸، ۳۳۳
+- شیانگ‌یو جی‌یین (Xiangyu Jiyin 湘雨紀蔭)‏، ۴۳۲
+- شیانگ‌ژو (Xiangzhou 襄州)‏، ۴۹، ۹۷، ۳۳۳
+- «شیان‌یو (یین‌یوان) جینگ» (Xianyu / yinyuan jing 賢愚 / 因縁經)‏، ۲۸۶–۲۸۷، ۴۱۹
+- امپراتور شیان‌زونگ (Xianzong 憲宗, Emperor)‏، ۹۷، ۱۰۲، ۱۰۸، ۱۵۲
+- «شیان‌زونگ جی» (Xianzong ji 顯宗記)‏، ۱۰۸، ۳۷۹، ۳۸۹، ۴۱۹
+- شهبانو شیائو (Xiao 蕭, Empress)‏، ۲۹۴
+- شیائو ژی‌گوان (Xiao zhiguan 小止觀)
+    - نگاه کنید به «شیو‌شی ژی‌گوان زوئو‌چان فا‌یائو» (Xiuxi zhiguan zuochan fayao)
+- امپراتور شیائو‌مینگ (Xiaoming 孝明, Emperor)‏، ۳۲۹
+- «شیائو‌پین جینگ» (Xiaopin jing 小品經)
+    - نگاه کنید به «شیائو‌پین بو‌ره جینگ» (Xiaopin bore jing)
+- «شیائو‌پین بو‌ره بو‌لوئو‌می جینگ» (Xiaopin bore boluomi jing 小品般若波羅密經)‏، ۱۹۵، ۴۱۹
+    - نگاه کنید به «شیائو‌پین بو‌ره جینگ» (Xiaopin bore jing)
+- «شیائو‌پین بو‌ره جینگ» (Xiaopin bore jing 小品般若經)‏، ۴۱۹
+- شیائو‌شی لیو‌من (Xiaoshi liumen 小室六門)‏، ۱۹۹، ۳۶۵، ۳۸۰، ۴۱۹–۴۲۰، ۴۲۳
+- شیائو‌یین دا‌شین (Xiaoyin Daxin 笑隠大訢)‏، ۳۶۷
+- امپراتور شیائو‌زونگ (Xiaozong 孝宗, Emperor)‏، ۱۱۱، ۳۷۵
+- شیه لیانگ‌زوئو (Xie Liangzuo 謝良佐)‏، ۱۰۹، ۴۰۷
+- شیه نینگ (Xie Ning 解寧)‏، ۴۱۲
+- «شین هوا‌یان جینگ لون» (Xin Huayan jing lun 新華嚴經論)‏، ۱۶۴، ۲۰۴، ۲۰۹، ۲۸۳، ۳۰۲، ۴۲۰
+- «شین جینگ سونگ» (Xin jing song 心經頌)‏، ۴۲۰
+- «شین مینگ» (Xin ming 心銘)‏، ۱۷۱، ۱۸۵، ۴۰۵، ۴۲۰
+- «شین تانگ شو» (Xin Tang shu 新唐書)‏، ۹۴، ۱۳۷، ۲۴۹، ۳۹۴، ۴۲۰
+- «شین وو‌دای شی» (Xin Wudai shi 新五代史)‏، ۳۹۵
+- «شینگ لو» (Xing lu 行錄)‏، ۶۵، ۱۰۱، ۲۹۱
+    - نیز نگاه کنید به «شرح سفرها» (Record of Pilgrimages)
+- شینگ‌فا ژی (Xingfa zhi 刑法志)‏، ۱۳۷
+- شینگ‌هوا تسون‌جیانگ (Xinghua Cunjiang 興化存奬)‏، ۵۳، ۷۳–۷۸، ۸۷، ۱۰۱، ۱۰۲، ۱۴۹، ۳۴۱، ۳۴۴
+- شینگ‌جو (Xingju 行矩)‏، ۴۰۸
+- شینگ‌شان جیان‌هونگ (Xingshan Jianhong 杏山鑑[鑒]洪)‏، ۷۳، ۱۰۰، ۱۳۸
+- شینگ‌شان وی‌کوان (Xingshan Weikuan 興善惟寛)‏، ۳۰۱
+- شینگ‌یانگ رانگ (Xingyang Rang 興陽讓)‏، ۲۷۱
+- «شین‌جیه پین» (Xinjie pin 信解品)‏، ۱۶۹
+- «شین‌جینگ لو» (Xinjing lu 心鏡錄)
+    - نگاه کنید به «زونگ‌جینگ لو» (Zongjing lu)
+- «شین‌وانگ مینگ» (Xinwang ming 心王銘)‏، ۱۳۰، ۳۸۵، ۴۲۰
+- «شین‌شین مینگ» (Xinxin ming 信心銘)‏، ۱۸۰، ۱۸۴، ۱۹۲–۱۹۳، ۲۳۰، ۲۵۴–۲۵۵، ۲۷۳، ۳۷۰، ۴۲۱، ۴۲۸
+- شی‌سو شائو‌تان (Xisou Shaotan 希叟紹曇)‏، ۴۱۷
+- «شیو‌شی ژی‌گوان زوئو‌چان فا‌یائو» (Xiuxi zhiguan zuochan fayao 修習止觀坐禪法要)‏، ۲۴۸، ۴۱۴، ۴۱۹، ۴۲۱، ۴۳۲
+- شیو‌شیانگ شیائو‌شوئو (Xiuxiang Xiaoshuo 繡像小説)‏، ۳۸۶
+- «شیو‌شینگ بن‌چی جینگ» (Xiuxing benqi jing 修行本起經)‏، ۴۲۹
+- «شیو‌شینگ دائو‌دی جینگ» (Xiuxing daodi jing 修行道地經)‏، ۲۶۸، ۴۱۵، ۴۲۱
+- «شی‌یو جی» (Xiyou ji 西遊記)‏، ۱۳۸، ۴۲۱
+- امپراتور شی‌زونگ (Xizong 僖宗, Emperor)‏، ۱۰۳، ۱۳۳
+- «شو چوان‌دنگ لو» (Xu chuandeng lu 續傳燈錄)‏، ۱۰۴، ۴۲۱
+- «شو گائو‌سنگ ژوان» (Xu gaoseng zhuan 續高僧傳)‏، xxxii‏، ۳۸۵، ۴۱۳، ۴۲۲، نقل‌شده در ۱۰۵، ۱۱۸، ۱۲۵، ۱۷۲، ۱۹۳، ۲۰۳، ۳۳۸
+- «شو گو‌زون‌سو یو‌یائو» (Xu guzunsu yuyao 續古尊宿語要)‏، xii‏، ۳۸۸، ۴۲۲
+- «شو هان شو» (Xu Han shu 続漢書)‏، ۳۹۰
+- «شو چینگ‌لیانگ ژوان» (Xu qingliang zhuan 續清凉傳)‏، ۲۰۳، ۳۸۶، ۴۲۲
+- شوان‌چنگ (Xuancheng 宣城)‏، ۱۱۱، ۲۹۷
+- شوان‌گائو (Xuangao 玄高)‏، ۱۱۸
+- شوان‌شا شی‌بی (Xuansha Shibei 玄沙師備)‏، ۳۱۵، ۳۲۱، ۴۲۲
+- شوان‌شا زونگ‌یی (Xuansha Zongyi 玄沙宗一)‏، ۸۶، ۴۲۲
+- «شوان‌شا زونگ‌یی دا‌شی گوانگ‌لو» (Xuansha Zongyi Dashi guanglu 玄沙宗一大師廣錄)‏، ۸۶، ۳۸۵، ۴۲۲
+- شوان‌زانگ (Xuanzang 玄奘)‏، ۱۲۲، ۱۶۲، ۲۰۱، ۲۰۷، ۲۲۹، ۲۵۰، ۲۸۵، ۳۰۰، ۳۶۶، ۳۷۱، ۳۷۶–۳۷۷، ۳۸۲–۳۸۳، ۳۹۳، ۳۹۵، ۴۰۸، ۴۱۶، ۴۲۱، ۴۲۶
+- امپراتور شوان‌زونگ (Xuanzong 宣宗, Emperor)‏، ۹۴، ۹۶، ۱۰۲، ۳۳۲، ۳۴۴
+- شوئه جو‌ژنگ (Xue Juzheng 薛居正)‏، ۳۹۵
+- شوئه‌دو بای‌زه نیان‌گو (Xuedou baize niangu 雪竇百則拈古)‏، ۳۸۳
+- شوئه‌دو بای‌زه سونگ‌گو (Xuedou baize songgu 雪竇百則頌古)‏، ۱۱۰، ۳۶۸، ۳۸۳، ۴۰۱، ۴۲۲، ۴۳۳
+- شوئه‌دو چونگ‌شیان (Xuedou Chongxian 雪竇重顯)‏، ۱۱۰، ۱۲۷، ۱۳۹، ۱۴۶، ۳۶۸، ۴۰۱، ۴۲۲
+- شوئه‌دو هه‌شانگ بای‌زه سونگ‌گو (Xuedou heshang baize songgu 雪竇和尚百則頌古)
+    - نگاه کنید به شوئه‌دو بای‌زه سونگ‌گو (Xuedou baize songgu)
+- «شوئه‌دو مینگ‌جوئه چان‌شی یو‌لو» (Xuedou Mingjue Chanshi yulu 雪竇明覺禪師語錄)
+    - نگاه کنید به «مینگ‌جوئه چان‌شی یو‌لو» (Mingjue Chanshi yulu)
+- «شوئه‌فنگ هوی‌کونگ چان‌شی یو‌لو» (Xuefeng Huikong Chanshi yulu 雪峰慧空禪師語錄)‏، ۳۳۶، ۳۷۹، ۴۲۳
+- «شوئه‌فنگ یی‌تسون چان‌شی یو‌لو» (Xuefeng Yicun Chanshi yulu 雪峰義存禪師語錄)‏، ۸۶، ۴۲۳، ۴۲۸
+- «شوئه‌فنگ یو‌لو» (Xuefeng yulu 雪峰語錄)‏، ۲۹۳، ۴۲۳
+    - نگاه کنید به «شوئه‌فنگ یی‌تسون چان‌شی یو‌لو» (Xuefeng Yicun Chanshi yulu)
+- «شوئه‌فنگ ژن‌جوئه چان‌شی یو‌لو» (Xuefeng Zhenjue Chanshi yulu 雪峰眞覺禪師語錄)
+    - نگاه کنید به «شوئه‌فنگ یی‌تسون چان‌شی یو‌لو» (Xuefeng Yicun Chanshi yulu)
+- «شوئه‌مای لون» (Xuemai lun 血脈論)‏، ۹۰، ۲۰۰، ۲۶۹، ۳۴۱، ۴۱۰، ۴۲۰، ۴۲۳
+- شوئه‌تانگ پو‌رن (Xuetang Puren 雪堂普仁)‏، ۸۷–۸۹، ۱۱۲
+- «شو‌کای گو‌زون‌سو یو‌یائو» (Xukai guzunsu yuyao 續開古尊宿語要)‏، ۸۶، ۸۸، ۴۲۲، ۴۲۳
+- «شو‌کان گو‌زون‌سو یو‌یائو» (Xukan guzunsu yuyao 續刊古尊宿語)‏، ۴۲۲، ۴۲۳
+- «شو‌تانگ جی» (Xutang ji 虛堂集)‏، ۱۱۲، ۳۹۵، ۴۲۳
+- شو‌تانگ ژی‌یو (Xutang Zhiyu 虚堂智愚)‏، ۹۶
+
+## Y {.unnumbered}
+
+- یاجنیاداتا (Yajñadatta)‏، ۱۰، ۱۷۳، ۱۷۵، ۱۹۳، ۲۶۶
+- یاکشاها (yakṣas)‏، ۲۸۶
+- یامادا مومون (Yamada Mumon 山田無文)‏، vii‏، xiii
+- یامی (Yamī)‏، ۱۷۷
+- فیلیپ بی. یامپولسکی (Yampolsky, Philip B.)‏، xi–xii‏، xv‏، xxi–xxii‏، xxvi‏، xxix‏، ۵۹، ۱۱۹، ۲۲۲، ۴۳۶
+- یان، از یوان‌جوئه (Yan 演, of Yuanjue)‏، ۵۵
+    - نیز نگاه کنید به یوان‌جوئه زونگ‌یان (Yuanjue Zongyan)
+- یا‌نا‌گی‌دا سی‌زان (Yanagida Seizan 柳田聖山)‏، xi‏، xv‏، xxi‏، xxiii–xxvi‏، xxix‏، ۵۹، ۹۱، ۹۸، ۱۱۹، ۱۳۱، ۱۳۶، ۱۵۶، ۱۶۲، ۱۷۱، ۱۷۴، ۱۷۹، ۱۹۸، ۱۹۹، ۲۱۸، ۲۲۱، ۳۳۹
+- امپراتور یانگ (Yang 煬, Emperor)‏، ۳۱۵، ۳۹۴
+- یانگ جیه (Yang Jie 楊傑)‏، ۴۳۱
+- یانگ یی (Yang Yi 楊億)‏، ۳۸۳، ۳۹۴
+- «یانگ‌جوئه‌مو‌لوئو جینگ» (Yangjuemoluo jing 央掘魔羅經)‏، ۲۷۹، ۴۲۴
+- یانگ‌چی فانگ‌هوی (Yangqi Fanghui 楊岐方會)‏، ۷۸، ۸۷، ۱۰۴–۱۰۵
+- مکتب یانگ‌چیِ چانِ لین‌جی (Yangqi 楊岐 school of Linji Chan)‏، ۷۸، ۱۰۵، ۱۱۰
+- یانگ‌شان هوی‌جی (Yangshan Huiji 仰山慧寂)‏، ۳۴، ۴۳–۴۷، ۵۱–۵۲، ۷۱، ۷۵، ۹۶–۹۸، ۱۰۱، ۱۳۶–۱۳۸، ۱۴۶، ۲۲۳، ۲۶۶، ۲۹۰–۲۹۱، ۳۱۷–۳۲۰، ۳۲۲–۳۲۶، ۳۲۸، ۳۳۸–۳۳۹، ۳۴۲، ۴۲۴
+- «یانگ‌شان هوی‌جی چان‌شی یو‌لو» (Yangshan Huiji Chanshi yulu 仰山慧寂禪師語錄)‏، ۹۸، ۴۲۴، ۴۲۶
+- یان‌گوان چیان (Yanguan Qian 鹽官齊安)‏، ۹۳، ۳۱۰
+- یانگ‌ژو (Yangzhou 揚州)‏، ۹۰، ۳۹۲، ۴۰۴
+- یان‌لائو، یان‌مو (Yanlao 閻老, Yanmo 閻魔)
+    - نگاه کنید به یامای پیر (یان‌لائو) (Old Yama / Yanlao )
+- یان‌شو (Yanshou 延壽)‏، ۱۳۰، ۱۹۷، ۴۳۱
+- یان‌تو (Yantou 巖頭)‏، ۳۲۶–۳۲۷
+- یان‌شی گوانگ‌ون (Yanxi Guangwen 偃溪廣聞)‏، ۳۲۰
+- یان‌یی (Yanyi 延一)‏، ۱۴۶، ۲۰۳، ۳۸۶
+- «یان‌یی چائو» (Yanyi chao 演義鈔)
+    - نگاه کنید به «دا‌فانگ‌گوانگ فو هوا‌یان جینگ سوی‌شو یان‌یی چائو» (Dafangguang fo huayan jing suishu yanyi chao)
+- یان‌ژائوی بائوشو (Yanzhao of Baoshou)
+    - نگاه کنید به بائو‌شو یان‌ژائو (Baoshou Yanzhao)
+- یائو شینگ، شاه (Yao Xing 姚興, King)‏، ۳۶۷
+- یائو‌شان وی‌یان (Yaoshan Weiyan 藥山惟儼)‏، ۲۰۷، ۲۴۱، ۲۶۱، ۳۱۳–۳۱۴، ۳۳۷
+- یاسوگوپتا (یه‌شه جوئه‌دوئو) (Yasogupta / Yeshe Jueduo 耶舍崛多)‏، ۳۰۷، ۴۱۰
+- «یه‌چنگ‌جیو لون» (Yechengjiu lun 業成就論)‏، ۳۷۷
+- رود زرد (Yellow River)‏، ۶۳–۶۵، ۷۴–۷۶، ۷۸، ۱۲۸، ۱۵۲، ۴۲۴
+- یه‌شیان گوئی‌شینگ (Yexian Guixing 葉縣歸省)‏، ۳۰۳
+- یی‌چوان شیان‌شنگ یو (Yichuan xiansheng yu 伊川先生語)‏، ۱۰۹، ۴۲۴
+- یی‌های بای‌من (Yihai baimen 義海百門)
+    - نگاه کنید به «هوایان جینگ یی‌های بای‌من» (Huayan jing yihai baimen)‏، ۱۶۱، ۲۰۵، ۳۹۱، ۴۲۴
+- یی‌جی (Yiji 義寂)‏، ۳۷۷
+- یی‌جینگ (Yijing 義淨)‏، ۱۹۴، ۳۸۴، ۳۸۵، ۳۹۳–۳۹۴، ۴۰۱
+- «ییلین ژانگ» (Yilin zhang)
+    - نگاه کنید به دا‌شنگ فا‌یوان یی‌لین ژانگ (Dasheng fayuan yilin zhang)
+- یینگ‌ژو، کوه اسطوره‌ای (Yingzhou 瀛州, mythical mountain)‏، ۳۳۲
+- امپراتور یینگ‌زونگ (Yingzong 英宗, Emperor)‏، ۴۳۰
+- «یین‌هوا لو» (Yinhua lu 因話錄)‏، ۳۱۶، ۴۲۴
+- یین‌یوان لونگ‌چی (Yinyuan Longqi 隱元隆琦)‏، ۸۹، ۱۱۴–۱۱۵
+- یی‌رو (Yiru 一如)‏، ۴۰۷
+- یی‌شان لیائو‌وان (Yishan Liaowan 一山了萬)‏، ۱۱۴
+- یی‌شان یی‌نینگ (Yishan Yining 一山一寧)‏، ۸۸، ۱۱۴، ۱۸۸
+- یی‌شینگ (Yixing 一行)‏، ۲۰۷، ۳۷۴
+- امپراتور یی‌زونگ (Yizong 懿宗, Emperor)‏، ۹۴، ۱۰۳
+- مکتب یوگاچارا (ویشی) (Yogācāra / Weishi 唯識 school)‏، ۶۶، ۱۶۲، ۱۹۸، ۲۹۹، ۳۶۶، ۳۷۰–۳۷۱، ۳۷۶–۳۷۷، ۳۸۱، ۳۸۳، ۳۹۳، ۳۹۵، ۴۰۷–۴۰۸، ۴۱۰، ۴۲۶، ۴۳۱
+    - یوگاچارای چینی، ۳۷۱، ۳۷۷، ۳۸۱
+- «یوگاچارابومی شاسترا» (Yogācārabhūmi śāstra)‏، ۳۶۶، ۴۲۶
+- یونگ‌جیا شوان‌جوئه (Yongjia Xuanjue 永嘉玄覺)‏، ۱۱۸، ۱۵۹، ۲۰۰، ۲۱۷، ۲۲۲، ۲۴۲، ۲۷۷، ۲۸۲، ۳۷۱، ۴۲۸
+- یونگ‌مینگ یان‌شو (Yongming Yanshou 永明延壽)‏، ۴۳۱
+- یوسای (Yōsai)
+    - نگاه کنید به میوآن یوسای (ایسای) (Myōan Yōsai / Eisai)
+- یوشیزاوا کاتسوهیرو (Yoshizawa Katsuhiro 芳澤勝弘)‏، xxx
+- یو‌شیان کو (Youxian ku 遊仙窟)‏، ۱۷۸، ۱۹۹، ۲۹۳، ۴۲۴
+- یو‌ژو یان‌وانگ (Youzhou Yanwang 幽州燕王)‏، ۹۹
+- یو‌ژو (Youzhou 幽州)‏، ۶۳، ۹۷–۹۸، ۱۰۱
+- یو دی (Yu Di 于頔)‏، ۴۰۵
+- یوان شو (Yuan Shu 袁樞)‏، ۴۱۴
+- یوان‌چائو می‌شی (Yuanchao mishi 元朝密史)‏، ۲۹۴، ۴۲۴
+- یوان‌فنگ چینگ‌مان (Yuanfeng Qingman 元豐淸滿)‏، ۱۱۰
+- یوان‌جی جو‌دینگ (Yuanji Juding 圓極居頂)‏، ۴۲۱
+- «یوان‌جوئه جینگ» (Yuanjue jing 圓覺經)‏، ۱۷۰، ۳۷۴، ۴۱۳، ۴۲۵
+    - نیز نگاه کنید به سوترای روشنگری کامل (Sutra of Perfect Enlightenment)
+- «یوان‌جوئه جینگ دا‌شو شی‌یی چائو» (Yuanjue jing dashu shiyi chao 圓覺經大疏釋義鈔)‏، ۱۲۱، ۲۴۵، ۲۵۳، ۴۲۵
+- «یوان‌جوئه جینگ لوئه‌شو چائو» (Yuanjue jing lüeshu chao 圓覺經略疏鈔)‏، ۱۷۴، ۴۲۵
+- یوان‌جوئه زونگ‌یان (Yuanjue Zongyan 圓覺宗演)‏، ۸۳، ۱۱۰، ۱۳۴، ۲۸۹
+- یوان‌چو شوان (Yuanqu xuan 元曲選)
+    - نگاه کنید به یوان‌رن بای‌ژونگ چو (Yuanren baizhong qu)
+- یوان‌رن بای‌ژونگ چو (Yuanren baizhong qu 元人百種曲)‏، ۲۶۶، ۴۲۵
+- یوان‌وو چان‌شی شین‌یائو (Yuanwu Chanshi xinyao 圜悟禪師心要)
+    - نگاه کنید به فو‌گوئو که‌چین چان‌شی شین‌یائو (Foguo Keqin Chanshi xinyao)
+- «یوان‌وو چان‌شی یو‌لو» (Yuanwu Chanshi yulu 圜悟禪師語録)
+    - نگاه کنید به «یوان‌وو فو‌گوئو چان‌شی یو‌لو» (Yuanwu Foguo Chanshi yulu)
+- «یوان‌وو فو‌گوئو چان‌شی یو‌لو» (Yuanwu Foguo Chanshi yulu 圜悟佛果禪師語録)‏، ۳۸۴، ۴۲۵
+- یوان‌وو که‌چین (Yuanwu Keqin 圜悟克勤)‏، ۸۵، ۱۱۰–۱۱۱، ۱۳۸، ۱۴۶، ۱۶۶، ۱۷۲، ۲۵۲، ۳۶۷–۳۶۸، ۳۷۰–۳۷۱، ۳۸۴، ۴۲۵
+- «یوان‌ژونگ مینگ» (Yuanzhong ming 玄中銘)‏، ۳۷۰
+- یوان‌ژو (Yuanzhou 袁州)‏، ۱۰۴
+- «یوان‌ژو یانگ‌شان هوی‌جی چان‌شی یو‌لو» (Yuanzhou Yangshan Huiji Chanshi yulu 袁州仰山慧寂禪師語錄)
+    - نگاه کنید به «یانگ‌شان هوی‌جی چان‌شی یو‌لو» (Yangshan Huiji Chanshi yulu)
+- یو‌بن (yuben 語本)‏، ۱۰۹، ۴۰۰
+- یوئه‌فو شی‌جی (Yuefu shiji 樂府詩集)‏، ۱۲۱، ۴۲۶
+- یو‌فنگ یوان‌شین (Yufeng Yuanxin 語風圓信)‏، ۴۱۷، ۴۲۴
+- ادبیات یولو (گفتارهای ثبت‌شده) (yulu 語錄 / recorded sayings literature)‏، xxiii
+    - پیدایش و تحول آن، ۷۹–۸۲، ۱۰۹
+- یون (Yun 筠)‏، ۴۳۲
+- یون‌جو شیائو‌شون (Yunju Xiaoshun 雲居曉舜)‏، ۱۲۷
+- یون‌جو‌شان چانگ (Yunjushan Chang 雲居山昌)‏، ۲۶۱
+- «یون‌من گوانگ‌لو» (Yunmen guanglu 雲門廣錄)‏، ۸۶، ۱۱۱، ۴۲۶، نقل‌شده در ۱۳۱، ۱۴۸، ۱۷۴، ۲۵۲، ۲۸۹، ۳۳۵، ۳۳۷
+- «یون‌من هه‌شانگ گوانگ‌لو» (Yunmen heshang guanglu 雲門和尚廣錄)‏، ۴۲۶
+- «یون‌من کوانگ‌ژن چان‌شی یو‌لو» (Yunmen Kuangzhen Chanshi yulu 雲門匡眞禪師廣錄)‏، xxxii‏، ۴۲۶، ۴۳۳
+- مکتب یون‌منِ چان (Yunmen 雲門 school of Chan)‏، vii‏، ۷۸–۷۹، ۱۰۵، ۱۱۰، ۱۲۷، ۱۴۸، ۳۷۲، ۴۰۶، ۴۱۷، ۴۲۲، ۴۲۶، ۴۳۳
+- یون‌من ون‌یان (Yunmen Wenyan 雲門文偃)‏، ۱۳۱، ۱۴۸، ۱۸۵، ۲۵۲، ۲۷۳، ۲۹۳، ۳۲۳، ۳۳۵، ۳۳۷، ۳۷۲، ۴۰۶، ۴۱۷، ۴۲۲، ۴۲۶، ۴۳۳
+    - سه بیانِ او، ۱۴۸
+- یون‌ون (Yunwen 蘊聞)‏، ۳۷۵
+- یون‌یان (Yunyan 雲嵓)‏، ۲۰۷–۲۰۸
+- یون‌یان تان‌شنگ (Yunyan Tansheng 雲巖曇晟)‏، ۱۰۰، ۱۲۴، ۳۱۳–۳۱۴
+- «یو‌چیه لون» (Yuqie lun 瑜伽論)‏، ۶۶، ۴۲۶
+- «یو‌چیه شی‌دی لون» (Yuqie shidi lun 瑜伽師地論)‏، ۳۶۶
+    - نگاه کنید به «یو‌چیه لون» (Yuqie lun)
+- «یو‌چیه شی‌دی لون لوئه‌زوان» (Yuqie shidi lun lüezuan 瑜伽師地論略纂)‏، ۱۶۸–۱۶۹، ۴۲۶
+- یورا، استادِ ملی (Yura, National Teacher)
+    - نگاه کنید به شین‌چی کا‌کو‌شین (Shinchi Kakushin)
+
+## Z {.unnumbered}
+
+- «زا آ‌هان جینگ» (Za ahan jing 雜阿含經)‏، ۱۲۷، ۲۶۸، ۳۶۵، ۴۰۷، ۴۲۷
+- زانگ جین‌شو (زانگ مائو‌شون) (Zang Jinshu 臧晉叔 / Zang Maoxun 臧懋循)‏، ۴۲۵
+- زان‌نینگ (Zanning 贊寧)‏، ۱۲۸، ۳۷۸، ۴۱۲
+- «زنگ‌یی آ‌هان جینگ» (Zengyi ahan jing 增一阿含經)‏، ۲۴۱، ۲۴۳، ۳۰۹، ۳۶۵، ۴۲۷
+- «زنرین شوکیسن» (Zenrin shōkisen 禪林象器箋)‏، ۱۱۵، ۴۲۷
+- شهبانو زه‌تیان داشنگ (Zetian Dasheng 則天大聖, Empress)‏، ۱۲۱
+- ژانگ بای (Zhang Bai 張伯)‏، ۹۷
+- ژانگ جیو‌چنگ (Zhang Jiucheng 張九成)‏، ۱۵۲
+- ژانگ جون (Zhang Jun 張浚)‏، ۱۱۱، ۴۲۵
+- ژانگ شانگ‌یینگ (Zhang Shangying 張商英)‏، ۲۰۳، ۳۸۶
+- ژانگ ون‌چنگ (Zhang Wencheng 張文成)‏، ۴۲۴
+- ژانگ شیانگ (Zhang Xiang 張相)‏، ۱۲۰، ۴۳۶
+- ژانگ یون‌شن (Zhang Yunshen 張允伸)‏، ۱۰۱
+- ژانگ ژوئو (Zhang Zhuo 張鷟)‏، ۱۷۸، ۴۲۴
+- ژان‌تانگ ون‌ژون (Zhantang Wenzhun 湛堂文準)‏، ۱۱۱
+- ژائو (Zhao 趙)‏، ۹۶، ۹۸
+    - مردِ ژائو، ۶۹–۷۰
+- ژائو لین (Zhao Lin 趙璘)‏، ۳۱۶، ۴۲۴
+- «ژائو لون» (Zhao lun 肇論)‏، ۱۱۸، ۱۴۷، ۱۸۶–۱۸۷، ۲۲۹، ۲۵۲، ۳۶۹، ۴۲۷
+- ژائو وانگ (Zhao Wang 趙王)‏، ۷۲، ۹۹
+- ژائو‌جوئه سی (Zhaojue si 昭覺寺)‏، ۱۱۰
+- ژائو‌ژو تسونگ‌شن (Zhaozhou Congshen 趙州從諗)‏، ۳۹، ۶۹، ۷۳، ۸۱، ۹۹، ۱۰۱، ۱۴۰، ۱۴۵، ۱۵۷، ۱۶۲، ۱۸۸، ۲۲۰، ۲۳۰، ۲۳۳، ۲۳۸، ۲۹۵، ۲۹۷، ۳۰۳، ۳۰۵–۳۰۶، ۳۲۲، ۳۷۱، ۴۲۷
+- «ژائو‌ژو لو» (Zhaozhou lu 趙州錄)‏، ۹۹، ۱۴۵، ۲۹۵، ۳۰۵–۳۰۶، ۳۲۲، ۴۲۷
+- «ژائو‌ژو ژن‌جی چان‌شی یو‌لو» (Zhaozhou Zhenji Chanshi yulu 趙州眞際禪師語録)‏، ۹۹، ۴۲۷
+- ژن‌دینگ‌فو (Zhendingfu 眞定府)‏، ۹۶، ۳۳۹
+- ژنگ سو‌ون (Zheng suwen 證俗文)‏، ۲۴۹، ۴۲۷
+- ژنگ یو (Zheng Yu 鄭愚)‏، ۹۴
+- «ژنگ‌دائو گه» (Zhengdao ge 證道歌)‏، ۱۱۸، ۱۵۹، ۴۱۳، ۴۲۸
+- «ژنگ‌فا نیان‌چو جینگ» (Zhengfa nianchu jing 正法念處經)‏، ۱۸۹، ۲۱۱، ۴۲۸
+- «ژنگ‌فا‌هوا جینگ» (Zhengfahua jing 正法華經)‏، ۳۸۱
+- «ژنگ‌فا‌یان زانگ» (Zhengfayan zang 正法眼藏)‏، xxxii‏، ۷۳، ۱۰۰، ۱۱۱، ۴۱۰، ۴۲۸، نقل‌شده در ۱۵۳
+- ژنگ‌شین‌سی رو‌شان‌ژو چینگ پو‌شوئو (Zhengxinsi rushanzhu qing pushuo 政信寺如山主請普說)‏، ۳۲۴
+- «ژن‌جوئه دا‌شی یو‌لو» (Zhenjue Dashi yulu 眞覺大師語錄)
+    - نگاه کنید به «شوئه‌فنگ یی‌تسون چان‌شی یو‌لو» (Xuefeng Yicun Chanshi yulu)
+- ژن‌رو یوان (Zhenru yuan 眞如院)‏، ۱۱۱
+- مکتب ژن‌یانِ بودیسم (باطنی) (Zhenyan 眞言 / Esoteric school of Buddhism)‏، ۶۱، ۱۳۵، ۲۰۷
+- ژن‌ژو (Zhenzhou 鎮州)‏، v‏، ۳، ۴۶، ۵۲–۵۴، ۶۳، ۶۹–۷۲، ۷۴–۷۶، ۸۴، ۹۶، ۹۸–۱۰۱، ۱۱۷، ۱۴۶، ۲۳۳، ۲۹۶، ۳۲۵، ۳۳۹، ۳۴۲، ۳۴۴
+- امپراتور ژن‌زونگ (Zhenzong 眞宗, Emperor)‏، ۱۱۰
+- ژی‌چانگ (Zhichang 智常)‏، ۹۱، ۱۸۴، ۲۵۶
+- «ژی‌دو لون» (Zhidu lun 智度論)‏، ۳۷۸، ۴۲۸
+    - نیز نگاه کنید به «دا‌ژی‌دو لون» (Dazhidu lun)
+- ژی‌گونگ (Zhigong 誌公)‏، ۱۷۲، ۱۸۹، ۳۷۸
+    - نیز نگاه کنید به بائو‌ژی (Baozhi)
+- «ژی‌هوی ژوانگ‌یان جینگ» (Zhihui zhuangyan jing 智慧莊嚴經)‏، ۲۷۲، ۴۰۶
+- ژی‌جینگ (Zhijing 智境)‏، ۳۶۹
+- ژی‌من گوانگ‌زوئو (Zhimen Guangzuo 智門光祚)‏، ۳۸۹
+- ژی‌چیان (Zhiqian 支謙)‏، ۴۱۶، ۴۱۸
+- ژی‌شن (Zhishen 智詵)‏، ۳۹۹
+- ژی‌یان (Zhiyan 智巖)‏، ۱۹۲، ۴۰۶، ۴۲۲
+- ژی‌یی (Zhiyi 智顗)‏، ۱۵۹، ۱۶۹–۱۷۰، ۱۹۳–۱۹۴، ۲۲۲، ۲۵۰، ۳۷۰، ۳۷۳، ۳۸۸، ۴۰۱، ۴۱۱–۴۱۲، ۴۲۱
+- «ژی‌یوئه لو» (Zhiyue lu 指月錄)‏، ۳۳۶، ۴۲۸
+- «ژونگ آ‌هان جینگ» (Zhong ahan jing 中阿含經)‏، ۳۶۵، ۴۲۸
+- «ژونگ بن‌چی جینگ» (Zhong benqi jing 中本起經)‏، ۱۳۰، ۴۲۸
+- ژونگ‌هه ژانگ (Zhonghe Zhang 中和璋)‏، ۱۱۲
+- ژونگ‌هوا چوان شین‌دی چان‌من شی‌زی چنگ‌شی تو (Zhonghua chuan xindi chanmen shizi chengxi tu 中華傳心地禪門師資承襲圖)‏، ۲۴۶، ۴۲۹
+- ژونگ‌لون (Zhonglun 中論)
+    - نگاه کنید به «مولامادیاماکا شاسترا» (Mūlamadhyamaka śāstra)
+- امپراتور ژونگ‌زونگ (Zhongzong 中宗, Emperor)‏، ۱۰۸
+- ژو با‌جیه (Zhu Bajie 豬八戒)‏، ۴۲۱
+- ژو چانگ‌ون (Zhu Changwen 朱長文)‏، ۴۰۵
+- ژو فا‌لان (Zhu Falan 竺法蘭)‏، ۱۸۹، ۴۱۲
+- ژو فو‌نیان (Zhu Fonian 竺佛念)‏، ۳۶۹
+- ژو هوا‌یان فا‌جیه گوان‌من (Zhu Huayan fajie guanmen 註華嚴法界觀門)‏، ۲۵۳، ۴۲۹
+- ژو شو‌لان (Zhu Shulan 竺叔蘭)‏، ۳۸۲، ۴۰۱
+- «ژو وی‌مو‌جیه جینگ» (Zhu Weimojie jing 注維摩詰經)‏، ۲۲۲، ۴۲۹
+- ژو شی (Zhu Xi 朱熹)‏، ۱۰۹، ۲۶۶، ۴۲۹
+- «ژو شی یو‌لو» (ژو زی یو‌لو) (Zhu Xi yulu 朱熹語錄 / 朱子語錄)‏، ۴۲۹
+- ژو ژانگ‌ون (Zhu Zhangwen 朱長文)‏، ۱۲۱
+- ژو زی یو‌لی (Zhu Zi yulei 朱子語類)‏، ۲۶۶، ۴۲۹
+- «ژو زی یو‌لو» (Zhu Zi yulu 朱子語錄)‏، ۱۰۹، ۴۲۹
+- ژوانگ‌زی (Zhuangzi 莊子)‏، ۱۳۰، ۱۹۱، ۲۳۰، ۴۳۰
+- «ژو‌فا وو‌شینگ جینگ» (Zhufa wuxing jing 諸法無行經)‏، ۱۲۷، ۴۳۰
+- ژو‌فانگ گوانگ‌یو (Zhufang guangyu 諸方廣語)‏، ۸۳
+- «ژو‌فانگ من‌رن تسان‌ون یو‌لو» (Zhufang menren canwen yulu 諸方門人參問語錄)‏، ۱۷۹، ۳۷۹، ۴۳۰
+- ژو‌جیا (Zhujia 祝家)‏، ۱۲۱
+- ژوئو‌ژو که‌فو (Zhuozhou Kefu 涿州剋符)‏، ۱۵۰–۱۵۲
+- ژوئو‌ژو ژی‌یی (Zhuozhou Zhiyi 涿州紙衣)‏، ۱۵۰
+- «ژوزی بیان‌لوئه» (Zhuzi bianlüe 助字辨略)‏، ۳۰۲، ۴۳۰
+- زی‌هو لی‌زونگ (Zihu Lizong 子湖利蹤)‏، ۱۲۷
+- خاندان‌های زیتر (چین) (zither / qin 琴 houses)‏، ۱۲۱، ۴۰۵
+- «زی‌ژی تونگ‌جیان» (Zizhi tongjian 資治通鑑)‏، ۷۰، ۹۸، ۲۴۹، ۴۱۴، ۴۳۰
+- زونگ‌بن‌یی (Zongbenyi 宗本義)‏، ۱۴۷، ۴۲۷
+- «زونگ‌جینگ لو» (Zongjing lu 宗鏡錄)‏، xxxii‏، ۸۱–۸۳، ۸۹، ۴۲۰، ۴۳۱، نقل‌شده در ۱۳۰، ۱۵۳، ۱۵۵، ۱۵۹، ۱۶۰، ۱۶۴، ۱۶۶، ۱۷۲، ۱۷۹، ۱۹۷، ۱۹۹، ۲۳۹، ۲۴۵، ۲۶۲، ۲۶۶، ۲۷۳، ۳۹۵
+- زونگ‌لی ژونگ‌جینگ مو‌لو (Zongli zhongjing mulu 綜理衆經目錄)‏، ۸۹، ۳۷۳
+- «زونگ‌من لیان‌دنگ هوی‌یائو» (Zongmen liandeng huiyao 宗門聯燈會要)‏، xxxii‏، ۷۳، ۱۰۰، ۳۹۸، ۴۱۷، ۴۳۱–۴۳۲، نقل‌شده در ۹۷، ۱۰۰، ۱۰۲، ۱۵۳، ۱۶۹، ۱۷۵، ۱۷۶، ۱۹۸، ۲۰۲، ۲۱۹، ۲۲۳، ۲۳۸، ۲۴۵، ۲۵۱، ۲۵۷، ۲۶۳، ۲۶۴، ۲۷۰، ۲۸۵، ۳۰۶، ۳۱۰، ۳۲۰، ۳۳۶، ۳۴۲
+- «زونگ‌من شی‌گوئی لون» (Zongmen shigui lun 宗門十規論)‏، ۷۸، ۳۹۴، ۴۳۱
+- «زونگ‌من تونگ‌یائو جی» (Zongmen tongyao ji 宗門統要集)‏، ۲۹۴، ۳۳۶، ۴۳۲
+- «زونگ‌من زا لو» (Zongmen za lu 宗門雜錄)‏، ۴۰۶
+- زونگ‌شائو (Zongshao 宗紹)‏، ۴۱۸
+- زونگ‌تونگ بیان‌نیان (Zongtong biannian 宗統編年)‏، ۹۶، ۴۳۲
+- زونگ‌یونگ (Zongyong 宗永)‏، ۴۳۲
+- آیین زرتشتی (Zoroastrianism)‏، ۴۰۲
+- «زونشنگ توئولوئونی» (Zunsheng tuoluoni)
+    - نگاه کنید به «فو‌دینگ زون‌شنگ توئو‌لوئو‌نی جینگ» (Foding zunsheng tuoluoni jing)
+- «زوئو‌چان فا‌یائو» (Zuochan fayao 坐禪法要)‏، ۲۴۸، ۴۱۵، ۴۱۹، ۴۲۱، ۴۳۲
+- زو‌چینگ (Zuqing 祖慶)‏، ۳۷۵
+- ای. زورشر (Zürcher, E.)‏، ۸۹–۹۰، ۴۳۶
+- «زو‌تانگ جی» (Zutang ji 祖堂集)‏، xxxii‏، ۶۴–۶۹، ۷۲، ۷۴، ۷۷–۷۸، ۸۱–۸۴، ۴۳۲، نقل‌شده در ۶۶، ۷۲، ۹۱، ۹۳، ۹۷، ۱۰۰، ۱۰۱، ۱۰۹، ۱۱۹، ۱۲۱، ۱۲۵، ۱۳۰، ۱۳۱، ۱۳۷، ۱۳۸، ۱۴۰، ۱۴۳، ۱۴۵، ۱۴۶، ۱۵۵، ۱۶۶، ۱۶۷، ۱۷۲، ۱۷۶، ۱۷۷، ۱۸۲، ۲۰۶، ۲۰۷، ۲۱۴، ۲۲۳، ۲۲۹، ۲۳۹، ۲۴۵، ۲۵۵، ۲۵۶، ۲۵۸، ۲۶۱، ۲۶۳، ۲۹۲، ۲۹۴، ۲۹۵، ۳۰۳، ۳۰۶، ۳۰۹، ۳۱۲، ۳۱۳، ۳۱۴، ۳۱۹، ۳۲۱، ۳۲۳، ۳۲۴، ۳۲۵، ۳۲۶، ۳۳۱، ۳۳۷، ۳۴۴، ۳۹۵، ۴۰۰
+- «زو‌تینگ شی‌یوان» (Zuting shiyuan 祖庭事苑)‏، ۸۴، ۱۱۰، ۱۲۹، ۱۹۹، ۲۱۸، ۳۳۵، ۴۳۲
+- زو‌یونگ (Zuyong 祖詠)‏، ۳۷۵
